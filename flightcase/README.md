@@ -1,134 +1,175 @@
 # Flight case
 
-Clamshell case. When open, the lid stands up behind the desktop gear and is all eurorack (Proton / Model D / DFAM, left-aligned, blanks for expansion). The bottom holds Hapax, DrumBrute Impact, L6max, MS-70CDR+ and all the power. One 120 V cable goes in.
+Clamshell case. When open, the lid stands up behind the desktop gear. The lid is **all eurorack**, and that now includes the L6max (in the Zoom ERL-6 adapter). The bottom holds the Hapax, a swappable drum tray, a pedal tray and all the power. One 120 V cable goes in. Donner B1 and Shruthi-1 are out of the setup.
 
 ## Size
 
 | | inner | outer (7 mm board + extrusion) |
 | --- | --- | --- |
-| width | 730 | ≈ 750 |
+| width | 660 | ≈ 680 |
 | depth | 550 | ≈ 570 |
 | height closed | 85 bottom + 120 lid | ≈ 235 incl. feet |
 | open footprint | | ≈ 700 deep × 675 tall |
-| weight, loaded | | ≈ 18–22 kg (estimate) |
+| weight, loaded | | ≈ 17–21 kg (estimate) |
 
-The bottom half sets the size, not the eurorack:
+- **Width 660**: the L6max moved up into the lid, so the front row is only the Hapax (30 + 358 + 30), plus a 242 mm column for the pedals and power. 660 fits 126HP rails (640 mm) plus two 10 mm cheeks. That's 70 mm narrower than with the L6max on the bottom, and the lid goes from 41 % to 56 % used.
+- **Depth 550**: Hapax 206 + 45 for rear plugs + DrumBrute 243 + 43 for rear plugs. That holds 4 × 3U rows. It can't get shallower while a ~340 × 245 drum machine sits behind the Hapax. Putting it beside the Hapax needs about 820 mm of width instead.
+- **Height**: 85 inside the bottom (the Hapax is 58 mm tall), 120 inside the lid: 45 in front of the panels for knobs and right-angle plugs, 70 behind for modules and the TPS80W.
 
-- **Width 730**: front row is 30 + Hapax 358 + 30 + L6max 284 + 28 (USB-C plug on the L6max's right side). 730 also fits 140HP rails (711 mm) plus two 9.5 mm cheeks.
-- **Depth 550**: Hapax 206 + 45 for rear plugs + DrumBrute 243 + 43 for rear plugs + margins. That depth holds **4 × 3U rows** (4 × 133.35 = 533), so you get a 4th row at no extra size. It's the lowest row and sits partly behind the DrumBrute, so it's the I/O + utility row.
-- **Height**: Hapax is the tallest at 58 mm, so the bottom is 85 inside. The L6max has its jacks on its top panel, so use right-angle plugs there. The lid is 120 inside: 45 in front of the panels for knobs and for patch cables you leave plugged in, plus 70 behind the panels for module depth and the TPS80W.
+### Cost of putting the L6max in the lid
+
+- It's ~60 cm from the front edge and vertical, the same reach as the synths. If mixing feels too far away during a set, the fallback is the L6max back on the bottom and a ≈ 750 mm wide case (the previous commit on this branch).
+- All its jacks are on its face, so everything plugged into it needs **right-angle ¼" plugs** for the lid to close.
+- Its microSD slot and USB-C power port are on its right side. Once racked, the right side is probably behind the panel line (not checked). Leave the card in and pull recordings over USB (the L6max has a file-transfer mode). The hidden USB-C port is useful: it can power the L6max instead of the ERL-6 converter.
 
 ## Bottom half
 
 ![bottom half plan](bottom-plan.svg)
 
-Every edge with jacks gets a hatched clearance strip. Leave those empty, because that's where the plugs and cable bends go. Assumed jack positions: Hapax and DrumBrute on the rear (DrumBrute confirmed by Arturia), MS-70CDR+ in/out on both sides with DC and USB on the rear, and L6max on its top panel with USB-C power and microSD on its right side. You asked for side space on the Hapax, DrumBrute and pedal, so those get 30–35 mm on both sides whether or not they have side jacks. **Measure your own units with plugs inserted before you cut anything.**
+Every edge with jacks gets a hatched clearance strip. Assumed jack positions: Hapax and DrumBrute on the rear (DrumBrute confirmed by Arturia), MS-70CDR+ in/out on the sides with DC and USB on the rear. As you asked, the Hapax and DrumBrute get 30 mm on both sides regardless. **Measure your own units with plugs inserted before you cut anything.**
 
 ### Fixing the machines
 
-The stack, from the bottom up: case floor → **6 mm removable ply deck** (held by threaded inserts, so the whole layout can be redone) → **12 mm ply "template" layer** glued on top, with one pocket per device (pocket = device + 2 mm, lined with 2 mm EVA foam or felt). The pockets stop sliding. The fixings below stop the gear lifting out when the case is upside down or dropped. The lid is full of eurorack, so you can't press the gear down with lid foam the way normal flight cases do.
+The stack, from the bottom up: case floor → **6 mm ply deck** on threaded inserts → **12 mm ply template** with one pocket per device (pocket = device + 2 mm, lined with 2 mm EVA foam or felt). The pockets stop sliding. The fixings below stop lifting, because the lid is full of eurorack and can't press the gear down with foam.
 
-| device | size (mm) / weight | pocket clearance | hold-down |
-| --- | --- | --- | --- |
-| Hapax | 358 × 206 × 58 / 1.86 kg | 30 sides, 45 rear | 2 printed **lip clips** fixed at the rear corners + 1 removable front clip (thumbscrew), plus 2 strips of 3M Dual Lock |
-| DrumBrute Impact | 342 × 243 × 57 / 1.84 kg | 30 sides, 43 rear | same as the Hapax: lip clips + 4 Dual Lock patches |
-| L6max | 284 × 114 × 46.5 / 0.67 kg | 28 right (USB-C) | **bolted from below** through the deck into the threaded holes on its underside that the Zoom ERL-6 eurorack adapter uses (use the ERL-6 screws or measure the thread). Most solid option, nothing on top |
-| MS-70CDR+ | 79 × 133 × 61 / 0.37 kg | 35 both sides + rear | Dual Lock / hook-and-loop, the pedalboard standard. If the base is rubber, stick to bare metal instead |
-| bricks / chargers | — | — | ply cradles or cable-tie mounts + hook-and-loop straps. Power strip on keyhole screws |
+| part | fixed how | hold-down |
+| --- | --- | --- |
+| Hapax | permanent pocket in the deck | 2 printed **lip clips** fixed at the rear corners + 1 removable front clip on a thumbscrew + 2 strips of 3M Dual Lock |
+| **Drum tray** (DrumBrute today) | removable tray: 6 mm base + 12 mm template, sits on cleats, 4 thumbscrews into inserts | lip clips + Dual Lock, same as the Hapax |
+| **Pedal tray** | removable tray, flat 6 mm ply, 2–3 cable slots | Dual Lock under every pedal, the pedalboard standard. Use pancake (flat right-angle) plugs, because the side gaps are 25–30 mm |
+| FX patch strip | aluminium or ply strip of ¼" jacks, screwed in front of the power bay | — |
+| bricks, strip | power strip on keyhole screws; bricks in ply cradles or on cable-tie mounts + hook-and-loop straps | — |
 
-- **Lip clip**: an L-shaped block screwed into the deck, with a 3 mm lip that hooks over the device's top edge (keep it clear of knobs and jacks). Slide the device under the two fixed rear clips, then lock the front with a clip on a thumbscrew. These are the parts worth ordering printed: **PETG or ASA, not PLA**, because PLA softens in a hot car.
-- **Dual Lock** (3M SJ3550 mushroom tape) is far stronger than hook-and-loop. Small patches are enough. Too much makes plastic-bodied gear hard to pull off.
-- For hard touring, add a **keeper bar**: a wooden batten with foam on its underside, across the Hapax and DrumBrute, held by thumbscrews into inserts in the side walls.
-- Optional: a 10–15 mm wedge under the DrumBrute tilts it toward you. It eats lid clearance, so test it before you commit.
+- **Lip clip**: an L-shaped block with a 3 mm lip that hooks over the device's top edge, clear of knobs and jacks. Slide the device under the two rear clips, then lock the front. Order them printed in **PETG or ASA, not PLA** (PLA softens in a hot car).
+- Dual Lock (3M SJ3550) is far stronger than hook-and-loop. Small patches are enough.
+- Hard touring: add a keeper bar, a foam-lined batten across the Hapax and drum tray on thumbscrews.
 
 ## Lid
 
 ![lid front](lid-front.svg)
 
-- Rails: 4 rows of 140HP (711.2 mm), screwed into hardwood cheeks. Build the cheeks, rails and back panel as a separate **pod** that screws into the lid, so it can come out for wiring.
-- Proton 80 + 60HP blanks / Model D 70 + 70 / DFAM 60 + 80 / I/O 20 + 120 spare. That's 330HP free.
-- The TPS80W busboard is 340 × 80 × 20 mm and mounts on the pod's back panel **behind row 2**. Model D is only 30 mm deep, and from there the ribbons reach rows 1 and 3. Anything you add to row 2 later must be ≤ 45 mm deep. Buy 40–50 cm ribbons for the Proton.
+- 4 rows of 126HP. Build cheeks, rails and back panel as a removable **pod** that screws into the lid.
+- Proton 80 + 46 free / Model D 70 + 56 / DFAM 60 + 66 / L6max 66 + 6HP brush pass-through + 54. That's **222HP free**.
+- The TPS80W sits behind row 2. Model D is only 30 mm deep, and from there the ribbons reach rows 1 and 3. Anything added to row 2 later must be ≤ 45 mm deep. Use 40–50 cm ribbons for the Proton and the L6max.
+- The **brush pass-through** (a blank with a brush slot) next to the L6max is where the harness pigtails come out to the L6max jacks and the modules. No I/O panel to make.
 
 ## Side section, closed and open
 
 ![side section](side-section.svg)
 
-- Piano hinge along the full back edge, plus **2 lid stays** (one per side) set to 95–100°.
-- Stability [estimate]: the open lid hangs about 130 mm behind the back edge. That's roughly 7 kg in the lid against about 12 kg in the bottom, with the bottom's weight centred about 285 mm in front of the hinge, so it won't tip at ≤ 110°. Check it with the real gear before trusting it on a stage.
-- Put the side handles and 3 front butterfly latches on the **bottom** shell. Most of the weight is there.
-- Don't run it closed. The bricks need air. Drill a few vent holes in the power-bay wall.
+- Piano hinge along the full back edge, plus 2 lid stays set to 95–100°. Side handles and 3 butterfly latches go on the **bottom** shell, which carries most of the weight.
+- Stability [estimate]: about 7 kg in the lid hanging 130 mm behind the hinge, against about 12 kg in the bottom centred 285 mm in front of it. It shouldn't tip at ≤ 110°. Check it with the real gear.
+- Don't run it closed. Drill vent holes in the power-bay wall.
+
+## L6max channels (8 strips)
+
+With Donner and Shruthi gone, the Proton takes Shruthi's strip and Donner's strip becomes the flex strip. Strips 1–4 are mono XLR/TRS combo inputs (TRS takes up to +24 dBu, so eurorack level is fine). Strips 5–8 are stereo line inputs with a −20 dB pad.
+
+| strip | input | source | via |
+| --- | --- | --- | --- |
+| 1 | mono | DrumBrute mix | snake A |
+| 2 | mono | DrumBrute kick | snake A |
+| 3 | mono | DFAM | short patch cable in the lid |
+| 4 | mono | Model D | short patch cable in the lid |
+| 5 | stereo, pad | Minilogue XD (external) | I/O panel → snake A |
+| 6 | stereo, pad | **Proton** (was Shruthi) | short patch cable in the lid |
+| 7 | stereo, pad | **flex**: FX return B, or a 9th source (was Donner) | snake A |
+| 8 | stereo | FX return A (AUX 1) | snake A |
+
+The root README, and possibly the Hapax project files in `hapax-sd/`, still describe Donner and Shruthi; they aren't updated here. If a 9th source ever shows up, the worst case is two instruments sharing one strip: put a small eurorack mixer in row 4 (54HP free) and sum, for example, DFAM + a future eurorack drum module into strip 3.
+
+## Pedals (up to 4)
+
+The L6max has **2 mono AUX sends** (pre/post fader selectable). Returns come back on stereo strips. The FX patch strip in the bottom gives you AUX 1, AUX 2, return A L/R and return B L/R as jacks next to the pedals, so re-routing never means touching the L6max.
+
+```mermaid
+flowchart LR
+    subgraph A["A · one chain, 1 strip"]
+        A1["AUX 1"] --> A2["drive / filter"] --> A3["mod"] --> A4["MS-70CDR+<br/>stereo out"] --> A5["strip 8"]
+    end
+    subgraph B["B · two chains, 2 strips"]
+        B1["AUX 1"] --> B2["delay"] --> B3["strip 8"]
+        B4["AUX 2"] --> B5["reverb"] --> B6["strip 7"]
+    end
+    subgraph C["C · insert, 0 strips"]
+        C1["DFAM"] --> C2["drive pedal"] --> C3["strip 3"]
+    end
+```
+
+- **A** is where to start: one serial chain on AUX 1, with each channel's send knob choosing how much of it goes to the pedals. Order: drive/filter → modulation → delay → reverb.
+- **B** spends the flex strip so that two independent effects can be sent separately (e.g. delay on the drums only, reverb on the synths).
+- **C** puts a pedal in line with one instrument: no strip, no send, but only that instrument gets it. For a lid instrument, the insert goes down and back up on the 4 spare lines of snake B.
+- Power: one **isolated multi-output pedal supply** in the power bay. The MS-70CDR+ wants 9 V centre-negative and comes with a 500 mA adapter (AD-16), so give it an output rated ≥ 500 mA.
 
 ## Power
 
-"5 V up to the lid" doesn't work. Eurorack runs on ±12 V (+5 V optional). What goes up through the hinge is the **15 V DC from one brick**, and the eurorack busboard in the lid makes the rails.
+Eurorack runs on ±12 V. Only **15 V DC** crosses the hinge, and the busboard in the lid makes the rails.
 
-| module | HP | depth | +12 V | −12 V | source |
-| --- | --- | --- | --- | --- | --- |
-| Proton | 80 | 45 mm | ≈ 800 mA | 0 | [ModularGrid](https://modulargrid.net/e/behringer-proton-) (manual: 12 V 1 A standalone PSU) |
-| Model D | 70 | 30 mm | 583 mA | 0 | [ModularGrid](https://modulargrid.net/e/behringer-model-d) |
-| DFAM | 60 | 26 mm | 230 mA | 0 | [Moog support](https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000840755) |
-| **total** | 210 | | **1.61 A** | 0 | |
+| module | HP | depth | +12 V | source |
+| --- | --- | --- | --- | --- |
+| Proton | 80 | 45 mm | ≈ 800 mA | [ModularGrid](https://modulargrid.net/e/behringer-proton-) (manual: 12 V 1 A standalone) |
+| Model D | 70 | 30 mm | 583 mA | [ModularGrid](https://modulargrid.net/e/behringer-model-d) |
+| DFAM | 60 | 26 mm | 230 mA | [Moog support](https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000840755) |
+| L6max via ERL-6 | 66 | 47 mm | ≈ 500 mA | 5 W max (Zoom spec) through the ERL-6's 12 V → 5.6 V converter [estimate] |
+| **total** | 276 | | **≈ 2.1 A of 3 A** | none of these use −12 V |
 
-All three run on +12 V only, so that rail is the one that matters. Small DC busboards (4ms Row Power 40, TPS30) are rated 1.5 A, which isn't enough. **Intellijel TPS80W**: +12 V 3 A / −12 V 3 A / +5 V 1.5 A, 20 headers, powered by a 15 V 90 W Mean Well brick (GSM90A15, 2.5 × 5.5 mm barrel). That leaves 1.4 A on +12 V for expansion.
+**Intellijel TPS80W** (+12 V 3 A / −12 V 3 A / +5 V 1.5 A, 20 headers), powered by a 15 V 90 W Mean Well brick (GSM90A15, 2.5 × 5.5 mm barrel) through a panel-mount barrel jack on the pod's back. If expansion pushes +12 V past ~2.5 A, either power the L6max from its USB-C port instead (−0.5 A), or daisy-chain a second TPS busboard off the same brick (Intellijel's manual, option three).
 
 ```mermaid
 flowchart LR
     WALL["120 V wall"] --> INLET["recessed inlet<br/>right wall"] --> STRIP["power strip"]
     STRIP --> B90["15 V 90 W brick"]
-    B90 -- "15 V DC, 16–18 AWG<br/>across hinge" --> TPS["TPS80W (lid)"]
-    TPS --> PROTON["Proton"] & MODELD["Model D"] & DFAM["DFAM"] & EXP["expansion"]
+    B90 -- "15 V DC across hinge" --> TPS["TPS80W (lid)"]
+    TPS --> PROTON["Proton"] & MODELD["Model D"] & DFAM["DFAM"] & L6["L6max via ERL-6"] & EXP["expansion"]
     STRIP --> BH["Hapax PSU 15 V 1.2 A"] --> HAPAX["Hapax"]
     STRIP --> BD["DrumBrute PSU"] --> DBI["DrumBrute Impact"]
-    STRIP --> USB["2-port USB-C charger"] --> L6["L6max (5 V 1 A)"] & FX["MS-70CDR+ (USB bus power)"]
+    STRIP --> BP["isolated pedal supply"] --> PEDALS["MS-70CDR+ + pedals 2–4"]
 ```
 
-- **Mains, no hand-wiring**: either a power strip whose cord exits through a recessed cable-port dish, or a C14 panel-mount extension (a C14 male socket screwed into a recessed dish, with a C13 lead on the inside) feeding a power strip that has a C14 input. Both are off-the-shelf. Keep mains on the right side and audio on the left.
-- **DC across the hinge**: put a 2.5 mm barrel jack on the I/O tile and run a short cable down to the brick, with a service loop at the hinge pivot. The lid then unplugs from the bottom.
-- The L6max and MS-70CDR+ both run on USB-C 5 V, so one charger replaces two wall warts. That leaves 4 plugs on the strip.
+- **Mains, no hand-wiring**: either a power strip whose cord exits through a recessed cable-port dish, or a C14 panel-mount extension feeding a strip that has a C14 input. Mains on the right side, audio on the left.
 
-## Hinge loom
+## Hinge harness
 
-Patch cables can't cross the seam when the lid shuts. Signals between the halves go through the **I/O tile** (row 4, homemade 20HP aluminium or printed panel). Short patch cables run on the front to the modules, and permanent wiring behind the tile goes down through the hinge to the bottom:
+Patch cables can't cross the seam, so everything between the halves goes through the harness. It's all off-the-shelf, nothing to solder:
 
-```mermaid
-flowchart LR
-    subgraph LID["lid: I/O tile"]
-        A1["audio out 1–4"]
-        C1["CV / gate in 1–4"]
-        M1["MIDI in"]
-        P1["DC in + switch"]
-    end
-    subgraph BOTTOM["bottom"]
-        L6["L6max inputs"]
-        HX["Hapax CV / gate / MIDI outs"]
-        BR["15 V brick"]
-    end
-    A1 -- "loom, left side" --> L6
-    HX -- "loom, left side" --> C1
-    HX -- "loom" --> M1
-    BR -- "right side, apart from audio" --> P1
-```
+| line | snake A (DB25 ↔ 8 × ¼" TRS) | snake B (DB25 ↔ 8 × ¼" TRS) |
+| --- | --- | --- |
+| 1 | DrumBrute mix → strip 1 | AUX 1 send → FX strip |
+| 2 | DrumBrute kick → strip 2 | AUX 2 send → FX strip |
+| 3–4 | XD L/R → strip 5 | main L/R → I/O panel |
+| 5–6 | FX return A L/R → strip 8 | spare (inserts, 2nd drum box outs) |
+| 7–8 | FX return B L/R → strip 7 | spare |
 
-- The loom crosses at the centre-left (the blue arrow in the plan) and runs down the channel between the Hapax and the DrumBrute. Use thin flexible cable in braided sleeve, and cross as close to the hinge axis as you can so the loom doesn't stretch when the lid swings.
-- To make the lid fully detachable later, put one DB25 connector (8 audio/CV lines) at the hinge edge instead of a fixed loom.
-- Current routing (main README): Hapax CV 1 → Model D cutoff, Gate 1 → DFAM ADV/CLOCK. Both go through the tile.
-- **The L6max is full.** It has 8 strips, and the main README already uses all 8 (DrumBrute mix + kick, DFAM, Model D, XD, Shruthi, Donner, FX return). The Proton needs one. Free one by leaving an external synth at home when the case goes out, or by mixing DFAM + Proton in a eurorack mixer in the spare row.
-- External I/O panel on the left wall: main L/R out, MIDI out to the thru box, and inputs for the external synths. Use Neutrik D-size feed-through jacks.
+- Plus **4 long 3.5 mm patch cables** for Hapax CV/gate (CV 1 → Model D cutoff, Gate 1 → DFAM ADV/CLOCK, 2 spare), **1 MIDI cable** (Hapax → Proton / Model D), and the **15 V DC** lead.
+- Each snake is two halves joined by a **DB25 female–female coupler** on a small plate at the hinge. Lid side: TRS pigtails through the brush slot into the L6max. Bottom side: pigtails to the DrumBrute, I/O panel and FX strip. Unplug 2 DB25s, the CV cables, MIDI and DC, and the lid comes off.
+- TRS-ended snakes work fine in the TS jacks of unbalanced gear.
+- Cross close to the hinge axis, in braided sleeve with a service loop.
+
+## Upgrade paths
+
+| change | what to do |
+| --- | --- |
+| DrumBrute → another hardware drum box | cut a new 12 mm template for the drum tray. Fits anything ≤ 345 × 245 × 60. Its outs use snake A lines 1–2, plus snake B spares if it has more |
+| DrumBrute → eurorack drums | modules go in rows 3/4 (66 + 54HP free) and patch straight into strips 1–2 in the lid. Snake A lines 1–2 are then free, and the drum tray becomes a second pedal tray or a spot for another desktop box |
+| more pedals | Dual Lock on the pedal tray (2 × 2 MS-size slots, or 2 larger pedals), a spare output on the pedal supply, routing per A/B/C above |
+| more eurorack | 222HP free; watch +12 V (≈ 0.9 A left) and keep row 2 ≤ 45 mm deep |
+| 9th sound source | sum two sources in a small eurorack mixer in row 4 |
 
 ## Custom cables
 
-Yes, making your own cables is normal, and in a case like this it's the right call. Exact lengths and right-angle plugs are what make the 30–45 mm clearances work.
+Yes, making your own cables is normal, and it's what makes the 25–45 mm clearances work.
 
-- **¼" mono (TS)** for synth → mixer and the FX loop: solderless kits (George L's .155, Evidence Audio SIS, D'Addario solderless pedalboard kit). Cut, screw, done. Less robust than soldered plugs.
-- **¼" TRS / balanced** and anything that has to last: solder Neutrik right-angle plugs (NP2RX-B mono, NP3RX-B stereo) onto Canare GS-6 or Mogami 2524.
-- **MIDI**: solder 5-pin DIN plugs onto 2-core shielded cable (pins 4 and 5, shield on pin 2). Right-angle DIN plugs save a lot of depth behind the Hapax. Hapax also has TRS MIDI (Type A on the input), so a short 3.5 mm TRS-to-TRS cable can replace a DIN where both ends are TRS.
-- **3.5 mm eurorack patch cables**: buy them in fixed lengths (10–30 cm) instead of making them.
-- Tools: a temperature-controlled iron, heat shrink, a good stripper, and a cable tester (e.g. Behringer CT100). Test every cable before it goes into the loom.
+- **¼" mono (TS)**, pedal-to-pedal and synth → mixer: solderless kits (George L's .155, Evidence Audio SIS, D'Addario solderless pedalboard kit) with pancake plugs.
+- **¼" TRS** and anything that must last: solder Neutrik right-angle plugs (NP2RX-B mono, NP3RX-B stereo) onto Canare GS-6 or Mogami 2524. Every plug on the L6max face must be right-angle.
+- **MIDI**: solder 5-pin DIN onto 2-core shielded cable (pins 4 and 5, shield on pin 2). Right-angle DIN plugs save space behind the Hapax, which also has TRS MIDI.
+- **Snakes** (DB25 ↔ TRS) and 3.5 mm patch cables: buy them.
+- Tools: a temperature-controlled iron, heat shrink, a stripper, and a cable tester (e.g. Behringer CT100).
 
 ## Check before cutting
 
-- [ ] Each device with plugs in: real footprint, jack sides, plug protrusion. The Hapax jack layout is assumed, not confirmed.
-- [ ] Depths of the Proton and of any planned expansion modules (≤ 45 mm in row 2, ≤ 65 mm elsewhere).
-- [ ] The L6max underside threads (bring an ERL-6 screw).
-- [ ] Lid closed with your patch cables in: nothing touches.
+- [ ] Each device with plugs in: real footprint, which sides have jacks, plug protrusion. The Hapax jack layout is assumed.
+- [ ] L6max in the ERL-6: depth behind the panel, whether its right side (microSD, USB-C) is reachable, plug height on its face.
+- [ ] Proton depth, and the depth of any planned modules (≤ 45 mm in row 2, ≤ 65 mm elsewhere).
+- [ ] Lid closed with all plugs in: nothing touches.
+- [ ] Your reach to the L6max in the lid during a set (mock it up with a cardboard lid before building).
 - [ ] Open-lid stability on the real table.

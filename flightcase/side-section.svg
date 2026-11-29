@@ -44,8 +44,8 @@
   <text x="296" y="123" text-anchor="middle" font-size="11">TPS80W</text>
   <rect x="363" y="153" width="133" height="26" fill="#e7f4ec" stroke="#1a8f5f"/>
   <text x="429" y="171" text-anchor="middle" font-size="12">DFAM 26</text>
-  <rect x="496" y="159" width="133" height="20" fill="#e8f0fc" stroke="#2f6fd0"/>
-  <text x="562" y="173" text-anchor="middle" font-size="11">I/O + spare</text>
+  <rect x="496" y="132" width="133" height="47" fill="#fdf1de" stroke="#c77800"/>
+  <text x="562" y="160" text-anchor="middle" font-size="12">L6max 47</text>
   <!-- height dims -->
   <g stroke="#1c1c20">
     <line x1="680" y1="97" x2="680" y2="226" marker-start="url(#arr)" marker-end="url(#arr)"/>
@@ -83,7 +83,7 @@
   <rect x="697" y="516" width="30" height="133" fill="#e7f4ec" stroke="#1a8f5f"/>
   <rect x="747" y="516" width="20" height="133" fill="#fdecec" stroke="#c0392b"/>
   <rect x="697" y="649" width="26" height="134" fill="#e7f4ec" stroke="#1a8f5f"/>
-  <rect x="697" y="783" width="20" height="133" fill="#e8f0fc" stroke="#2f6fd0"/>
+  <rect x="697" y="783" width="47" height="133" fill="#fdf1de" stroke="#c77800"/>
   <circle cx="650" cy="936" r="6" fill="#6b4f2a"/>
   <text x="660" y="958" font-size="12">piano hinge</text>
 
@@ -92,7 +92,7 @@
     <text x="620" y="454">Proton (row 1)</text>
     <text x="620" y="587">Model D (row 2)</text>
     <text x="620" y="720">DFAM (row 3)</text>
-    <text x="620" y="853">I/O + spare (row 4)</text>
+    <text x="620" y="853">L6max (row 4)</text>
   </g>
   <text x="790" y="590" font-size="11" fill="#c0392b">TPS80W</text>
 
