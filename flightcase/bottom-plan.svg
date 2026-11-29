@@ -60,9 +60,9 @@
   <text x="631" y="192" text-anchor="middle" font-size="12" fill="#7c4dbd">pedal 2</text>
   <text x="576" y="110" text-anchor="middle" font-size="11" fill="#7c4dbd">PEDAL TRAY · Dual Lock</text>
 
-  <!-- FX patch strip -->
-  <rect x="701" y="90" width="20" height="165" fill="#e8f0fc" stroke="#2f6fd0"/>
-  <text transform="translate(715,172) rotate(-90)" text-anchor="middle" font-size="11">FX patch strip</text>
+  <!-- reserved gap (FX patch strip, later maybe) -->
+  <rect x="701" y="90" width="20" height="165" fill="#ffffff" stroke="#9a9a9a" stroke-dasharray="4 3"/>
+  <text transform="translate(715,172) rotate(-90)" text-anchor="middle" font-size="11" fill="#555">reserved (later?)</text>
 
   <!-- power bay -->
   <rect x="721" y="90" width="179" height="165" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
@@ -94,7 +94,7 @@
   <!-- hinge loom -->
   <rect x="425" y="90" width="30" height="8" fill="#2f6fd0"/>
   <line x1="440" y1="56" x2="440" y2="310" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 4" marker-start="url(#arr)" marker-end="url(#arr)"/>
-  <text x="458" y="72" font-size="12" fill="#2f6fd0">hinge loom: 8 cables + DC, zip-tied</text>
+  <text x="458" y="72" font-size="12" fill="#2f6fd0">hinge loom: 6 cables + DC, zip-tied</text>
   <text x="300" y="282" text-anchor="middle" font-size="12" fill="#555">cable channel (Hapax rear ↔ L6max ↔ loom)</text>
 
   <!-- external I/O -->

@@ -32,7 +32,6 @@ for (let c = 0; c < 8; c++) box("pad", 448 + c * 38, 478 + c * 38, 30, 60, 82, 8
 box("L6max", 40, 324, 310, 424, 25, 71.5, "#fdf1de", "L6max");
 for (let c = 0; c < 8; c++) box("fader", 60 + c * 32, 66 + c * 32, 322, 372, 71.5, 76, "#c77800");
 box("MS-70CDR+", 382, 461, 310, 443, 25, 86, "#f4ecfb", "MS-70");
-box("FX strip", 601, 621, 310, 475, 25, 70, "#e8f0fc");
 box("power bay", 621, 800, 310, 475, 19, 70, "#fdecec", "power");
 
 // ---------- lid, open: hinge at back top edge (y 485, z 104), lid stands behind ----------

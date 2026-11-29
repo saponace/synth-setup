@@ -90,7 +90,7 @@ DIY performance case: eurorack lid (Proton, DFAM + Model D, free row), with Hapa
 
 ### Rough budget
 
-USD, excluding tax, shipping, tools and the gear already owned. A realistic build lands around **$1,850**.
+USD, excluding tax, shipping, tools and the gear already owned. A realistic build lands around **$1,800**.
 
 | group | low | high |
 | --- | --- | --- |
@@ -98,5 +98,5 @@ USD, excluding tax, shipping, tools and the gear already owned. A realistic buil
 | eurorack in the lid: rails, TPS80W power, pod, blanks | 420 | 830 |
 | bottom interior: deck, trays, Dual Lock, printed clips | 110 | 235 |
 | power: strip, inlet, USB-C charger, pedal supply (later) | 55 | 410 |
-| cables: hinge loom, FX / I/O panels, local cables | 260 | 550 |
-| **total** | **≈ 1,220** | **≈ 2,720** |
+| cables: hinge loom, I/O panel, local cables | 240 | 500 |
+| **total** | **≈ 1,200** | **≈ 2,670** |

@@ -17,7 +17,7 @@ Block model to scale (mm). **[case.stl](case.stl)** opens in GitHub's 3D viewer,
 | weight, loaded | | ≈ 17–21 kg (estimate) |
 
 - **Width 790**: 30 + Hapax 358 + 30 (one gap shared by both machines) + DrumBrute 342 + 30. That fits 150HP rails (762 mm, cut from 168HP) plus two 14 mm cheeks, which is enough for **DFAM + Model D on one row** (130HP).
-- **Depth 465**: the front row is 295 (DrumBrute 243 + 43 for rear plugs). Behind it is a 165 mm row for the L6max (114 + cables off its top jacks), 2 pedals, the FX patch strip and the power bay. That depth gives 3 × 3U rows plus a 1U row in the lid.
+- **Depth 465**: the front row is 295 (DrumBrute 243 + 43 for rear plugs). Behind it is a 165 mm row for the L6max (114 + cables off its top jacks), 2 pedals, a 20 mm reserved gap and the power bay. That depth gives 3 × 3U rows plus a 1U row in the lid.
 - **Height**: 85 inside the bottom (the Hapax is the tallest at 58 mm; the L6max at 46.5 + right-angle plugs fits), 120 inside the lid: 45 in front of the panels for knobs and patch cables, 70 behind for modules and the TPS80W. If you expect a taller drum machine later, build the bottom at 100 inside now: +15 mm on the whole case (≈ 250 closed), and it allows gear up to ≈ 85 mm.
 - Carrying: an 81 cm long box. Put the handles on the short ends.
 
@@ -54,7 +54,6 @@ The stack, from the bottom up: case floor → **6 mm ply deck** on threaded inse
 | **Drum tray** (DrumBrute today) | front-right; removable tray: 6 mm base + 12 mm template, sits on cleats, 4 thumbscrews into inserts | lip clips + Dual Lock, same as the Hapax |
 | L6max | back-left, permanent pocket | **bolted from below** into the threaded holes on its underside (the ones the ERL-6 adapter uses). Measure the thread |
 | **Pedal tray** (2 slots) | back-centre; removable tray, flat 6 mm ply, cable slots | Dual Lock under every pedal. Pancake (flat right-angle) plugs: the gaps are 30 mm at the sides and 32 mm at the back. If the MS-70CDR+ leaves for eurorack FX, the tray just stays empty: a free ≈ 250 × 165 mm spot |
-| FX patch strip | ¼" jacks on a strip standing between the pedals and the power bay | — |
 | power bay | back-right: compact 4-outlet strip on keyhole screws; bricks in ply cradles or on cable-tie mounts + hook-and-loop straps | tight at 179 × 165 mm. Lay your real bricks out before cutting |
 
 - **Lip clip**: an L-shaped block with a 3 mm lip that hooks over the device's top edge, clear of knobs and jacks. Slide the device under the two rear clips, then lock the front. Order them printed in **PETG or ASA, not PLA** (PLA softens in a hot car).
@@ -114,7 +113,7 @@ When both the next instrument and eurorack FX turn up, strip 7 is contested. Put
 
 The L6max has **2 mono AUX sends** (pre/post fader selectable), and returns come back on stereo strips. The plan:
 
-- **AUX 1 → pedals (bottom) → strip 8.** One serial chain on the FX patch strip: drive/filter → mod → MS-70CDR+ (stereo out). Each channel's send knob sets how much of it goes to the pedals.
+- **AUX 1 → pedals (bottom) → strip 8.** One serial chain plugged straight into the L6max: AUX 1 send → drive/filter → mod → MS-70CDR+ (stereo out) → strip 8. Each channel's send knob sets how much of it goes to the pedals.
 - **AUX 2 → eurorack FX (row 1, later) → strip 7.** Three cables added to the loom then: AUX 2 send up, stereo return down.
 - **Insert**: a pedal in line with one bottom instrument (e.g. DrumBrute mix → drive → strip 1). No strip and no send are used, but only that instrument gets it. For lid instruments, use eurorack FX in the patch instead.
 
@@ -186,23 +185,16 @@ flowchart LR
 
 ### Other options considered
 
-| | **plain cables, zip-tied (chosen)** | loom → jack panel in the lid | DB25 snakes |
-| --- | --- | --- | --- |
-| what | each cable goes device to device | the loom ends on a homemade panel of 3.5 mm sockets in the lid; short patch cables from there to the modules | fan-out snakes with a DB25 joint at the hinge |
-| soldering | none | yes: a panel socket has solder tabs, so each loom wire is soldered to its socket (2 joints per line) | none for ¼" audio; MIDI and 3.5 mm need a DIY breakout |
-| cost | ≈ $60–120 | ≈ $100–180 | ≈ $190–390 |
-| what it buys you | simplest, every cable can be swapped alone | tidier lid face, re-patching with short cables | the lid unplugs with one connector |
+| | **plain cables, zip-tied (chosen)** | loom → jack panel in the lid |
+| --- | --- | --- |
+| what | each cable goes device to device | the loom ends on a homemade panel of 3.5 mm sockets in the lid; short patch cables from there to the modules |
+| soldering | none | yes: a panel socket has solder tabs, so each loom wire is soldered to its socket (2 joints per line) |
+| cost | ≈ $60–120 | ≈ $100–180 |
+| what it buys you | simplest, every cable can be swapped alone | tidier lid face, re-patching with short cables |
+
+DB25 snakes are in [Later, maybe](#later-maybe).
 
 The jack panel was only about turning the loom ends into sockets so the lid could be patched with short cables. It isn't worth the soldering here.
-
-### How the DB25 option fans out
-
-There's no patchbay. A DB25 "snake" is a fan-out cable: one DB25 connector at one end, 8 separate tails at the other (TASCAM analog pinout: each channel gets its own hot / cold / ground pins).
-
-- **Each half** gets one fan-out snake. Its DB25 end sits on a small plate at the hinge edge, and its 8 tails plug straight into the devices on that side.
-- **Across the hinge**, a short DB25 male–male jumper, or a female–female coupler if the two snake ends meet directly.
-- **Mapping**: channel *n* on one side's tails is channel *n* on the other side's. Labelling the tails is all the "dispatching" there is.
-- **The catch here**: off-the-shelf tails are ¼" TRS with fixed lengths. In the lid every jack is 3.5 mm, so you'd need adapters. I'm not aware of ready-made DB25 snakes with DIN tails, so MIDI would need a soldered breakout (one DB25 channel can carry one MIDI link on pins 4 / 5 + shield). It only pays off if the lid comes off often.
 
 ## Upgrade paths
 
@@ -214,6 +206,23 @@ There's no patchbay. A DB25 "snake" is a fan-out cable: one DB25 connector at on
 | more pedals | 2 slots now. More: eurorack FX in row 1 on AUX 2, or the drum tray once the DrumBrute leaves |
 | next eurorack instrument | row 1 (150HP), one more cable to L6max ch 7; +12 V has 1.4 A left |
 | 9th sound source | sum two lid sources in a small eurorack mixer in row 1 → one cable → one strip |
+
+## Later, maybe
+
+Not part of the build now. Worth revisiting if the need shows up.
+
+### FX patch strip
+
+A small strip of ¼" sockets standing between the pedal tray and the power bay: AUX 1 send, AUX 2 send, return A L/R (→ ch 8), return B L/R (→ ch 7). Short permanent cables run behind it to the L6max; pedals plug into its front. It lets you re-wire pedals without reaching into the L6max's crowded top panel. Today the L6max sits right next to the pedals, so pedals plug straight into it instead. The 20 mm gap in the plan is kept free for it. Building it means soldering panel sockets, or using solder-free D-size ¼" feed-through couplers.
+
+### DB25 for the hinge
+
+Only worth it if the lid comes off often: the whole hinge loom would then unplug with one connector. There's no patchbay involved. A DB25 "snake" is a fan-out cable: one DB25 connector at one end, 8 separate tails at the other (TASCAM analog pinout: each channel gets its own hot / cold / ground pins).
+
+- **Each half** gets one fan-out snake. Its DB25 end sits on a small plate at the hinge edge, and its 8 tails plug straight into the devices on that side.
+- **Across the hinge**, a short DB25 male–male jumper, or a female–female coupler if the two snake ends meet directly.
+- **Mapping**: channel *n* on one side's tails is channel *n* on the other side's. Labelling the tails is all the "dispatching" there is.
+- **The catch here**: off-the-shelf tails are ¼" TRS with fixed lengths. In the lid every jack is 3.5 mm, so you'd need adapters. I'm not aware of ready-made DB25 snakes with DIN tails, so MIDI would need a soldered breakout (one DB25 channel can carry one MIDI link on pins 4 / 5 + shield). Cost ≈ $190–390 (Hosa snakes ≈ $78–85 each).
 
 ## Custom cables
 
@@ -242,9 +251,9 @@ Estimates in USD, excluding tax, shipping, tools and the gear you already own. T
 | 4-outlet strip, recessed cable port / inlet, 2-port USB-C charger | bought | 55 | 110 |
 | isolated pedal supply, only once there's a 2nd pedal | bought, can wait | 0 | 300 |
 | hinge loom: 6 ready-made cables (3.5 ↔ ¼" right-angle, 3.5 ↔ 3.5, DIN), DC lead, sleeve, zip ties | bought | 50 | 100 |
-| FX patch strip + external I/O panel (D-size feed-throughs, plate) | DIY + bought parts | 60 | 150 |
+| external I/O panel (D-size feed-throughs, plate) | DIY + bought parts | 40 | 100 |
 | cables inside the bottom (pedal chain, DrumBrute → L6max, Hapax MIDI), solderless kit, tester | DIY + bought parts | 150 | 300 |
-| **total** | | **≈ 1,220** | **≈ 2,720** |
+| **total** | | **≈ 1,200** | **≈ 2,670** |
 
 Cheaper ways to do it: cut the blanks from aluminium sheet yourself (−$100–200) and use generic rails instead of Tiptop (−$100). For comparison, a road-case shop quote for a custom case this size with fitted interior runs several hundred to over $1,000 [rough, not quoted]. That's for the shell and interior only, before any of the eurorack, power or loom parts.
 
