@@ -282,6 +282,22 @@ The shell is the biggest single job, and the only part a shop can take over with
   Values to enter (Imperial, interior dimensions): **Length 31.25", Width 18.5", Height 8.25", Lid height 4.75"** (= 794 × 470 × 210 mm, lid 121 mm, base ≈ 89 mm), Lid type **Hinge Lid**, Wheels **No Wheels** (casters add ≈ $229), Interior **Black Paint**. The lid range is 3–7", so 4.75" is fine. Lid stays (≈ $30–50) aren't in the configurator; add them yourself. ¼" ply is the standard; screw the eurorack pod through the lid back with T-nuts rather than into the ¼" walls.
 
   At ≈ $631 ready-made, against $370–700 + 15–25 h for full DIY, the shop-built shell is the obvious choice. [roadcases.com](https://www.roadcases.com/3dcase) is a second place to get a quote (within a business day).
+
+  **Landed in Canada, CAD** (80 × 47 × 21 cm entered in metric: Ready-Made $632.88, DIY kit $454.02; 1 USD ≈ 1.42 CAD, late Nov 2026):
+
+  | | Ready-Made | DIY kit |
+  | --- | --- | --- |
+  | case | US$633 | US$454 |
+  | UPS to Canada [estimate: boxed ≈ 90 × 57 × 32 cm, billed on size ≈ 33 kg; the kit ships flat] | US$150–250 | US$60–120 |
+  | in CAD, + 2.5 % card FX fee | C$1,140–1,285 | C$750–835 |
+  | duty | C$0 if US-made (CUSMA) | C$0 if US-made |
+  | GST/HST on case + shipping | 5 % AB → 15 % Atlantic: C$56–188 | C$37–122 |
+  | UPS brokerage fee | C$40–75 | C$30–60 |
+  | **total, Alberta (5 %)** | **≈ C$1,240–1,420** | **≈ C$815–935** |
+  | **total, Ontario (13 %)** | **≈ C$1,330–1,520** | **≈ C$870–1,000** |
+  | **total, Québec / Atlantic (≈ 15 %)** | **≈ C$1,350–1,550** | **≈ C$890–1,020** |
+
+  Before ordering, ask them: do they ship to Canada (the site doesn't say), the real shipping quote, and whether the case is US-made. Cases By Source also manufactures overseas; a non-US-made case pays MFN duty on top, and any Canada–US counter-tariffs in force at the time would apply as well (neither checked). For comparison, get a quote from a Canadian road-case shop at the same dimensions: no customs, no brokerage, no FX fee.
 - **Stock (off-the-shelf) flight cases**: fixed sizes, and lids are usually shallow (≈ 50–100 mm). The eurorack needs ≈ 115 mm in the lid (45 for knobs + 70 for module depth), so a stock case means a bigger box than needed, or dropping the clamshell idea. Not recommended.
 - **Ready-made eurorack performance cases** (e.g. Intellijel 7U Performance, 2 × 3U + 1U at 104HP, $749): eurorack only, and DFAM can't share a 104HP row with the Model D (130HP) or the Proton (140HP). It would also be a second box for the desktop gear. No.
 
