@@ -255,7 +255,26 @@ Estimates in USD, excluding tax, shipping, tools and the gear you already own. T
 | cables inside the bottom (pedal chain, DrumBrute → L6max, Hapax MIDI), solderless kit, tester | DIY + bought parts | 150 | 300 |
 | **total** | | **≈ 1,200** | **≈ 2,670** |
 
-Cheaper ways to do it: cut the blanks from aluminium sheet yourself (−$100–200) and use generic rails instead of Tiptop (−$100). For comparison, a road-case shop quote for a custom case this size with fitted interior runs several hundred to over $1,000 [rough, not quoted]. That's for the shell and interior only, before any of the eurorack, power or loom parts.
+Cheaper ways to do it: cut the blanks from aluminium sheet yourself (−$100–200) and use generic rails instead of Tiptop (−$100).
+
+### Price and effort per part
+
+| part | ≈ USD | ≈ effort [estimate] |
+| --- | --- | --- |
+| case shell + flight-case hardware | 370–700 | 15–25 h: cut panels, edge extrusions, hinge, stays, latches, handles |
+| eurorack pod in the lid (rails, TPS80W, cheeks, blanks, 1U brush panels) | 420–830 | 6–10 h |
+| bottom interior (deck, trays, pockets, foam, Dual Lock, printed clips) | 110–235 | 8–12 h, mostly the 12 mm pocket templates |
+| power (strip, inlet, USB-C charger; pedal supply later) | 55–410 | 1–2 h |
+| cables (hinge loom, I/O panel, local cables) | 240–500 | 4–6 h |
+| **total** | **≈ 1,200–2,670** | **≈ 35–55 h** |
+
+### Shell: build it or have it built
+
+The shell is the biggest single job, and the only part a shop can take over without compromise.
+
+- **Shop-built to your dimensions**: custom ATA road-case makers take exact inner dimensions (790 × 465, split 85 bottom / 120 lid), a hinged clamshell lid, lid stays, and handle and latch positions. Some price it online: [Road Case Designer](https://build.roadcasedesigner.com/) gives an instant price (its default example showed ≈ $920), and [roadcases.com](https://www.roadcases.com/3dcase) quotes within a business day. Expect ≈ $700–1,200 instead of $370–700, and you save ~15–25 h. Ask for no foam and a plain lined interior: you still build the eurorack pod, deck and trays and screw them in.
+- **Stock (off-the-shelf) flight cases**: fixed sizes, and lids are usually shallow (≈ 50–100 mm). The eurorack needs ≈ 115 mm in the lid (45 for knobs + 70 for module depth), so a stock case means a bigger box than needed, or dropping the clamshell idea. Not recommended.
+- **Ready-made eurorack performance cases** (e.g. Intellijel 7U Performance, 2 × 3U + 1U at 104HP, $749): eurorack only, and DFAM can't share a 104HP row with the Model D (130HP) or the Proton (140HP). It would also be a second box for the desktop gear. No.
 
 ## Check before cutting
 
