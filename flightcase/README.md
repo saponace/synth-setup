@@ -297,7 +297,11 @@ The shell is the biggest single job, and the only part a shop can take over with
   | **total, Ontario (13 %)** | **≈ C$1,330–1,520** | **≈ C$870–1,000** |
   | **total, Québec / Atlantic (≈ 15 %)** | **≈ C$1,350–1,550** | **≈ C$890–1,020** |
 
-  Before ordering, ask them: do they ship to Canada (the site doesn't say), the real shipping quote, and whether the case is US-made. Cases By Source also manufactures overseas; a non-US-made case pays MFN duty on top, and any Canada–US counter-tariffs in force at the time would apply as well (neither checked). For comparison, get a quote from a Canadian road-case shop at the same dimensions: no customs, no brokerage, no FX fee.
+  Before ordering, ask them: do they ship to Canada (the site doesn't say), the real shipping quote, and whether the case is US-made. Cases By Source also manufactures overseas; a non-US-made case pays MFN duty on top, and any Canada–US counter-tariffs in force at the time would apply as well (neither checked).
+
+  **Montréal**: the courier collects GST (5 %) at the door; QST (9.975 %) on imports isn't collected at the border, as far as I know, and is meant to be self-assessed. So expect ≈ **C$1,240–1,420** at delivery for Ready-Made (≈ C$815–935 for the kit), up to ≈ C$1,350–1,550 (C$890–1,020) with QST.
+
+  **Local quotes, no customs or brokerage**: [Creopack](https://creopack.com/en/our-solutions/shipping-cases) (ATA "Creocase" road cases, built in its Montréal plants), [Multi-Caisses](https://multicaisses.com/) (custom road and rack cases, has built for the Canadiens), [Caisse Design](https://caissedesign.ca/en/) (ATA-300 cases since 1994, location not checked). Send them the inner dimensions (790 × 465 × 205 mm, lid 120 mm), hinged clamshell lid, no foam, painted inside, 2 handles on the short ends of the bottom, 3 latches on the front.
 - **Stock (off-the-shelf) flight cases**: fixed sizes, and lids are usually shallow (≈ 50–100 mm). The eurorack needs ≈ 115 mm in the lid (45 for knobs + 70 for module depth), so a stock case means a bigger box than needed, or dropping the clamshell idea. Not recommended.
 - **Ready-made eurorack performance cases** (e.g. Intellijel 7U Performance, 2 × 3U + 1U at 104HP, $749): eurorack only, and DFAM can't share a 104HP row with the Model D (130HP) or the Proton (140HP). It would also be a second box for the desktop gear. No.
 
