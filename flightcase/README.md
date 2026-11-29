@@ -165,6 +165,38 @@ Yes, making your own cables is normal, and it's what makes the 25–45 mm cleara
 - **Snakes** (DB25 ↔ TRS) and 3.5 mm patch cables: buy them.
 - Tools: a temperature-controlled iron, heat shrink, a stripper, and a cable tester (e.g. Behringer CT100).
 
+## Budget
+
+Estimates in USD, excluding tax, shipping, tools and the gear you already own. The prices come from a few retailer pages in Nov 2026 (ERL-6 ≈ $131 at zZounds, Hosa DB25 snakes ≈ $78–85, Strymon Ojai $169, Intellijel TPS80W up to $239, Tiptop 126HP rails $82 CAD per pair). Everything else is a rough estimate.
+
+| item | bought / DIY | low | high |
+| --- | --- | --- | --- |
+| case shell: ply, laminate or paint, glue, rivets | DIY | 120 | 250 |
+| flight-case hardware: extrusions, ball corners, 3–4 latches, 2 handles, piano hinge, 2 lid stays, feet | bought | 250 | 450 |
+| eurorack rails, 4 pairs × 126HP + sliding nuts | bought | 100 | 250 |
+| pod: ply cheeks, back panel, ribbons, barrel jack, wire | DIY + bought parts | 20 | 40 |
+| Intellijel TPS80W + 90 W brick | bought | 240 | 240 |
+| blanks (222HP) + brush pass-through | DIY (cut 2 mm aluminium) or bought | 40 | 250 |
+| Zoom ERL-6 | bought | 130 | 130 |
+| deck, trays, templates, EVA foam, keeper bar | DIY | 60 | 120 |
+| 3M Dual Lock | bought | 20 | 35 |
+| printed lip clips + brick cradles | ordered printed (PETG/ASA) | 30 | 80 |
+| power strip, recessed cable port / inlet | bought | 40 | 90 |
+| isolated pedal supply (Ojai → Cioks DC7) | bought, can wait | 170 | 300 |
+| harness: 4 DB25 snakes + 2 couplers, CV + MIDI cables | bought | 160 | 380 |
+| FX patch strip + external I/O panel (D-size feed-throughs, plate) | DIY + bought parts | 60 | 150 |
+| custom cables: right-angle plugs, bulk cable, solderless kit, tester | DIY + bought parts | 200 | 350 |
+| **total** | | **≈ 1,650** | **≈ 3,150** |
+
+Cheaper ways to do it, roughly −$500 to −$700 off the realistic middle (≈ $2,200):
+
+- Wait on the pedal supply until there's a 2nd pedal. Keep the AD-16 for now (−$170–300).
+- Use a fixed loom of individual cables in sleeve instead of DB25 snakes. The lid is then no longer detachable (−$100–280).
+- Cut the blanks from aluminium sheet yourself (−$100–200).
+- Use generic rails instead of Tiptop (−$100).
+
+For comparison, a road-case shop quote for a custom case this size with fitted interior runs several hundred to over $1,000 [rough, not quoted]. That's for the shell and interior only, before any of the eurorack, power or harness parts.
+
 ## Check before cutting
 
 - [ ] Each device with plugs in: real footprint, which sides have jacks, plug protrusion. The Hapax jack layout is assumed.
