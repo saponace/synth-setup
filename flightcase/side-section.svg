@@ -9,7 +9,7 @@
     </marker>
   </defs>
   <rect width="900" height="1040" fill="#ffffff"/>
-  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold">Side section through the Hapax, 1 px = 1 mm (front = left)</text>
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="bold">Side section through Hapax + L6max, 1 px = 1 mm (front = left)</text>
 
   <!-- ===== CLOSED, table y=330 ===== -->
   <text x="80" y="75" font-size="15" font-weight="bold">CLOSED — transport</text>
@@ -25,22 +25,22 @@
   <!-- bottom gear -->
   <rect x="95" y="242" width="206" height="58" fill="#e8f0fc" stroke="#2f6fd0" stroke-width="2"/>
   <text x="198" y="276" text-anchor="middle">Hapax</text>
-  <rect x="301" y="242" width="45" height="58" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
-  <rect x="389" y="244" width="133" height="61" fill="#f4ecfb" stroke="#7c4dbd" stroke-width="2"/>
-  <text x="455" y="278" text-anchor="middle">pedal</text>
-  <rect x="522" y="244" width="34" height="61" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
+  <rect x="301" y="242" width="88" height="58" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
+  <rect x="389" y="258" width="114" height="47" fill="#fdf1de" stroke="#c77800" stroke-width="2"/>
+  <text x="446" y="287" text-anchor="middle">L6max</text>
+  <rect x="440" y="234" width="63" height="24" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
+  <rect x="503" y="244" width="53" height="61" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
   <!-- lid -->
   <rect x="89" y="181" width="467" height="45" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
-  <text x="322" y="207" text-anchor="middle" font-size="12">knobs + right-angle plugs left in: 45 mm</text>
+  <text x="322" y="207" text-anchor="middle" font-size="12">knobs + patch cables left in: 45 mm</text>
   <rect x="89" y="179" width="467" height="2" fill="#333"/>
   <rect x="99" y="134" width="133" height="45" fill="#e7f4ec" stroke="#1a8f5f"/>
   <text x="165" y="161" text-anchor="middle" font-size="12">Proton 45</text>
   <rect x="232" y="149" width="134" height="30" fill="#e7f4ec" stroke="#1a8f5f"/>
-  <text x="299" y="169" text-anchor="middle" font-size="11">Model D 30 / DFAM 26</text>
+  <text x="299" y="169" text-anchor="middle" font-size="11">DFAM 26 / Model D 30</text>
   <rect x="232" y="109" width="134" height="20" fill="#fdecec" stroke="#c0392b"/>
   <text x="299" y="123" text-anchor="middle" font-size="11">TPS80W</text>
-  <rect x="366" y="132" width="133" height="47" fill="#fdf1de" stroke="#c77800"/>
-  <text x="432" y="160" text-anchor="middle" font-size="12">L6max 47</text>
+  <text x="432" y="170" text-anchor="middle" font-size="11" fill="#555">row 3 free</text>
   <rect x="499" y="165" width="44" height="14" fill="#e8f0fc" stroke="#2f6fd0"/>
   <text x="521" y="160" text-anchor="middle" font-size="11">1U</text>
   <!-- dims -->
@@ -65,8 +65,8 @@
   <rect x="89" y="975" width="467" height="6" fill="#e0c9a0"/>
   <rect x="95" y="912" width="206" height="58" fill="#e8f0fc" stroke="#2f6fd0" stroke-width="2"/>
   <text x="198" y="946" text-anchor="middle">Hapax</text>
-  <rect x="389" y="914" width="133" height="61" fill="#f4ecfb" stroke="#7c4dbd" stroke-width="2"/>
-  <text x="455" y="948" text-anchor="middle">pedal</text>
+  <rect x="389" y="928" width="114" height="47" fill="#fdf1de" stroke="#c77800" stroke-width="2"/>
+  <text x="446" y="957" text-anchor="middle">L6max</text>
 
   <!-- lid rotated: x 565..694, y 411..896 -->
   <rect x="565" y="411" width="129" height="485" fill="#fbf7ef" stroke="#6b4f2a" stroke-width="2"/>
@@ -76,16 +76,15 @@
   <rect x="612" y="430" width="45" height="133" fill="#e7f4ec" stroke="#1a8f5f"/>
   <rect x="612" y="563" width="30" height="134" fill="#e7f4ec" stroke="#1a8f5f"/>
   <rect x="662" y="563" width="20" height="134" fill="#fdecec" stroke="#c0392b"/>
-  <rect x="612" y="697" width="47" height="133" fill="#fdf1de" stroke="#c77800"/>
   <rect x="612" y="830" width="14" height="45" fill="#e8f0fc" stroke="#2f6fd0"/>
   <circle cx="565" cy="896" r="6" fill="#6b4f2a"/>
   <text x="575" y="918" font-size="12">piano hinge</text>
 
   <g text-anchor="end" font-size="13">
     <text x="545" y="500">Proton (row 1)</text>
-    <text x="545" y="634">Model D + DFAM (row 2)</text>
-    <text x="545" y="767">L6max (row 3)</text>
-    <text x="545" y="857">1U utility</text>
+    <text x="545" y="634">DFAM + Model D (row 2)</text>
+    <text x="545" y="767" fill="#555">row 3 free (future)</text>
+    <text x="545" y="857">1U loom panel</text>
   </g>
 
   <line x1="480" y1="896" x2="565" y2="872" stroke="#555" stroke-width="2.5" stroke-dasharray="6 4"/>

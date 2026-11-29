@@ -24,7 +24,10 @@
     <rect x="870" y="306" width="30" height="243"/>
     <rect x="110" y="298" width="388" height="45"/>
     <rect x="528" y="263" width="372" height="43"/>
-    <rect x="110" y="90" width="470" height="170"/>
+    <rect x="110" y="90" width="30" height="165"/>
+    <rect x="140" y="90" width="284" height="51"/>
+    <rect x="424" y="90" width="28" height="165"/>
+    <rect x="452" y="90" width="249" height="165"/>
   </g>
 
   <!-- Hapax -->
@@ -39,46 +42,44 @@
   <text x="699" y="410" text-anchor="middle" font-size="16" font-weight="bold">DrumBrute Impact</text>
   <text x="699" y="430" text-anchor="middle">342 × 243 × 57</text>
   <text x="699" y="452" text-anchor="middle" font-size="12">on a removable DRUM TRAY</text>
-  <text x="699" y="468" text-anchor="middle" font-size="12">(any drum box ≤ 345 × 245 → new tray)</text>
+  <text x="699" y="468" text-anchor="middle" font-size="12">(drum box ≤ 345 × 245, or a 4-pedal tray later)</text>
+
+  <!-- L6max -->
+  <rect x="140" y="141" width="284" height="114" rx="6" fill="#fdf1de" stroke="#c77800" stroke-width="2"/>
+  <text x="282" y="186" text-anchor="middle" font-size="16" font-weight="bold">L6max</text>
+  <text x="282" y="206" text-anchor="middle">284 × 114 × 46.5</text>
+  <text x="282" y="224" text-anchor="middle" font-size="12">bolted from below · jacks on top, right-angle plugs</text>
+  <text x="282" y="122" text-anchor="middle" font-size="11" fill="#555">cables from its top jacks run back here</text>
 
   <!-- pedal tray -->
-  <rect x="112" y="92" width="466" height="166" fill="none" stroke="#7c4dbd" stroke-width="2.5" stroke-dasharray="10 5"/>
-  <rect x="140" y="122" width="79" height="133" rx="5" fill="#f4ecfb" stroke="#7c4dbd" stroke-width="2"/>
-  <text x="179.5" y="182" text-anchor="middle" font-weight="bold">MS-70</text>
-  <text x="179.5" y="198" text-anchor="middle">CDR+</text>
-  <g fill="#ffffff" stroke="#7c4dbd" stroke-dasharray="5 4">
-    <rect x="250" y="122" width="80" height="133" rx="5"/>
-    <rect x="360" y="122" width="80" height="133" rx="5"/>
-    <rect x="470" y="122" width="80" height="133" rx="5"/>
-  </g>
-  <g font-size="12" text-anchor="middle" fill="#7c4dbd">
-    <text x="290" y="192">pedal 2</text>
-    <text x="400" y="192">pedal 3</text>
-    <text x="510" y="192">pedal 4</text>
-  </g>
-  <text x="345" y="112" text-anchor="middle" font-size="12" fill="#7c4dbd">PEDAL TRAY · Dual Lock · 30 mm side gaps, 32 mm rear (pancake DC plugs)</text>
+  <rect x="454" y="92" width="245" height="161" fill="none" stroke="#7c4dbd" stroke-width="2.5" stroke-dasharray="10 5"/>
+  <rect x="482" y="122" width="79" height="133" rx="5" fill="#f4ecfb" stroke="#7c4dbd" stroke-width="2"/>
+  <text x="521.5" y="182" text-anchor="middle" font-weight="bold">MS-70</text>
+  <text x="521.5" y="198" text-anchor="middle">CDR+</text>
+  <rect x="591" y="122" width="80" height="133" rx="5" fill="#ffffff" stroke="#7c4dbd" stroke-dasharray="5 4"/>
+  <text x="631" y="192" text-anchor="middle" font-size="12" fill="#7c4dbd">pedal 2</text>
+  <text x="576" y="110" text-anchor="middle" font-size="11" fill="#7c4dbd">PEDAL TRAY · Dual Lock</text>
 
   <!-- FX patch strip -->
-  <rect x="580" y="90" width="20" height="170" fill="#e8f0fc" stroke="#2f6fd0"/>
-  <text transform="translate(594,175) rotate(-90)" text-anchor="middle" font-size="11">FX patch strip</text>
+  <rect x="701" y="90" width="20" height="165" fill="#e8f0fc" stroke="#2f6fd0"/>
+  <text transform="translate(715,172) rotate(-90)" text-anchor="middle" font-size="11">FX patch strip</text>
 
   <!-- power bay -->
-  <rect x="600" y="90" width="300" height="170" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
-  <rect x="610" y="95" width="280" height="25" fill="#ffffff" stroke="#c0392b"/>
-  <text x="750" y="112" text-anchor="middle" font-size="12">power strip (keyhole screws)</text>
+  <rect x="721" y="90" width="179" height="165" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+  <rect x="868" y="98" width="26" height="150" fill="#ffffff" stroke="#c0392b"/>
+  <text transform="translate(885,173) rotate(-90)" text-anchor="middle" font-size="11">4-outlet strip</text>
   <g fill="#ffffff" stroke="#c0392b">
-    <rect x="610" y="128" width="88" height="65"/>
-    <rect x="706" y="128" width="88" height="65"/>
-    <rect x="802" y="128" width="88" height="65"/>
-    <rect x="610" y="200" width="280" height="50"/>
+    <rect x="727" y="98" width="135" height="34"/>
+    <rect x="727" y="138" width="135" height="34"/>
+    <rect x="727" y="178" width="135" height="34"/>
+    <rect x="727" y="218" width="135" height="32"/>
   </g>
   <g font-size="11" text-anchor="middle">
-    <text x="654" y="157">Hapax PSU</text><text x="654" y="172">15 V 1.2 A</text>
-    <text x="750" y="157">DrumBrute</text><text x="750" y="172">PSU</text>
-    <text x="846" y="157">isolated pedal</text><text x="846" y="172">supply</text>
-    <text x="750" y="229" font-size="12">15 V 90 W brick → TPS80W (lid)</text>
+    <text x="794" y="119">15 V 90 W → TPS80W</text>
+    <text x="794" y="159">Hapax PSU 15 V</text>
+    <text x="794" y="199">DrumBrute PSU</text>
+    <text x="794" y="238">USB-C: L6max + MS-70</text>
   </g>
-  <text x="750" y="246" text-anchor="middle" font-size="11" fill="#c0392b" font-weight="bold">POWER BAY</text>
 
   <!-- mains -->
   <rect x="900" y="140" width="14" height="40" fill="#c0392b"/>
@@ -87,14 +88,14 @@
   <text x="922" y="216" font-size="12">(recessed)</text>
 
   <!-- DC to lid -->
-  <line x1="895" y1="200" x2="895" y2="52" stroke="#c0392b" stroke-width="2.5" marker-end="url(#arr)"/>
-  <text x="903" y="66" font-size="12" fill="#c0392b">15 V DC → lid</text>
+  <line x1="800" y1="98" x2="800" y2="52" stroke="#c0392b" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="808" y="66" font-size="12" fill="#c0392b">15 V DC → lid</text>
 
   <!-- hinge loom -->
-  <rect x="575" y="90" width="30" height="8" fill="#2f6fd0"/>
-  <line x1="590" y1="56" x2="590" y2="310" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 4" marker-start="url(#arr)" marker-end="url(#arr)"/>
-  <text x="572" y="72" text-anchor="end" font-size="12" fill="#2f6fd0">hinge loom: ~17 cables in braided sleeve, clamped</text>
-  <text x="300" y="284" text-anchor="middle" font-size="12" fill="#555">cable channel (loom → Hapax, DrumBrute, FX strip, I/O)</text>
+  <rect x="425" y="90" width="30" height="8" fill="#2f6fd0"/>
+  <line x1="440" y1="56" x2="440" y2="310" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 4" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="458" y="72" font-size="12" fill="#2f6fd0">hinge loom: ~13 cables, clamped</text>
+  <text x="300" y="282" text-anchor="middle" font-size="12" fill="#555">cable channel (Hapax rear ↔ L6max ↔ loom)</text>
 
   <!-- external I/O -->
   <rect x="96" y="100" width="14" height="150" fill="#2f6fd0"/>
@@ -111,6 +112,6 @@
   <text transform="translate(1025,322) rotate(90)" text-anchor="middle">inner 465 (3 × 3U + 1U) · outer ≈ 485</text>
 
   <rect x="110" y="650" width="26" height="16" fill="url(#cab)" stroke="#9a9a9a" stroke-dasharray="4 3"/>
-  <text x="144" y="663">cable clearance: Hapax 30 sides / 45 rear · DrumBrute 30 sides / 43 rear · Hapax ↔ DrumBrute share one 30 mm gap</text>
+  <text x="144" y="663">cable clearance: Hapax 30 sides / 45 rear · DrumBrute 30 sides / 43 rear · pedals 30 sides / 32 rear · L6max 28 right</text>
   <text x="110" y="688" font-size="12">Dashed outlines = removable trays on cleats + 4 thumbscrews. Swap a device = cut a new 12 mm template, the case stays.</text>
 </svg>

@@ -83,3 +83,20 @@ flowchart LR
 | MIDI ch     | 1                | 1              |                    | 4          | 5            | 6         | 7         |           |
 | CV          |                  |                |                    | 1 → cutoff |              |           |           |           |
 | Gate        |                  |                | 1 → ADV/CLOCK      |            |              |           |           |           |
+
+## Flight case
+
+DIY performance case: eurorack lid (Proton, DFAM + Model D, free row), with Hapax, DrumBrute, L6max, pedals and power in the bottom. Design, diagrams and the full parts list are in [flightcase/](flightcase/README.md).
+
+### Rough budget
+
+USD, excluding tax, shipping, tools and the gear already owned. A realistic build lands around **$1,900**.
+
+| group | low | high |
+| --- | --- | --- |
+| case shell + flight-case hardware | 370 | 700 |
+| eurorack in the lid: rails, TPS80W power, pod, blanks | 420 | 830 |
+| bottom interior: deck, trays, Dual Lock, printed clips | 110 | 235 |
+| power: strip, inlet, USB-C charger, pedal supply (later) | 55 | 410 |
+| cables: hinge loom + loom panel, FX / I/O panels, local cables | 310 | 630 |
+| **total** | **≈ 1,270** | **≈ 2,800** |
