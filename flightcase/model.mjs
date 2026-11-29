@@ -2,6 +2,7 @@
 //   case.stl     — 3D model (GitHub shows it in an interactive viewer)
 //   render.svg   — isometric colour render for the README
 // Run: node flightcase/model.mjs
+// Colours and control layouts are approximated from the manufacturers' product photos.
 import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -11,65 +12,182 @@ const boxes = [];
 // x: left→right, y: front→back, z: up. Coordinates are [min, max] in mm.
 const box = (name, x0, x1, y0, y1, z0, z1, color, label) =>
   boxes.push({ name, x0, x1, y0, y1, z0, z1, color, label });
+// a control sitting on a horizontal top surface at height z, centred on (cx, cy)
+const onTop = (name, cx, cy, z, w, d, h, color) =>
+  box(name, cx - w / 2, cx + w / 2, cy - d / 2, cy + d / 2, z, z + h, color);
 
-const WOOD = "#c8a26b", WOOD_IN = "#e6d3b0", DECK = "#e0c9a0";
+const LAMINATE = "#232325", ALU = "#b9bdc3", CHROME = "#dfe2e6", INSIDE = "#2e2e30", PLY = "#a5835a";
 
-// ---------- bottom shell (outer 810 × 485, seam at z = 104) ----------
-for (const [x0, y0] of [[30, 30], [740, 30], [30, 415], [740, 415]]) box("foot", x0, x0 + 40, y0, y0 + 40, 0, 10, "#333333");
-box("floor", 0, 810, 0, 485, 10, 19, WOOD);
-box("back wall", 0, 810, 475, 485, 19, 104, WOOD);
-box("right wall", 800, 810, 10, 475, 19, 104, WOOD);
-box("left wall", 0, 10, 10, 475, 19, 104, WOOD);
-box("front wall", 0, 810, 0, 10, 19, 104, WOOD);
-box("deck", 10, 800, 10, 475, 19, 25, DECK);
+// ---------- bottom shell (outer 810 × 485, seam at z = 104), black laminate + aluminium ----------
+for (const [x0, y0] of [[30, 30], [740, 30], [30, 415], [740, 415]]) box("foot", x0, x0 + 40, y0, y0 + 40, 0, 10, "#111111");
+box("floor", 0, 810, 0, 485, 10, 19, LAMINATE);
+box("back wall", 0, 810, 475, 485, 19, 104, LAMINATE);
+box("right wall", 800, 810, 10, 475, 19, 104, LAMINATE);
+box("left wall", 0, 10, 10, 475, 19, 104, LAMINATE);
+box("front wall", 0, 810, 0, 10, 19, 98, LAMINATE);
+box("deck", 10, 800, 10, 475, 19, 25, INSIDE);
+// aluminium rim on the seam + vertical corner extrusions + ball corners
+box("rim front", 0, 810, -2, 10, 98, 104, ALU);
+box("rim left", -2, 10, 10, 485, 98, 104, ALU);
+box("rim right", 800, 812, 10, 485, 98, 104, ALU);
+for (const x of [-2, 798]) for (const y of [-2, 473]) box("corner", x, x + 14, y, y + 14, 12, 98, ALU);
+for (const x of [-4, 788]) box("ball corner", x, x + 26, -4, 22, 10, 36, CHROME);
+// 3 butterfly latches on the front, recessed handles on the short ends
+for (const x of [150, 390, 630]) box("latch", x, x + 34, -4, 0, 70, 96, CHROME);
+box("handle L", -4, 0, 200, 290, 50, 80, CHROME);
 
-// ---------- bottom gear (inner coords + 10) ----------
-box("Hapax", 40, 398, 16, 222, 25, 83, "#e8f0fc", "Hapax");
+// ---------- Hapax (black aluminium top, 8 × 16 RGB pads, 2 OLEDs, 9 encoders) ----------
+const HX = 40, HY = 16, HT = 83;
+box("Hapax", HX, HX + 358, HY, HY + 206, 25, HT, "#1b1b1d", "Hapax");
+const padColor = (r, c) => {
+  if (r === 5) return "#ece6a4";                          // the lit yellow row
+  if (c === 1) return "#f2f2f2";
+  const lit = { "1,6": "#8fe0b8", "1,9": "#8fe0b8", "3,13": "#f0c09a", "3,4": "#f0c09a", "6,15": "#d6a6e6",
+    "4,14": "#e9dcef", "7,0": "#f08a8a", "7,11": "#f08a8a", "6,4": "#9aa6f0", "6,12": "#9aa6f0" };
+  return lit[`${7 - r},${c}`] ?? "#8c8d90";
+};
 for (let r = 0; r < 8; r++) for (let c = 0; c < 16; c++)
-  box("pad", 60 + c * 19.5, 74 + c * 19.5, 30 + r * 19, 44 + r * 19, 83, 85, "#9db8e8");
-box("DrumBrute", 428, 770, 16, 259, 25, 82, "#e7f4ec", "DrumBrute");
-for (let c = 0; c < 8; c++) box("pad", 448 + c * 38, 478 + c * 38, 30, 60, 82, 84, "#7cc4a0");
-box("L6max", 40, 324, 310, 424, 25, 71.5, "#fdf1de", "L6max");
-for (let c = 0; c < 8; c++) box("fader", 60 + c * 32, 66 + c * 32, 322, 372, 71.5, 76, "#c77800");
-box("MS-70CDR+", 382, 461, 310, 443, 25, 86, "#f4ecfb", "MS-70");
-box("power bay", 621, 800, 310, 475, 19, 70, "#fdecec", "power");
+  onTop("pad", HX + 48 + c * 17.5, HY + 26 + r * 17.5, HT, 13, 13, 1.5, padColor(r, c));
+const sideBtn = ["#d06a6a", "#2a2a2c", "#5fd6a8", "#2a2a2c", "#2a2a2c", "#2a2a2c", "#2a2a2c", "#2a2a2c"];
+for (let r = 0; r < 8; r++) onTop("button", HX + 22, HY + 26 + r * 17.5, HT, 12, 12, 1.5, sideBtn[r]);
+for (let r = 0; r < 8; r++) onTop("button", HX + 336, HY + 26 + r * 17.5, HT, 12, 12, 1.5, r === 7 ? "#5fd6a8" : "#2a2a2c");
+box("screen L", HX + 120, HX + 190, HY + 168, HY + 198, HT, HT + 1, "#30363c");
+box("screen R", HX + 255, HX + 320, HY + 168, HY + 198, HT, HT + 1, "#30363c");
+for (const [x, y] of [[75, 175], [100, 175], [75, 193], [100, 193], [210, 175], [235, 175], [210, 193], [235, 193], [340, 185]])
+  onTop("encoder", HX + x, HY + y, HT, 12, 12, 12, "#141414");
+
+// ---------- DrumBrute Impact (black, orange front strip, 8 pads, knob columns, grey buttons) ----------
+const DX = 428, DY = 16, DT = 82;
+box("DrumBrute", DX, DX + 342, DY, DY + 243, 25, DT, "#1c1c1e", "DrumBrute");
+box("orange strip", DX, DX + 342, DY, DY + 16, DT, DT + 0.8, "#e2702a");
+for (let i = 0; i < 8; i++) {
+  const cx = DX + 92 + i * 32.5;
+  onTop("pad frame", cx, DY + 50, DT, 28, 28, 3, "#a7aab0");
+  onTop("pad", cx, DY + 52, DT + 3, 20, 20, 1, "#2a2a2c");
+  for (const [j, y] of [[0, 94], [1, 122], [2, 150]]) {
+    onTop("knob", cx, DY + y, DT, 13, 13, 13, "#252527");
+    onTop("indicator", cx, DY + y + 3, DT + 13, 2, 6, 0.6, "#f2f2f2");
+    if (i % 2 === 1 && j === 2) break;
+  }
+}
+onTop("shift", DX + 30, DY + 48, DT, 18, 18, 1, "#36b4e6");
+onTop("shift", DX + 30, DY + 48, DT + 1, 13, 13, 5, "#2c2c2e");
+onTop("color", DX + 30, DY + 24, DT + 0.8, 22, 8, 3, "#2c2c2e");
+onTop("mute", DX + 30, DY + 76, DT, 20, 9, 4, "#b9bcc0");
+onTop("solo", DX + 30, DY + 92, DT, 20, 9, 4, "#a9a6f0");
+onTop("metro", DX + 30, DY + 122, DT, 14, 14, 14, "#252527");
+for (const [x, y] of [[22, 170], [48, 170], [35, 205]]) onTop("knob", DX + x, DY + y, DT, 13, 13, 13, "#252527");
+const modeBtn = ["#b9bcc0", "#b9bcc0", "#b9bcc0", "#f0857a", "#b9bcc0"];
+modeBtn.forEach((col, i) => onTop("mode", DX + 92 + i * 34, DY + 222, DT, 24, 11, 4, col));
+for (let i = 0; i < 16; i++) onTop("step", DX + 82 + i * 16, DY + 197, DT, 11, 9, 3, i === 0 ? "#f0857a" : "#b9bcc0");
+
+// ---------- L6max (charcoal, top-panel jacks, knobs with orange rings, colour buttons) ----------
+const LX = 40, LY = 310, LT = 71.5;
+box("L6max", LX, LX + 284, LY, LY + 114, 25, LT, "#3a3c40", "L6max");
+for (let i = 0; i < 8; i++) {
+  const cx = LX + 16 + i * 24;
+  onTop("ring", cx, LY + 18, LT, 17, 17, 0.8, "#d88a3a");
+  onTop("knob", cx, LY + 18, LT + 0.8, 11, 11, 11, "#151515");
+  onTop("button", cx, LY + 38, LT, 9, 6, 2, "#9a9da2");
+}
+for (let i = 0; i < 4; i++) onTop("combo jack", LX + 16 + i * 24, LY + 92, LT, 17, 17, 2, "#151515");
+for (let i = 0; i < 4; i++) for (const y of [80, 100]) onTop("jack", LX + 112 + i * 18, LY + y, LT, 9, 9, 3, "#a3a6ab");
+for (let i = 0; i < 8; i++) onTop("bus button", LX + 205, LY + 14 + i * 10, LT, 11, 7, 2, i === 7 ? "#d9832b" : "#3d5bd9");
+for (let i = 0; i < 4; i++) onTop("pad button", LX + 220, LY + 50 + i * 9, LT, 9, 7, 2, "#f2a6b0");
+onTop("efx knob", LX + 224, LY + 20, LT, 12, 12, 11, "#3446d0");
+onTop("master knob", LX + 241, LY + 20, LT, 12, 12, 11, "#d42a2a");
+box("screen", LX + 250, LX + 278, LY + 40, LY + 62, LT, LT + 1, "#101418");
+for (let i = 0; i < 4; i++) onTop("out jack", LX + 236 + i * 13, LY + 98, LT, 9, 9, 3, "#a3a6ab");
+
+// ---------- MS-70CDR+ (blue body, green LCD, 4 knobs, 4 rubber pads) ----------
+const MX = 382, MY = 310, MT = 86;
+box("MS-70CDR+", MX, MX + 79, MY, MY + 133, 25, MT, "#1f86e0", "MS-70");
+box("lcd", MX + 14, MX + 65, MY + 88, MY + 122, MT, MT + 1, "#59e0a6");
+for (let i = 0; i < 4; i++) onTop("knob", MX + 12 + i * 18, MY + 72, MT, 12, 12, 12, "#181818");
+for (const [x, y] of [[20, 18], [59, 18], [20, 46], [59, 46]]) onTop("pad", MX + x, MY + y, MT, 34, 24, 3, "#222224");
+onTop("switch", MX + 39.5, MY + 32, MT, 14, 14, 3, "#2b3fae");
+onTop("switch", MX + 39.5, MY + 32, MT + 3, 7, 7, 3, "#f2f2f2");
+
+// ---------- power bay: black bricks, white strip and charger ----------
+box("TPS brick", 630, 797, 318, 386, 25, 63, "#151515", "power");
+box("Hapax PSU", 630, 700, 395, 440, 25, 55, "#151515");
+box("DrumBrute PSU", 710, 760, 395, 440, 25, 58, "#151515");
+box("USB-C charger", 770, 797, 395, 440, 25, 55, "#eeeeee");
+box("power strip", 630, 797, 448, 472, 25, 50, "#e8e8e8");
 
 // ---------- lid, open: hinge at back top edge (y 485, z 104), lid stands behind ----------
-box("lid back", 0, 810, 605, 614, 104, 589, WOOD);
-box("lid left", 0, 10, 485, 614, 104, 589, WOOD);
-box("lid right", 800, 810, 485, 614, 104, 589, WOOD);
-box("lid top", 0, 810, 485, 614, 579, 589, WOOD);
-box("lid bottom", 0, 810, 485, 614, 104, 114, WOOD);
-box("lid cheek L", 10, 24, 530, 605, 114, 579, WOOD_IN);
-box("lid cheek R", 786, 800, 530, 605, 114, 579, WOOD_IN);
+box("lid back", 0, 810, 605, 614, 104, 589, LAMINATE);
+box("lid left", 0, 10, 485, 614, 104, 589, LAMINATE);
+box("lid right", 800, 810, 485, 614, 104, 589, LAMINATE);
+box("lid top", 0, 810, 485, 614, 579, 589, LAMINATE);
+box("lid bottom", 0, 810, 485, 614, 104, 114, LAMINATE);
+box("lid rim L", -2, 10, 483, 491, 104, 591, ALU);
+box("lid rim R", 800, 812, 483, 491, 104, 591, ALU);
+box("lid rim T", -2, 812, 483, 491, 579, 591, ALU);
+box("lid cheek L", 10, 24, 530, 605, 114, 579, PLY);
+box("lid cheek R", 786, 800, 530, 605, 114, 579, PLY);
 
 // eurorack face at y = 530 (45 mm behind the lid rim), rails 150HP from x = 24
-const HP = 5.08, X0 = 24, PANEL_Y0 = 530, PANEL_Y1 = 533;
+const HP = 5.08, X0 = 24, PY = 530, PY1 = 533;
 // top → hinge: row 1 (empty), row 2 (Proton), 1U (brush panels), row 3 (DFAM + Model D)
 const rows = { r1: [437, 570], r2: [303, 437], u1: [258.5, 303], r3: [125, 258.5] };
-for (const z of [570, 437, 303, 258.5, 125]) box("rail", X0, X0 + 150 * HP, PANEL_Y0 + 1, PANEL_Y1 + 6, z - 2, z + 2, "#9a9a9a");
+for (const z of [570, 437, 303, 258.5, 125]) box("rail", X0, X0 + 150 * HP, PY + 1, PY1 + 6, z - 2, z + 2, "#a9adb3");
 const panel = (name, row, hpFrom, hp, color, label) => {
   const [z0, z1] = rows[row];
-  box(name, X0 + hpFrom * HP, X0 + (hpFrom + hp) * HP, PANEL_Y0, PANEL_Y1, z0 + 2, z1 - 2, color, label);
+  box(name, X0 + hpFrom * HP, X0 + (hpFrom + hp) * HP, PY, PY1, z0 + 2, z1 - 2, color, label);
+  return { x0: X0 + hpFrom * HP, w: hp * HP, z0: z0 + 2, h: z1 - z0 - 4 };
 };
-const knobs = (row, hpFrom, hp, cols, rowsN, color) => {
-  const [z0, z1] = rows[row];
-  for (let i = 0; i < cols; i++) for (let j = 0; j < rowsN; j++) {
-    const cx = X0 + (hpFrom + (i + 0.5) * hp / cols) * HP, cz = z0 + 20 + (j + 0.5) * (z1 - z0 - 40) / rowsN;
-    box("knob", cx - 6, cx + 6, PANEL_Y0 - 18, PANEL_Y0, cz - 6, cz + 6, color);
-  }
+// controls on a panel: fx / fz are fractions of panel width / height from its bottom-left corner
+const knob = (p, fx, fz, size, depth, color) => {
+  const cx = p.x0 + fx * p.w, cz = p.z0 + fz * p.h;
+  box("knob", cx - size / 2, cx + size / 2, PY - depth, PY, cz - size / 2, cz + size / 2, color);
 };
-const BRUSH = "#555555", BLANK = "#d9d9dc";
+const jack = (p, fx, fz) => knob(p, fx, fz, 7, 3, "#3b3d42");
+const BLANK = "#c4c7cc";
+
 panel("row 1 free", "r1", 0, 150, BLANK, "row 1 free");
-panel("Proton", "r2", 0, 80, "#e7f4ec", "Proton"); knobs("r2", 0, 80, 8, 3, "#2b2b2b");
+
+// Proton: royal-blue panel, black knobs, white buttons, navy patchbay on the right
+const pro = panel("Proton", "r2", 0, 80, "#2a5fc4", "Proton");
+box("patchbay", pro.x0 + 0.655 * pro.w, pro.x0 + pro.w - 2, PY - 0.5, PY, pro.z0 + 3, pro.z0 + pro.h - 3, "#1b2f6e");
+for (let c = 0; c < 9; c++) for (let r = 0; r < 4; r++)
+  if ((c + r) % 4 === 3) knob(pro, 0.04 + c * 0.072, 0.16 + r * 0.22, 8, 5, "#f2f2f2");
+  else knob(pro, 0.04 + c * 0.072, 0.16 + r * 0.22, 11, 14, "#141414");
+for (let c = 0; c < 5; c++) for (let r = 0; r < 8; r++) jack(pro, 0.68 + c * 0.034, 0.08 + r * 0.115);
+for (let c = 0; c < 3; c++) for (let r = 0; r < 8; r++) jack(pro, 0.89 + c * 0.04, 0.08 + r * 0.115);
 panel("blank", "r2", 80, 70, BLANK);
-panel("1U free", "u1", 0, 40, BLANK);
-panel("1U brush", "u1", 40, 40, BRUSH);
-panel("1U free", "u1", 80, 35, BLANK);
-panel("1U brush", "u1", 115, 20, BRUSH);
-panel("1U free", "u1", 135, 15, BLANK);
-panel("DFAM", "r3", 0, 60, "#e7f4ec", "DFAM"); knobs("r3", 0, 60, 6, 3, "#2b2b2b");
-panel("Model D", "r3", 60, 70, "#e7f4ec", "Model D"); knobs("r3", 60, 70, 7, 3, "#2b2b2b");
+
+// 1U: blanks with two brush panels
+panel("1U blank", "u1", 0, 40, BLANK);
+panel("1U brush", "u1", 40, 40, "#1a1a1a");
+panel("1U blank", "u1", 80, 35, BLANK);
+panel("1U brush", "u1", 115, 20, "#1a1a1a");
+panel("1U blank", "u1", 135, 15, BLANK);
+
+// DFAM: black panel, big silver knobs, 8-step sequencer, patchbay on the right
+const df = panel("DFAM", "r3", 0, 60, "#1c1c1c", "DFAM");
+for (const fz of [0.82, 0.6]) for (const fx of [0.07, 0.22, 0.33, 0.53, 0.64, 0.75])
+  knob(df, fx, fz, 15, 18, "#d6d7d9");
+for (let i = 0; i < 8; i++) for (const fz of [0.35, 0.15]) knob(df, 0.24 + i * 0.069, fz, 8, 10, "#161616");
+knob(df, 0.1, 0.3, 12, 14, "#d6d7d9");
+knob(df, 0.09, 0.12, 8, 6, "#e02a2a");
+for (let c = 0; c < 3; c++) for (let r = 0; r < 8; r++) jack(df, 0.83 + c * 0.065, 0.1 + r * 0.11);
+
+// Model D: black panel, silver-capped knobs, red / blue / white rocker switches, MIDI DINs top-left
+const md = panel("Model D", "r3", 60, 70, "#262628", "Model D");
+knob(md, 0.06, 0.86, 13, 4, "#0d0d0d"); knob(md, 0.12, 0.86, 13, 4, "#0d0d0d");
+const mdKnobs = [[0.10, 0.70], [0.06, 0.45], [0.14, 0.45], [0.06, 0.18], [0.14, 0.18],
+  [0.25, 0.70], [0.32, 0.70], [0.39, 0.70], [0.25, 0.45], [0.32, 0.45], [0.39, 0.45], [0.25, 0.20], [0.32, 0.20], [0.39, 0.20],
+  [0.46, 0.70], [0.46, 0.45], [0.46, 0.20], [0.57, 0.58], [0.57, 0.30],
+  [0.70, 0.70], [0.76, 0.70], [0.83, 0.70], [0.70, 0.42], [0.76, 0.42], [0.83, 0.42], [0.70, 0.16], [0.76, 0.16], [0.83, 0.16],
+  [0.91, 0.70], [0.91, 0.18]];
+for (const [fx, fz] of mdKnobs) knob(md, fx, fz, 13, 16, "#cfd0d2");
+const rocker = (fx, fz, color) => knob(md, fx, fz, 9, 6, color);
+for (const fz of [0.74, 0.61, 0.48, 0.35, 0.22]) rocker(0.52, fz, "#e0262a");
+rocker(0.61, 0.38, "#e0262a"); rocker(0.96, 0.70, "#e0262a"); rocker(0.91, 0.45, "#e0262a");
+for (const fz of [0.8, 0.68, 0.56, 0.44]) rocker(0.645, fz, "#2a5fd0");
+for (const fz of [0.3, 0.18]) rocker(0.645, fz, "#f2f2f2");
+rocker(0.195, 0.62, "#2a5fd0"); rocker(0.195, 0.18, "#2a5fd0");
 panel("blank", "r3", 130, 20, BLANK);
 
 // ---------- STL ----------
@@ -83,11 +201,15 @@ for (const b of boxes) {
     tri.push([normals[k], v(q[0]), v(q[2]), v(q[3])]);
   });
 }
-const f = (n) => n.toFixed(2);
-writeFileSync(join(here, "case.stl"),
-  "solid flightcase\n" + tri.map(([n, a, b, c]) =>
-    `facet normal ${n.join(" ")}\n outer loop\n${[a, b, c].map((p) => `  vertex ${p.map(f).join(" ")}`).join("\n")}\n endloop\nendfacet`).join("\n") +
-  "\nendsolid flightcase\n");
+// binary STL: 80-byte header, triangle count, then 50 bytes per triangle
+const stl = Buffer.alloc(84 + tri.length * 50);
+stl.write("flightcase block model, mm", 0);
+stl.writeUInt32LE(tri.length, 80);
+tri.forEach(([nrm, ...verts], i) => {
+  let o = 84 + i * 50;
+  for (const v of [nrm, ...verts]) for (const c of v) { stl.writeFloatLE(c, o); o += 4; }
+});
+writeFileSync(join(here, "case.stl"), stl);
 
 // ---------- isometric SVG: camera front-left, 30° azimuth, 30° elevation ----------
 const A = Math.PI / 6, E = Math.PI / 6;
@@ -97,9 +219,11 @@ const U = [R[1] * D[2] - R[2] * D[1], R[2] * D[0] - R[0] * D[2], R[0] * D[1] - R
 const proj = ([x, y, z]) => [x * R[0] + y * R[1] + z * R[2], -(x * U[0] + y * U[1] + z * U[2])];
 
 const shade = (hex, k) => "#" + [1, 3, 5].map((i) =>
-  Math.round(parseInt(hex.slice(i, i + 2), 16) * k).toString(16).padStart(2, "0")).join("");
+  Math.min(255, Math.round(parseInt(hex.slice(i, i + 2), 16) * k)).toString(16).padStart(2, "0")).join("");
+const lum = (hex) => [1, 3, 5].reduce((s, i, k) => s + parseInt(hex.slice(i, i + 2), 16) * [0.3, 0.59, 0.11][k], 0) / 255;
+
 // painter's order: a is drawn before b when a is behind b. The first separating axis decides,
-// checked y (depth) → x → z, and only for boxes whose projections overlap.
+// checked y (depth) → x → z, and only for boxes whose projections overlap. Kahn's algorithm.
 const behind = (a, b) => {
   if (a.y0 >= b.y1) return true;
   if (b.y0 >= a.y1) return false;
@@ -113,14 +237,20 @@ for (const b of boxes) {
   b.sy0 = Math.min(...c.map((p) => p[1])); b.sy1 = Math.max(...c.map((p) => p[1]));
 }
 const overlap = (a, b) => a.sx0 < b.sx1 && b.sx0 < a.sx1 && a.sy0 < b.sy1 && b.sy0 < a.sy1;
-const order = [], placed = new Set();
-let cycles = 0;
-while (order.length < boxes.length) {
-  const next = boxes.find((b) => !placed.has(b) &&
-    boxes.every((o) => o === b || placed.has(o) || !overlap(o, b) || !behind(o, b)));
-  if (!next) cycles++;
-  const pick = next ?? boxes.find((b) => !placed.has(b));
-  placed.add(pick); order.push(pick);
+const n = boxes.length, indeg = new Array(n).fill(0), next = boxes.map(() => []);
+for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+  if (!overlap(boxes[i], boxes[j])) continue;
+  if (behind(boxes[i], boxes[j])) { next[i].push(j); indeg[j]++; }
+  else if (behind(boxes[j], boxes[i])) { next[j].push(i); indeg[i]++; }
+}
+const order = [], done = new Array(n).fill(false);
+let queue = [...Array(n).keys()].filter((i) => indeg[i] === 0), cycles = 0;
+while (order.length < n) {
+  if (!queue.length) { cycles++; queue = [done.findIndex((d) => !d)]; }
+  const i = queue.shift();
+  if (done[i]) continue;
+  done[i] = true; order.push(boxes[i]);
+  for (const j of next[i]) if (--indeg[j] === 0 && !done[j]) queue.push(j);
 }
 
 let polys = "", labels = "";
@@ -128,19 +258,20 @@ const pts = [];
 for (const b of order) {
   const faces = [
     [[b.x0, b.y0, b.z1], [b.x1, b.y0, b.z1], [b.x1, b.y1, b.z1], [b.x0, b.y1, b.z1], 1.0],   // top
-    [[b.x0, b.y0, b.z0], [b.x1, b.y0, b.z0], [b.x1, b.y0, b.z1], [b.x0, b.y0, b.z1], 0.88],  // front
-    [[b.x0, b.y0, b.z0], [b.x0, b.y1, b.z0], [b.x0, b.y1, b.z1], [b.x0, b.y0, b.z1], 0.74],  // left
+    [[b.x0, b.y0, b.z0], [b.x1, b.y0, b.z0], [b.x1, b.y0, b.z1], [b.x0, b.y0, b.z1], 0.86],  // front
+    [[b.x0, b.y0, b.z0], [b.x0, b.y1, b.z0], [b.x0, b.y1, b.z1], [b.x0, b.y0, b.z1], 0.7],   // left
   ];
+  const edge = lum(b.color) < 0.3 ? "#ffffff2e" : "#0000003a";
   for (const fc of faces) {
     const p = fc.slice(0, 4).map(proj);
     pts.push(...p);
-    polys += `<polygon points="${p.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ")}" fill="${shade(b.color, fc[4])}" stroke="#00000033" stroke-width="0.6"/>\n`;
+    polys += `<polygon points="${p.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ")}" fill="${shade(b.color, fc[4])}" stroke="${edge}" stroke-width="0.5"/>\n`;
   }
   if (b.label) {
     const onPanel = b.y1 - b.y0 < 10;
-    const c = onPanel ? [(b.x0 + b.x1) / 2, b.y0, b.z0 + 18] : [(b.x0 + b.x1) / 2, (b.y0 + b.y1) / 2, b.z1];
+    const c = onPanel ? [b.x0 + 30, b.y0, b.z1 - 14] : [(b.x0 + b.x1) / 2, (b.y0 + b.y1) / 2, b.z1 + 8];
     const [x, y] = proj(c);
-    labels += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" font-size="15" font-weight="bold" fill="#1c1c20" stroke="#ffffff" stroke-width="3" paint-order="stroke">${b.label}</text>\n`;
+    labels += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${onPanel ? "start" : "middle"}" font-size="14" font-weight="bold" fill="#ffffff" stroke="#000000" stroke-width="3" paint-order="stroke">${b.label}</text>\n`;
   }
 }
 const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
