@@ -4,12 +4,9 @@ Clamshell case. When open, the lid stands up behind the desktop gear. The lid is
 
 ![3D block model of the open case](render.svg)
 
-Block model to scale (mm), colours from the makers' product photos. Rotate it in 3D:
+Block model to scale (mm), colours from the makers' product photos. Rotate it in 3D: [open case.glb in 3dviewer.net](https://3dviewer.net/#model=https://raw.githubusercontent.com/saponace/synth-setup/flightcase/flightcase/case.glb) (free, in the browser), or download [case.glb](case.glb) into any glTF viewer (Windows 3D Viewer, Blender, macOS Preview / Quick Look).
 
-- **In colour**: [open case.glb in 3dviewer.net](https://3dviewer.net/#model=https://raw.githubusercontent.com/saponace/synth-setup/flightcase/flightcase/case.glb) (free, in the browser), or download [case.glb](case.glb) into any glTF viewer (Windows 3D Viewer, Blender, macOS Preview / Quick Look).
-- **Without colour, inside GitHub**: [case.stl](case.stl). GitHub's 3D viewer only reads STL, and STL has no colours.
-
-All three files come from `model.mjs`: change a dimension there and run `node flightcase/model.mjs` to regenerate them.
+Both files come from `model.mjs`: change a dimension there and run `node flightcase/model.mjs` to regenerate them.
 
 ## Size
 
@@ -166,7 +163,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A["L6max ch 3 input<br/>bottom · ¼&quot; right-angle plug"] --> B["cable channel<br/>to the hinge"] --> C["hinge: bundle in sleeve,<br/>service loop, clamped"] --> D["lid: behind the panels,<br/>slack coiled behind empty row 1"] --> E["out through a<br/>1U brush panel"] --> F["DFAM VCA out<br/>3.5 mm plug"]
+    A["L6max ch 3 input<br/>bottom · ¼-inch right-angle plug"] --> B["cable channel<br/>to the hinge"] --> C["hinge: bundle in sleeve,<br/>service loop, clamped"] --> D["lid: behind the panels,<br/>slack coiled behind empty row 1"] --> E["out through a<br/>1U pass-through panel"] --> F["DFAM VCA out<br/>3.5 mm plug"]
 ```
 
 - **Adding or removing a cable later**: snip the zip ties, plug it in at both ends through the same path, re-tie. No spares needed now.

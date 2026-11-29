@@ -1,6 +1,5 @@
 // Generates the flight case block model, open, in mm.
-//   case.stl     — 3D model, no colours (GitHub shows it in an interactive viewer)
-//   case.glb     — same model with colours (glTF binary; open it in any glTF viewer, e.g. 3dviewer.net)
+//   case.glb     — 3D model with colours (glTF binary; open it in any glTF viewer, e.g. 3dviewer.net)
 //   render.svg   — isometric colour render for the README
 // Run: node flightcase/model.mjs
 // Colours and control layouts are approximated from the manufacturers' product photos.
@@ -205,27 +204,6 @@ const world = (b, [x, y, z]) => b.lid
   ? [x, 485 + (y - 485) * ct + (z - 104) * st, 104 - (y - 485) * st + (z - 104) * ct] : [x, y, z];
 const worldN = (b, [x, y, z]) => b.lid ? [x, y * ct + z * st, -y * st + z * ct] : [x, y, z];
 const corner = (b, i) => world(b, [i & 1 ? b.x1 : b.x0, i & 2 ? b.y1 : b.y0, i & 4 ? b.z1 : b.z0]);
-// ---------- STL ----------
-const tri = [];
-for (const b of boxes) {
-  const v = (i) => corner(b, i);
-  const quads = [[0, 2, 3, 1], [4, 5, 7, 6], [0, 1, 5, 4], [2, 6, 7, 3], [0, 4, 6, 2], [1, 3, 7, 5]];
-  const normals = [[0, 0, -1], [0, 0, 1], [0, -1, 0], [0, 1, 0], [-1, 0, 0], [1, 0, 0]];
-  quads.forEach((q, k) => {
-    tri.push([worldN(b, normals[k]), v(q[0]), v(q[1]), v(q[2])]);
-    tri.push([worldN(b, normals[k]), v(q[0]), v(q[2]), v(q[3])]);
-  });
-}
-// binary STL: 80-byte header, triangle count, then 50 bytes per triangle
-const stl = Buffer.alloc(84 + tri.length * 50);
-stl.write("flightcase block model, mm", 0);
-stl.writeUInt32LE(tri.length, 80);
-tri.forEach(([nrm, ...verts], i) => {
-  let o = 84 + i * 50;
-  for (const v of [nrm, ...verts]) for (const c of v) { stl.writeFloatLE(c, o); o += 4; }
-});
-writeFileSync(join(here, "case.stl"), stl);
-
 // ---------- glTF binary (GLB) with per-box vertex colours ----------
 // glTF is Y-up, metres: (x, y, z) mm → (x, z, −y) / 1000. Colours are converted sRGB → linear.
 const toGl = ([x, y, z]) => [x / 1000, z / 1000, -y / 1000];
@@ -352,4 +330,4 @@ writeFileSync(join(here, "render.svg"),
   `<text x="${(minX + 20).toFixed(0)}" y="${(minY + 30).toFixed(0)}" font-size="18" font-weight="bold" fill="#1c1c20">Flight case, open — block model (mm, ≈ 810 × 485, lid at ${LID_ANGLE}°)</text>\n` +
   polys + labels + "</svg>\n");
 
-console.log(`${boxes.length} boxes, ${tri.length} triangles, ${cycles} sort cycles`);
+console.log(`${boxes.length} boxes, ${idx.length / 3} triangles, ${cycles} sort cycles`);
