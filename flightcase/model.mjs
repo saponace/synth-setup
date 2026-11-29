@@ -116,7 +116,8 @@ box("DrumBrute PSU", 710, 760, 395, 440, 25, 58, "#151515");
 box("USB-C charger", 770, 797, 395, 440, 25, 55, "#eeeeee");
 box("power strip", 630, 797, 448, 472, 25, 50, "#e8e8e8");
 
-// ---------- lid, open: hinge at back top edge (y 485, z 104), lid stands behind ----------
+// ---------- lid: built standing at 90° (hinge at back top edge, y 485, z 104), tilted to LID_ANGLE below ----------
+const LID_ANGLE = 110, LID_START = boxes.length;
 box("lid back", 0, 810, 605, 614, 104, 589, LAMINATE);
 box("lid left", 0, 10, 485, 614, 104, 589, LAMINATE);
 box("lid right", 800, 810, 485, 614, 104, 589, LAMINATE);
@@ -143,8 +144,17 @@ const knob = (p, fx, fz, size, depth, color) => {
   const cx = p.x0 + fx * p.w, cz = p.z0 + fz * p.h;
   box("knob", cx - size / 2, cx + size / 2, PY - depth, PY, cz - size / 2, cz + size / 2, color);
 };
-const jack = (p, fx, fz) => knob(p, fx, fz, 7, 3, "#3b3d42");
-const BLANK = "#c4c7cc";
+// jacks sit just proud of the patchbay overlay (PY − 0.5) so they always draw on top of it
+const jack = (p, fx, fz) => {
+  const cx = p.x0 + fx * p.w, cz = p.z0 + fz * p.h;
+  box("jack", cx - 3.5, cx + 3.5, PY - 3.5, PY - 0.5, cz - 3.5, cz + 3.5, "#3b3d42");
+};
+const BLANK = "#1e1e20";
+// 1U pass-through: black plate with a grey slot (the hole the loom comes out of)
+const brush = (hpFrom, hp) => {
+  const p = panel("1U brush", "u1", hpFrom, hp, BLANK);
+  box("slot", p.x0 + 5, p.x0 + p.w - 5, PY - 0.6, PY, p.z0 + p.h / 2 - 8, p.z0 + p.h / 2 + 8, "#8d9096");
+};
 
 panel("row 1 free", "r1", 0, 150, BLANK, "row 1 free");
 
@@ -160,9 +170,9 @@ panel("blank", "r2", 80, 70, BLANK);
 
 // 1U: blanks with two brush panels
 panel("1U blank", "u1", 0, 40, BLANK);
-panel("1U brush", "u1", 40, 40, "#1a1a1a");
+brush(40, 40);
 panel("1U blank", "u1", 80, 35, BLANK);
-panel("1U brush", "u1", 115, 20, "#1a1a1a");
+brush(115, 20);
 panel("1U blank", "u1", 135, 15, BLANK);
 
 // DFAM: black panel, big silver knobs, 8-step sequencer, patchbay on the right
@@ -191,15 +201,22 @@ for (const fz of [0.3, 0.18]) rocker(0.645, fz, "#f2f2f2");
 rocker(0.195, 0.62, "#2a5fd0"); rocker(0.195, 0.18, "#2a5fd0");
 panel("blank", "r3", 130, 20, BLANK);
 
+// tilt every lid box about the hinge axis (x through y 485, z 104): 90° → LID_ANGLE, top goes back
+for (const b of boxes.slice(LID_START)) b.lid = true;
+const tilt = ((LID_ANGLE - 90) * Math.PI) / 180, ct = Math.cos(tilt), st = Math.sin(tilt);
+const world = (b, [x, y, z]) => b.lid
+  ? [x, 485 + (y - 485) * ct + (z - 104) * st, 104 - (y - 485) * st + (z - 104) * ct] : [x, y, z];
+const worldN = (b, [x, y, z]) => b.lid ? [x, y * ct + z * st, -y * st + z * ct] : [x, y, z];
+const corner = (b, i) => world(b, [i & 1 ? b.x1 : b.x0, i & 2 ? b.y1 : b.y0, i & 4 ? b.z1 : b.z0]);
 // ---------- STL ----------
 const tri = [];
 for (const b of boxes) {
-  const v = (i) => [i & 1 ? b.x1 : b.x0, i & 2 ? b.y1 : b.y0, i & 4 ? b.z1 : b.z0];
+  const v = (i) => corner(b, i);
   const quads = [[0, 2, 3, 1], [4, 5, 7, 6], [0, 1, 5, 4], [2, 6, 7, 3], [0, 4, 6, 2], [1, 3, 7, 5]];
   const normals = [[0, 0, -1], [0, 0, 1], [0, -1, 0], [0, 1, 0], [-1, 0, 0], [1, 0, 0]];
   quads.forEach((q, k) => {
-    tri.push([normals[k], v(q[0]), v(q[1]), v(q[2])]);
-    tri.push([normals[k], v(q[0]), v(q[2]), v(q[3])]);
+    tri.push([worldN(b, normals[k]), v(q[0]), v(q[1]), v(q[2])]);
+    tri.push([worldN(b, normals[k]), v(q[0]), v(q[2]), v(q[3])]);
   });
 }
 // binary STL: 80-byte header, triangle count, then 50 bytes per triangle
@@ -219,13 +236,13 @@ const lin = (c) => { const s = c / 255; return s <= 0.04045 ? s / 12.92 : ((s + 
 const rgb = (hex) => [1, 3, 5].map((i) => lin(parseInt(hex.slice(i, i + 2), 16)));
 const pos = [], nor = [], col = [], idx = [];
 for (const b of boxes) {
-  const v = (i) => [i & 1 ? b.x1 : b.x0, i & 2 ? b.y1 : b.y0, i & 4 ? b.z1 : b.z0];
+  const v = (i) => corner(b, i);
   const quads = [[0, 2, 3, 1], [4, 5, 7, 6], [0, 1, 5, 4], [2, 6, 7, 3], [0, 4, 6, 2], [1, 3, 7, 5]];
   const normals = [[0, 0, -1], [0, 0, 1], [0, -1, 0], [0, 1, 0], [-1, 0, 0], [1, 0, 0]];
   const c = rgb(b.color);
   quads.forEach((q, k) => {
     const base = pos.length / 3;
-    for (const i of q) { pos.push(...toGl(v(i))); nor.push(...toGl(normals[k]).map((n) => n * 1000)); col.push(...c); }
+    for (const i of q) { pos.push(...toGl(v(i))); nor.push(...toGl(worldN(b, normals[k])).map((n) => n * 1000)); col.push(...c); }
     idx.push(base, base + 1, base + 2, base, base + 2, base + 3);
   });
 }
@@ -272,7 +289,8 @@ const shade = (hex, k) => "#" + [1, 3, 5].map((i) =>
 const lum = (hex) => [1, 3, 5].reduce((s, i, k) => s + parseInt(hex.slice(i, i + 2), 16) * [0.3, 0.59, 0.11][k], 0) / 255;
 
 // painter's order: a is drawn before b when a is behind b. The first separating axis decides,
-// checked y (depth) → x → z, and only for boxes whose projections overlap. Kahn's algorithm.
+// checked y (depth) → x → z in each box's own frame, only for boxes whose projections overlap.
+// The lid lies entirely behind the plane y = 485, so it is drawn first, then the bottom half.
 const behind = (a, b) => {
   if (a.y0 >= b.y1) return true;
   if (b.y0 >= a.y1) return false;
@@ -281,26 +299,31 @@ const behind = (a, b) => {
   return a.z1 <= b.z0;
 };
 for (const b of boxes) {
-  const c = [0, 1, 2, 3, 4, 5, 6, 7].map((i) => proj([i & 1 ? b.x1 : b.x0, i & 2 ? b.y1 : b.y0, i & 4 ? b.z1 : b.z0]));
+  const c = [0, 1, 2, 3, 4, 5, 6, 7].map((i) => proj(corner(b, i)));
   b.sx0 = Math.min(...c.map((p) => p[0])); b.sx1 = Math.max(...c.map((p) => p[0]));
   b.sy0 = Math.min(...c.map((p) => p[1])); b.sy1 = Math.max(...c.map((p) => p[1]));
 }
 const overlap = (a, b) => a.sx0 < b.sx1 && b.sx0 < a.sx1 && a.sy0 < b.sy1 && b.sy0 < a.sy1;
-const n = boxes.length, indeg = new Array(n).fill(0), next = boxes.map(() => []);
-for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
-  if (!overlap(boxes[i], boxes[j])) continue;
-  if (behind(boxes[i], boxes[j])) { next[i].push(j); indeg[j]++; }
-  else if (behind(boxes[j], boxes[i])) { next[j].push(i); indeg[i]++; }
-}
-const order = [], done = new Array(n).fill(false);
-let queue = [...Array(n).keys()].filter((i) => indeg[i] === 0), cycles = 0;
-while (order.length < n) {
-  if (!queue.length) { cycles++; queue = [done.findIndex((d) => !d)]; }
-  const i = queue.shift();
-  if (done[i]) continue;
-  done[i] = true; order.push(boxes[i]);
-  for (const j of next[i]) if (--indeg[j] === 0 && !done[j]) queue.push(j);
-}
+let cycles = 0;
+const topo = (list) => {
+  const n = list.length, indeg = new Array(n).fill(0), next = list.map(() => []);
+  for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+    if (!overlap(list[i], list[j])) continue;
+    if (behind(list[i], list[j])) { next[i].push(j); indeg[j]++; }
+    else if (behind(list[j], list[i])) { next[j].push(i); indeg[i]++; }
+  }
+  const out = [], done = new Array(n).fill(false);
+  let queue = [...Array(n).keys()].filter((i) => indeg[i] === 0);
+  while (out.length < n) {
+    if (!queue.length) { cycles++; queue = [done.findIndex((d) => !d)]; }
+    const i = queue.shift();
+    if (done[i]) continue;
+    done[i] = true; out.push(list[i]);
+    for (const j of next[i]) if (--indeg[j] === 0 && !done[j]) queue.push(j);
+  }
+  return out;
+};
+const order = [...topo(boxes.filter((b) => b.lid)), ...topo(boxes.filter((b) => !b.lid))];
 
 let polys = "", labels = "";
 const pts = [];
@@ -312,14 +335,14 @@ for (const b of order) {
   ];
   const edge = lum(b.color) < 0.3 ? "#ffffff2e" : "#0000003a";
   for (const fc of faces) {
-    const p = fc.slice(0, 4).map(proj);
+    const p = fc.slice(0, 4).map((q) => proj(world(b, q)));
     pts.push(...p);
     polys += `<polygon points="${p.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ")}" fill="${shade(b.color, fc[4])}" stroke="${edge}" stroke-width="0.5"/>\n`;
   }
   if (b.label) {
     const onPanel = b.y1 - b.y0 < 10;
     const c = onPanel ? [b.x0 + 30, b.y0, b.z1 - 14] : [(b.x0 + b.x1) / 2, (b.y0 + b.y1) / 2, b.z1 + 8];
-    const [x, y] = proj(c);
+    const [x, y] = proj(world(b, c));
     labels += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="${onPanel ? "start" : "middle"}" font-size="14" font-weight="bold" fill="#ffffff" stroke="#000000" stroke-width="3" paint-order="stroke">${b.label}</text>\n`;
   }
 }
@@ -329,7 +352,7 @@ const w = Math.max(...xs) - minX + pad, h = Math.max(...ys) - minY + pad;
 writeFileSync(join(here, "render.svg"),
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${minX.toFixed(0)} ${minY.toFixed(0)} ${w.toFixed(0)} ${h.toFixed(0)}" font-family="Helvetica, Arial, sans-serif">\n` +
   `<rect x="${minX.toFixed(0)}" y="${minY.toFixed(0)}" width="${w.toFixed(0)}" height="${h.toFixed(0)}" fill="#ffffff"/>\n` +
-  `<text x="${(minX + 20).toFixed(0)}" y="${(minY + 30).toFixed(0)}" font-size="18" font-weight="bold" fill="#1c1c20">Flight case, open — block model (mm, ≈ 810 × 485, lid at 90°)</text>\n` +
+  `<text x="${(minX + 20).toFixed(0)}" y="${(minY + 30).toFixed(0)}" font-size="18" font-weight="bold" fill="#1c1c20">Flight case, open — block model (mm, ≈ 810 × 485, lid at ${LID_ANGLE}°)</text>\n` +
   polys + labels + "</svg>\n");
 
 console.log(`${boxes.length} boxes, ${tri.length} triangles, ${cycles} sort cycles`);
