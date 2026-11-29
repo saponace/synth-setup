@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1c20">
+  <defs>
+    <pattern id="cab" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#f3f3f3"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#b5b5b5" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1c1c20"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="800" fill="#ffffff"/>
+
+  <text x="475" y="30" text-anchor="middle" font-size="18" font-weight="bold">Bottom half — top view, 1 px = 1 mm</text>
+  <text x="290" y="62" text-anchor="middle" font-weight="bold">BACK · piano hinge · lid stands up here</text>
+
+  <!-- case shell: inner 730 x 550 starts at (110,90) -->
+  <rect x="100" y="80" width="750" height="570" fill="#c8a26b" stroke="#6b4f2a" stroke-width="2"/>
+  <rect x="110" y="90" width="730" height="550" fill="#fbf7ef" stroke="#6b4f2a"/>
+
+  <!-- cable clearance zones -->
+  <g fill="url(#cab)" stroke="#9a9a9a" stroke-dasharray="4 3">
+    <rect x="110" y="428" width="30" height="206"/>
+    <rect x="498" y="428" width="30" height="206"/>
+    <rect x="110" y="381" width="418" height="47"/>
+    <rect x="110" y="138" width="30" height="243"/>
+    <rect x="482" y="138" width="30" height="243"/>
+    <rect x="110" y="95" width="402" height="43"/>
+    <rect x="812" y="520" width="28" height="114"/>
+    <rect x="528" y="475" width="284" height="45"/>
+    <rect x="512" y="172" width="149" height="168"/>
+  </g>
+
+  <!-- devices -->
+  <rect x="140" y="428" width="358" height="206" rx="6" fill="#e8f0fc" stroke="#2f6fd0" stroke-width="2"/>
+  <text x="319" y="522" text-anchor="middle" font-size="16" font-weight="bold">Hapax</text>
+  <text x="319" y="542" text-anchor="middle">358 × 206 × 58</text>
+  <text x="319" y="560" text-anchor="middle" font-size="12">pocket + 3D-printed lip clips + Dual Lock</text>
+
+  <rect x="140" y="138" width="342" height="243" rx="6" fill="#e7f4ec" stroke="#1a8f5f" stroke-width="2"/>
+  <text x="311" y="250" text-anchor="middle" font-size="16" font-weight="bold">DrumBrute Impact</text>
+  <text x="311" y="270" text-anchor="middle">342 × 243 × 57</text>
+  <text x="311" y="288" text-anchor="middle" font-size="12">pocket + lip clips + Dual Lock</text>
+
+  <rect x="528" y="520" width="284" height="114" rx="6" fill="#fdf1de" stroke="#c77800" stroke-width="2"/>
+  <text x="670" y="568" text-anchor="middle" font-size="16" font-weight="bold">L6max</text>
+  <text x="670" y="588" text-anchor="middle">284 × 114 × 46.5</text>
+  <text x="670" y="606" text-anchor="middle" font-size="12">bolted from below (ERL-6 holes)</text>
+
+  <rect x="547" y="207" width="79" height="133" rx="5" fill="#f4ecfb" stroke="#7c4dbd" stroke-width="2"/>
+  <text x="586.5" y="262" text-anchor="middle" font-weight="bold">MS-70</text>
+  <text x="586.5" y="278" text-anchor="middle">CDR+</text>
+  <text x="586.5" y="296" text-anchor="middle" font-size="11">79×133</text>
+
+  <!-- power bay -->
+  <rect x="670" y="95" width="170" height="375" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+  <text x="742" y="118" text-anchor="middle" font-weight="bold" fill="#c0392b">POWER BAY</text>
+  <rect x="808" y="130" width="28" height="320" fill="#ffffff" stroke="#c0392b"/>
+  <text transform="translate(826,290) rotate(-90)" text-anchor="middle" font-size="12">power strip (keyhole screws)</text>
+  <g fill="#ffffff" stroke="#c0392b">
+    <rect x="678" y="130" width="122" height="62"/>
+    <rect x="678" y="202" width="122" height="50"/>
+    <rect x="678" y="262" width="122" height="50"/>
+    <rect x="678" y="322" width="122" height="60"/>
+  </g>
+  <g font-size="12" text-anchor="middle">
+    <text x="739" y="156">15 V 90 W brick</text><text x="739" y="172">→ TPS80W (lid)</text>
+    <text x="739" y="231">Hapax PSU</text><text x="739" y="246" font-size="11">15 V 1.2 A</text>
+    <text x="739" y="291">DrumBrute PSU</text>
+    <text x="739" y="346">2-port USB-C</text><text x="739" y="362">charger → L6max</text><text x="739" y="376">+ MS-70CDR+</text>
+  </g>
+
+  <!-- mains inlet, right wall -->
+  <rect x="840" y="400" width="14" height="40" fill="#c0392b"/>
+  <line x1="935" y1="420" x2="858" y2="420" stroke="#1c1c20" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="866" y="460" font-size="12">120 V in</text>
+  <text x="866" y="476" font-size="12">(recessed)</text>
+
+  <!-- DC to lid -->
+  <line x1="770" y1="130" x2="770" y2="52" stroke="#c0392b" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="778" y="70" font-size="12" fill="#c0392b">15 V DC → lid</text>
+
+  <!-- hinge loom -->
+  <line x1="497" y1="52" x2="497" y2="400" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 4" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="520" y="114" font-size="12" fill="#2f6fd0">hinge loom</text>
+  <text x="520" y="130" font-size="12" fill="#2f6fd0">audio · CV · MIDI</text>
+
+  <!-- external I/O, left wall -->
+  <rect x="96" y="160" width="14" height="190" fill="#2f6fd0"/>
+  <text transform="translate(88,255) rotate(-90)" text-anchor="middle" font-size="12">I/O panel: main L/R, MIDI out, ext synth ins</text>
+
+  <text x="475" y="672" text-anchor="middle" font-weight="bold">FRONT · player side · latches</text>
+
+  <!-- dimensions -->
+  <g stroke="#1c1c20" stroke-width="1">
+    <line x1="100" y1="700" x2="850" y2="700" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="955" y1="80" x2="955" y2="650" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  </g>
+  <text x="475" y="718" text-anchor="middle">inner 730 (= 140HP rails + cheeks) · outer ≈ 750</text>
+  <text transform="translate(975,365) rotate(90)" text-anchor="middle">inner 550 (4 × 3U rows) · outer ≈ 570</text>
+
+  <!-- legend -->
+  <rect x="110" y="740" width="26" height="16" fill="url(#cab)" stroke="#9a9a9a" stroke-dasharray="4 3"/>
+  <text x="144" y="753">cable clearance: Hapax 30 sides / 45 rear · DrumBrute 30 sides / 43 rear · MS-70 35 sides + rear · L6max 28 right (USB-C)</text>
+  <text x="110" y="778" font-size="12">L6max jacks are on its top panel → right-angle plugs, cables run back into the hatched strip behind it. Audio left, mains right.</text>
+</svg>

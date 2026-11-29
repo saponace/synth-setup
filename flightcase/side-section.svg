@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1090" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1c20">
+  <defs>
+    <pattern id="clr" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#f6f6f6"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#c4c4c4" stroke-width="2"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1c1c20"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="1090" fill="#ffffff"/>
+  <text x="500" y="30" text-anchor="middle" font-size="18" font-weight="bold">Side section, 1 px = 1 mm (front = left)</text>
+
+  <!-- ================= CLOSED (table at y=330) ================= -->
+  <text x="80" y="75" font-size="15" font-weight="bold">CLOSED — transport</text>
+  <line x1="40" y1="330" x2="700" y2="330" stroke="#888" stroke-width="2"/>
+  <!-- feet -->
+  <rect x="100" y="320" width="40" height="10" fill="#333"/>
+  <rect x="590" y="320" width="40" height="10" fill="#333"/>
+  <!-- bottom shell -->
+  <rect x="80" y="226" width="570" height="94" fill="#fbf7ef" stroke="#6b4f2a" stroke-width="2"/>
+  <rect x="80" y="311" width="570" height="9" fill="#c8a26b"/>
+  <rect x="89" y="305" width="552" height="6" fill="#e0c9a0"/>
+  <!-- lid shell -->
+  <rect x="80" y="97" width="570" height="129" fill="#fbf7ef" stroke="#6b4f2a" stroke-width="2"/>
+  <rect x="80" y="97" width="570" height="9" fill="#c8a26b"/>
+  <line x1="80" y1="226" x2="650" y2="226" stroke="#6b4f2a" stroke-width="3"/>
+  <!-- bottom gear -->
+  <rect x="95" y="242" width="206" height="58" fill="#e8f0fc" stroke="#2f6fd0" stroke-width="2"/>
+  <text x="198" y="276" text-anchor="middle">Hapax</text>
+  <rect x="301" y="242" width="45" height="58" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
+  <rect x="348" y="243" width="243" height="57" fill="#e7f4ec" stroke="#1a8f5f" stroke-width="2"/>
+  <text x="469" y="276" text-anchor="middle">DrumBrute</text>
+  <rect x="591" y="243" width="50" height="57" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
+  <!-- lid: knob/patch zone, panels, modules -->
+  <rect x="89" y="181" width="552" height="45" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
+  <text x="365" y="207" text-anchor="middle" font-size="12">knobs + patch cables left plugged in: 45 mm</text>
+  <rect x="89" y="179" width="552" height="2" fill="#333"/>
+  <rect x="97" y="134" width="133" height="45" fill="#e7f4ec" stroke="#1a8f5f"/>
+  <text x="163" y="161" text-anchor="middle" font-size="12">Proton 45</text>
+  <rect x="230" y="149" width="133" height="30" fill="#e7f4ec" stroke="#1a8f5f"/>
+  <text x="296" y="169" text-anchor="middle" font-size="12">Model D 30</text>
+  <rect x="230" y="109" width="133" height="20" fill="#fdecec" stroke="#c0392b"/>
+  <text x="296" y="123" text-anchor="middle" font-size="11">TPS80W</text>
+  <rect x="363" y="153" width="133" height="26" fill="#e7f4ec" stroke="#1a8f5f"/>
+  <text x="429" y="171" text-anchor="middle" font-size="12">DFAM 26</text>
+  <rect x="496" y="159" width="133" height="20" fill="#e8f0fc" stroke="#2f6fd0"/>
+  <text x="562" y="173" text-anchor="middle" font-size="11">I/O + spare</text>
+  <!-- height dims -->
+  <g stroke="#1c1c20">
+    <line x1="680" y1="97" x2="680" y2="226" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="680" y1="226" x2="680" y2="320" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="760" y1="97" x2="760" y2="330" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  </g>
+  <text x="688" y="160" font-size="12">lid ≈ 130</text>
+  <text x="688" y="176" font-size="11">(120 inner)</text>
+  <text x="688" y="270" font-size="12">bottom ≈ 95</text>
+  <text x="688" y="286" font-size="11">(85 inner)</text>
+  <text x="768" y="210" font-size="13" font-weight="bold">≈ 235 total</text>
+  <text x="768" y="226" font-size="11">incl. feet</text>
+  <line x1="80" y1="355" x2="650" y2="355" stroke="#1c1c20" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="365" y="372" text-anchor="middle" font-size="12">≈ 570</text>
+
+  <!-- ================= OPEN (table at y=1040) ================= -->
+  <text x="80" y="420" font-size="15" font-weight="bold">OPEN — playing (lid at 90–100°, held by 2 lid stays)</text>
+  <line x1="40" y1="1040" x2="900" y2="1040" stroke="#888" stroke-width="2"/>
+  <rect x="100" y="1030" width="40" height="10" fill="#333"/>
+  <rect x="590" y="1030" width="40" height="10" fill="#333"/>
+  <rect x="80" y="936" width="570" height="94" fill="#fbf7ef" stroke="#6b4f2a" stroke-width="2"/>
+  <rect x="80" y="1021" width="570" height="9" fill="#c8a26b"/>
+  <rect x="89" y="1015" width="552" height="6" fill="#e0c9a0"/>
+  <rect x="95" y="952" width="206" height="58" fill="#e8f0fc" stroke="#2f6fd0" stroke-width="2"/>
+  <text x="198" y="986" text-anchor="middle">Hapax</text>
+  <rect x="348" y="953" width="243" height="57" fill="#e7f4ec" stroke="#1a8f5f" stroke-width="2"/>
+  <text x="469" y="986" text-anchor="middle">DrumBrute</text>
+
+  <!-- lid rotated: x 650..779, y 366..936 -->
+  <rect x="650" y="366" width="129" height="570" fill="#fbf7ef" stroke="#6b4f2a" stroke-width="2"/>
+  <rect x="770" y="366" width="9" height="570" fill="#c8a26b"/>
+  <rect x="650" y="375" width="45" height="552" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
+  <rect x="695" y="375" width="2" height="552" fill="#333"/>
+  <rect x="697" y="383" width="45" height="133" fill="#e7f4ec" stroke="#1a8f5f"/>
+  <rect x="697" y="516" width="30" height="133" fill="#e7f4ec" stroke="#1a8f5f"/>
+  <rect x="747" y="516" width="20" height="133" fill="#fdecec" stroke="#c0392b"/>
+  <rect x="697" y="649" width="26" height="134" fill="#e7f4ec" stroke="#1a8f5f"/>
+  <rect x="697" y="783" width="20" height="133" fill="#e8f0fc" stroke="#2f6fd0"/>
+  <circle cx="650" cy="936" r="6" fill="#6b4f2a"/>
+  <text x="660" y="958" font-size="12">piano hinge</text>
+
+  <!-- row labels -->
+  <g text-anchor="end" font-size="13">
+    <text x="620" y="454">Proton (row 1)</text>
+    <text x="620" y="587">Model D (row 2)</text>
+    <text x="620" y="720">DFAM (row 3)</text>
+    <text x="620" y="853">I/O + spare (row 4)</text>
+  </g>
+  <text x="790" y="590" font-size="11" fill="#c0392b">TPS80W</text>
+
+  <!-- lid stay -->
+  <line x1="560" y1="936" x2="650" y2="880" stroke="#555" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="500" y="922" font-size="12" fill="#555">lid stay</text>
+
+  <!-- player -->
+  <line x1="20" y1="700" x2="70" y2="700" stroke="#2f6fd0" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="20" y="690" font-size="12" fill="#2f6fd0">player</text>
+
+  <!-- open footprint -->
+  <line x1="80" y1="1065" x2="779" y2="1065" stroke="#1c1c20" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="430" y="1082" text-anchor="middle" font-size="12">≈ 700 deep when open → table needs ≥ 75 cm</text>
+  <line x1="880" y1="366" x2="880" y2="1040" stroke="#1c1c20" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="888" y="700" font-size="12">≈ 675</text>
+</svg>
