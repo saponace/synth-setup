@@ -34,15 +34,15 @@
   <rect x="89" y="181" width="467" height="45" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
   <text x="322" y="207" text-anchor="middle" font-size="12">knobs + patch cables left in: 45 mm</text>
   <rect x="89" y="179" width="467" height="2" fill="#333"/>
-  <rect x="99" y="134" width="133" height="45" fill="#e7f4ec" stroke="#1a8f5f"/>
-  <text x="165" y="161" text-anchor="middle" font-size="12">Proton 45</text>
-  <rect x="232" y="149" width="134" height="30" fill="#e7f4ec" stroke="#1a8f5f"/>
-  <text x="299" y="169" text-anchor="middle" font-size="11">DFAM 26 / Model D 30</text>
-  <rect x="232" y="109" width="134" height="20" fill="#fdecec" stroke="#c0392b"/>
-  <text x="299" y="123" text-anchor="middle" font-size="11">TPS80W</text>
-  <text x="432" y="170" text-anchor="middle" font-size="11" fill="#555">row 3 free</text>
-  <rect x="499" y="165" width="44" height="14" fill="#e8f0fc" stroke="#2f6fd0"/>
-  <text x="521" y="160" text-anchor="middle" font-size="11">1U</text>
+  <text x="165" y="170" text-anchor="middle" font-size="11" fill="#555">row 1 free</text>
+  <rect x="232" y="134" width="134" height="45" fill="#e7f4ec" stroke="#1a8f5f"/>
+  <text x="299" y="161" text-anchor="middle" font-size="12">Proton 45</text>
+  <rect x="366" y="165" width="44" height="14" fill="#e8f0fc" stroke="#2f6fd0"/>
+  <text x="388" y="160" text-anchor="middle" font-size="11">1U</text>
+  <rect x="410" y="149" width="133" height="30" fill="#e7f4ec" stroke="#1a8f5f"/>
+  <text x="476" y="169" text-anchor="middle" font-size="11">DFAM / Model D</text>
+  <rect x="410" y="109" width="133" height="20" fill="#fdecec" stroke="#c0392b"/>
+  <text x="476" y="123" text-anchor="middle" font-size="11">TPS80W</text>
   <!-- dims -->
   <g stroke="#1c1c20">
     <line x1="595" y1="97" x2="595" y2="226" marker-start="url(#arr)" marker-end="url(#arr)"/>
@@ -73,18 +73,18 @@
   <rect x="685" y="411" width="9" height="485" fill="#c8a26b"/>
   <rect x="565" y="420" width="45" height="467" fill="url(#clr)" stroke="#aaa" stroke-dasharray="3 3"/>
   <rect x="610" y="420" width="2" height="467" fill="#333"/>
-  <rect x="612" y="430" width="45" height="133" fill="#e7f4ec" stroke="#1a8f5f"/>
-  <rect x="612" y="563" width="30" height="134" fill="#e7f4ec" stroke="#1a8f5f"/>
-  <rect x="662" y="563" width="20" height="134" fill="#fdecec" stroke="#c0392b"/>
-  <rect x="612" y="830" width="14" height="45" fill="#e8f0fc" stroke="#2f6fd0"/>
+  <rect x="612" y="563" width="45" height="134" fill="#e7f4ec" stroke="#1a8f5f"/>
+  <rect x="612" y="697" width="14" height="44" fill="#e8f0fc" stroke="#2f6fd0"/>
+  <rect x="612" y="741" width="30" height="134" fill="#e7f4ec" stroke="#1a8f5f"/>
+  <rect x="662" y="741" width="20" height="134" fill="#fdecec" stroke="#c0392b"/>
   <circle cx="565" cy="896" r="6" fill="#6b4f2a"/>
   <text x="575" y="918" font-size="12">piano hinge</text>
 
   <g text-anchor="end" font-size="13">
-    <text x="545" y="500">Proton (row 1)</text>
-    <text x="545" y="634">DFAM + Model D (row 2)</text>
-    <text x="545" y="767" fill="#555">row 3 free (future)</text>
-    <text x="545" y="857">1U (free)</text>
+    <text x="545" y="500" fill="#555">row 1 free (future)</text>
+    <text x="545" y="634">Proton (row 2)</text>
+    <text x="545" y="723">1U brush panels</text>
+    <text x="545" y="812">DFAM + Model D (row 3)</text>
   </g>
 
   <line x1="480" y1="896" x2="565" y2="872" stroke="#555" stroke-width="2.5" stroke-dasharray="6 4"/>

@@ -14281,86 +14281,86 @@ facet normal 1 0 0
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 24.00 531.00 168.00
-  vertex 24.00 539.00 168.00
-  vertex 786.00 539.00 168.00
+  vertex 24.00 531.00 256.50
+  vertex 24.00 539.00 256.50
+  vertex 786.00 539.00 256.50
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 24.00 531.00 168.00
-  vertex 786.00 539.00 168.00
-  vertex 786.00 531.00 168.00
+  vertex 24.00 531.00 256.50
+  vertex 786.00 539.00 256.50
+  vertex 786.00 531.00 256.50
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 24.00 531.00 172.00
-  vertex 786.00 531.00 172.00
-  vertex 786.00 539.00 172.00
+  vertex 24.00 531.00 260.50
+  vertex 786.00 531.00 260.50
+  vertex 786.00 539.00 260.50
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 24.00 531.00 172.00
-  vertex 786.00 539.00 172.00
-  vertex 24.00 539.00 172.00
+  vertex 24.00 531.00 260.50
+  vertex 786.00 539.00 260.50
+  vertex 24.00 539.00 260.50
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 24.00 531.00 168.00
-  vertex 786.00 531.00 168.00
-  vertex 786.00 531.00 172.00
+  vertex 24.00 531.00 256.50
+  vertex 786.00 531.00 256.50
+  vertex 786.00 531.00 260.50
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 24.00 531.00 168.00
-  vertex 786.00 531.00 172.00
-  vertex 24.00 531.00 172.00
+  vertex 24.00 531.00 256.50
+  vertex 786.00 531.00 260.50
+  vertex 24.00 531.00 260.50
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 24.00 539.00 168.00
-  vertex 24.00 539.00 172.00
-  vertex 786.00 539.00 172.00
+  vertex 24.00 539.00 256.50
+  vertex 24.00 539.00 260.50
+  vertex 786.00 539.00 260.50
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 24.00 539.00 168.00
-  vertex 786.00 539.00 172.00
-  vertex 786.00 539.00 168.00
+  vertex 24.00 539.00 256.50
+  vertex 786.00 539.00 260.50
+  vertex 786.00 539.00 256.50
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 24.00 531.00 168.00
-  vertex 24.00 531.00 172.00
-  vertex 24.00 539.00 172.00
+  vertex 24.00 531.00 256.50
+  vertex 24.00 531.00 260.50
+  vertex 24.00 539.00 260.50
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 24.00 531.00 168.00
-  vertex 24.00 539.00 172.00
-  vertex 24.00 539.00 168.00
+  vertex 24.00 531.00 256.50
+  vertex 24.00 539.00 260.50
+  vertex 24.00 539.00 256.50
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 786.00 531.00 168.00
-  vertex 786.00 539.00 168.00
-  vertex 786.00 539.00 172.00
+  vertex 786.00 531.00 256.50
+  vertex 786.00 539.00 256.50
+  vertex 786.00 539.00 260.50
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 786.00 531.00 168.00
-  vertex 786.00 539.00 172.00
-  vertex 786.00 531.00 172.00
+  vertex 786.00 531.00 256.50
+  vertex 786.00 539.00 260.50
+  vertex 786.00 531.00 260.50
  endloop
 endfacet
 facet normal 0 0 -1
@@ -14451,41 +14451,41 @@ facet normal 0 0 -1
  outer loop
   vertex 24.00 530.00 439.00
   vertex 24.00 533.00 439.00
-  vertex 430.40 533.00 439.00
+  vertex 786.00 533.00 439.00
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
   vertex 24.00 530.00 439.00
-  vertex 430.40 533.00 439.00
-  vertex 430.40 530.00 439.00
+  vertex 786.00 533.00 439.00
+  vertex 786.00 530.00 439.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
   vertex 24.00 530.00 568.00
-  vertex 430.40 530.00 568.00
-  vertex 430.40 533.00 568.00
+  vertex 786.00 530.00 568.00
+  vertex 786.00 533.00 568.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
   vertex 24.00 530.00 568.00
-  vertex 430.40 533.00 568.00
+  vertex 786.00 533.00 568.00
   vertex 24.00 533.00 568.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
   vertex 24.00 530.00 439.00
-  vertex 430.40 530.00 439.00
-  vertex 430.40 530.00 568.00
+  vertex 786.00 530.00 439.00
+  vertex 786.00 530.00 568.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
   vertex 24.00 530.00 439.00
-  vertex 430.40 530.00 568.00
+  vertex 786.00 530.00 568.00
   vertex 24.00 530.00 568.00
  endloop
 endfacet
@@ -14493,14 +14493,14 @@ facet normal 0 1 0
  outer loop
   vertex 24.00 533.00 439.00
   vertex 24.00 533.00 568.00
-  vertex 430.40 533.00 568.00
+  vertex 786.00 533.00 568.00
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
   vertex 24.00 533.00 439.00
-  vertex 430.40 533.00 568.00
-  vertex 430.40 533.00 439.00
+  vertex 786.00 533.00 568.00
+  vertex 786.00 533.00 439.00
  endloop
 endfacet
 facet normal -1 0 0
@@ -14519,2190 +14519,6 @@ facet normal -1 0 0
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 430.40 530.00 439.00
-  vertex 430.40 533.00 439.00
-  vertex 430.40 533.00 568.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 430.40 530.00 439.00
-  vertex 430.40 533.00 568.00
-  vertex 430.40 530.00 568.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 43.40 512.00 466.50
-  vertex 43.40 530.00 466.50
-  vertex 55.40 530.00 466.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 43.40 512.00 466.50
-  vertex 55.40 530.00 466.50
-  vertex 55.40 512.00 466.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 43.40 512.00 478.50
-  vertex 55.40 512.00 478.50
-  vertex 55.40 530.00 478.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 43.40 512.00 478.50
-  vertex 55.40 530.00 478.50
-  vertex 43.40 530.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 43.40 512.00 466.50
-  vertex 55.40 512.00 466.50
-  vertex 55.40 512.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 43.40 512.00 466.50
-  vertex 55.40 512.00 478.50
-  vertex 43.40 512.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 43.40 530.00 466.50
-  vertex 43.40 530.00 478.50
-  vertex 55.40 530.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 43.40 530.00 466.50
-  vertex 55.40 530.00 478.50
-  vertex 55.40 530.00 466.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 43.40 512.00 466.50
-  vertex 43.40 512.00 478.50
-  vertex 43.40 530.00 478.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 43.40 512.00 466.50
-  vertex 43.40 530.00 478.50
-  vertex 43.40 530.00 466.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 55.40 512.00 466.50
-  vertex 55.40 530.00 466.50
-  vertex 55.40 530.00 478.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 55.40 512.00 466.50
-  vertex 55.40 530.00 478.50
-  vertex 55.40 512.00 478.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 43.40 512.00 497.50
-  vertex 43.40 530.00 497.50
-  vertex 55.40 530.00 497.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 43.40 512.00 497.50
-  vertex 55.40 530.00 497.50
-  vertex 55.40 512.00 497.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 43.40 512.00 509.50
-  vertex 55.40 512.00 509.50
-  vertex 55.40 530.00 509.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 43.40 512.00 509.50
-  vertex 55.40 530.00 509.50
-  vertex 43.40 530.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 43.40 512.00 497.50
-  vertex 55.40 512.00 497.50
-  vertex 55.40 512.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 43.40 512.00 497.50
-  vertex 55.40 512.00 509.50
-  vertex 43.40 512.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 43.40 530.00 497.50
-  vertex 43.40 530.00 509.50
-  vertex 55.40 530.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 43.40 530.00 497.50
-  vertex 55.40 530.00 509.50
-  vertex 55.40 530.00 497.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 43.40 512.00 497.50
-  vertex 43.40 512.00 509.50
-  vertex 43.40 530.00 509.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 43.40 512.00 497.50
-  vertex 43.40 530.00 509.50
-  vertex 43.40 530.00 497.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 55.40 512.00 497.50
-  vertex 55.40 530.00 497.50
-  vertex 55.40 530.00 509.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 55.40 512.00 497.50
-  vertex 55.40 530.00 509.50
-  vertex 55.40 512.00 509.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 43.40 512.00 528.50
-  vertex 43.40 530.00 528.50
-  vertex 55.40 530.00 528.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 43.40 512.00 528.50
-  vertex 55.40 530.00 528.50
-  vertex 55.40 512.00 528.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 43.40 512.00 540.50
-  vertex 55.40 512.00 540.50
-  vertex 55.40 530.00 540.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 43.40 512.00 540.50
-  vertex 55.40 530.00 540.50
-  vertex 43.40 530.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 43.40 512.00 528.50
-  vertex 55.40 512.00 528.50
-  vertex 55.40 512.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 43.40 512.00 528.50
-  vertex 55.40 512.00 540.50
-  vertex 43.40 512.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 43.40 530.00 528.50
-  vertex 43.40 530.00 540.50
-  vertex 55.40 530.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 43.40 530.00 528.50
-  vertex 55.40 530.00 540.50
-  vertex 55.40 530.00 528.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 43.40 512.00 528.50
-  vertex 43.40 512.00 540.50
-  vertex 43.40 530.00 540.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 43.40 512.00 528.50
-  vertex 43.40 530.00 540.50
-  vertex 43.40 530.00 528.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 55.40 512.00 528.50
-  vertex 55.40 530.00 528.50
-  vertex 55.40 530.00 540.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 55.40 512.00 528.50
-  vertex 55.40 530.00 540.50
-  vertex 55.40 512.00 540.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 94.20 512.00 466.50
-  vertex 94.20 530.00 466.50
-  vertex 106.20 530.00 466.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 94.20 512.00 466.50
-  vertex 106.20 530.00 466.50
-  vertex 106.20 512.00 466.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 94.20 512.00 478.50
-  vertex 106.20 512.00 478.50
-  vertex 106.20 530.00 478.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 94.20 512.00 478.50
-  vertex 106.20 530.00 478.50
-  vertex 94.20 530.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 94.20 512.00 466.50
-  vertex 106.20 512.00 466.50
-  vertex 106.20 512.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 94.20 512.00 466.50
-  vertex 106.20 512.00 478.50
-  vertex 94.20 512.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 94.20 530.00 466.50
-  vertex 94.20 530.00 478.50
-  vertex 106.20 530.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 94.20 530.00 466.50
-  vertex 106.20 530.00 478.50
-  vertex 106.20 530.00 466.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 94.20 512.00 466.50
-  vertex 94.20 512.00 478.50
-  vertex 94.20 530.00 478.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 94.20 512.00 466.50
-  vertex 94.20 530.00 478.50
-  vertex 94.20 530.00 466.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 106.20 512.00 466.50
-  vertex 106.20 530.00 466.50
-  vertex 106.20 530.00 478.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 106.20 512.00 466.50
-  vertex 106.20 530.00 478.50
-  vertex 106.20 512.00 478.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 94.20 512.00 497.50
-  vertex 94.20 530.00 497.50
-  vertex 106.20 530.00 497.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 94.20 512.00 497.50
-  vertex 106.20 530.00 497.50
-  vertex 106.20 512.00 497.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 94.20 512.00 509.50
-  vertex 106.20 512.00 509.50
-  vertex 106.20 530.00 509.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 94.20 512.00 509.50
-  vertex 106.20 530.00 509.50
-  vertex 94.20 530.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 94.20 512.00 497.50
-  vertex 106.20 512.00 497.50
-  vertex 106.20 512.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 94.20 512.00 497.50
-  vertex 106.20 512.00 509.50
-  vertex 94.20 512.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 94.20 530.00 497.50
-  vertex 94.20 530.00 509.50
-  vertex 106.20 530.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 94.20 530.00 497.50
-  vertex 106.20 530.00 509.50
-  vertex 106.20 530.00 497.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 94.20 512.00 497.50
-  vertex 94.20 512.00 509.50
-  vertex 94.20 530.00 509.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 94.20 512.00 497.50
-  vertex 94.20 530.00 509.50
-  vertex 94.20 530.00 497.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 106.20 512.00 497.50
-  vertex 106.20 530.00 497.50
-  vertex 106.20 530.00 509.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 106.20 512.00 497.50
-  vertex 106.20 530.00 509.50
-  vertex 106.20 512.00 509.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 94.20 512.00 528.50
-  vertex 94.20 530.00 528.50
-  vertex 106.20 530.00 528.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 94.20 512.00 528.50
-  vertex 106.20 530.00 528.50
-  vertex 106.20 512.00 528.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 94.20 512.00 540.50
-  vertex 106.20 512.00 540.50
-  vertex 106.20 530.00 540.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 94.20 512.00 540.50
-  vertex 106.20 530.00 540.50
-  vertex 94.20 530.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 94.20 512.00 528.50
-  vertex 106.20 512.00 528.50
-  vertex 106.20 512.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 94.20 512.00 528.50
-  vertex 106.20 512.00 540.50
-  vertex 94.20 512.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 94.20 530.00 528.50
-  vertex 94.20 530.00 540.50
-  vertex 106.20 530.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 94.20 530.00 528.50
-  vertex 106.20 530.00 540.50
-  vertex 106.20 530.00 528.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 94.20 512.00 528.50
-  vertex 94.20 512.00 540.50
-  vertex 94.20 530.00 540.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 94.20 512.00 528.50
-  vertex 94.20 530.00 540.50
-  vertex 94.20 530.00 528.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 106.20 512.00 528.50
-  vertex 106.20 530.00 528.50
-  vertex 106.20 530.00 540.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 106.20 512.00 528.50
-  vertex 106.20 530.00 540.50
-  vertex 106.20 512.00 540.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 145.00 512.00 466.50
-  vertex 145.00 530.00 466.50
-  vertex 157.00 530.00 466.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 145.00 512.00 466.50
-  vertex 157.00 530.00 466.50
-  vertex 157.00 512.00 466.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 145.00 512.00 478.50
-  vertex 157.00 512.00 478.50
-  vertex 157.00 530.00 478.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 145.00 512.00 478.50
-  vertex 157.00 530.00 478.50
-  vertex 145.00 530.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 145.00 512.00 466.50
-  vertex 157.00 512.00 466.50
-  vertex 157.00 512.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 145.00 512.00 466.50
-  vertex 157.00 512.00 478.50
-  vertex 145.00 512.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 145.00 530.00 466.50
-  vertex 145.00 530.00 478.50
-  vertex 157.00 530.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 145.00 530.00 466.50
-  vertex 157.00 530.00 478.50
-  vertex 157.00 530.00 466.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 145.00 512.00 466.50
-  vertex 145.00 512.00 478.50
-  vertex 145.00 530.00 478.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 145.00 512.00 466.50
-  vertex 145.00 530.00 478.50
-  vertex 145.00 530.00 466.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 157.00 512.00 466.50
-  vertex 157.00 530.00 466.50
-  vertex 157.00 530.00 478.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 157.00 512.00 466.50
-  vertex 157.00 530.00 478.50
-  vertex 157.00 512.00 478.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 145.00 512.00 497.50
-  vertex 145.00 530.00 497.50
-  vertex 157.00 530.00 497.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 145.00 512.00 497.50
-  vertex 157.00 530.00 497.50
-  vertex 157.00 512.00 497.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 145.00 512.00 509.50
-  vertex 157.00 512.00 509.50
-  vertex 157.00 530.00 509.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 145.00 512.00 509.50
-  vertex 157.00 530.00 509.50
-  vertex 145.00 530.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 145.00 512.00 497.50
-  vertex 157.00 512.00 497.50
-  vertex 157.00 512.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 145.00 512.00 497.50
-  vertex 157.00 512.00 509.50
-  vertex 145.00 512.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 145.00 530.00 497.50
-  vertex 145.00 530.00 509.50
-  vertex 157.00 530.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 145.00 530.00 497.50
-  vertex 157.00 530.00 509.50
-  vertex 157.00 530.00 497.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 145.00 512.00 497.50
-  vertex 145.00 512.00 509.50
-  vertex 145.00 530.00 509.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 145.00 512.00 497.50
-  vertex 145.00 530.00 509.50
-  vertex 145.00 530.00 497.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 157.00 512.00 497.50
-  vertex 157.00 530.00 497.50
-  vertex 157.00 530.00 509.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 157.00 512.00 497.50
-  vertex 157.00 530.00 509.50
-  vertex 157.00 512.00 509.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 145.00 512.00 528.50
-  vertex 145.00 530.00 528.50
-  vertex 157.00 530.00 528.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 145.00 512.00 528.50
-  vertex 157.00 530.00 528.50
-  vertex 157.00 512.00 528.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 145.00 512.00 540.50
-  vertex 157.00 512.00 540.50
-  vertex 157.00 530.00 540.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 145.00 512.00 540.50
-  vertex 157.00 530.00 540.50
-  vertex 145.00 530.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 145.00 512.00 528.50
-  vertex 157.00 512.00 528.50
-  vertex 157.00 512.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 145.00 512.00 528.50
-  vertex 157.00 512.00 540.50
-  vertex 145.00 512.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 145.00 530.00 528.50
-  vertex 145.00 530.00 540.50
-  vertex 157.00 530.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 145.00 530.00 528.50
-  vertex 157.00 530.00 540.50
-  vertex 157.00 530.00 528.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 145.00 512.00 528.50
-  vertex 145.00 512.00 540.50
-  vertex 145.00 530.00 540.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 145.00 512.00 528.50
-  vertex 145.00 530.00 540.50
-  vertex 145.00 530.00 528.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 157.00 512.00 528.50
-  vertex 157.00 530.00 528.50
-  vertex 157.00 530.00 540.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 157.00 512.00 528.50
-  vertex 157.00 530.00 540.50
-  vertex 157.00 512.00 540.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 195.80 512.00 466.50
-  vertex 195.80 530.00 466.50
-  vertex 207.80 530.00 466.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 195.80 512.00 466.50
-  vertex 207.80 530.00 466.50
-  vertex 207.80 512.00 466.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 195.80 512.00 478.50
-  vertex 207.80 512.00 478.50
-  vertex 207.80 530.00 478.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 195.80 512.00 478.50
-  vertex 207.80 530.00 478.50
-  vertex 195.80 530.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 195.80 512.00 466.50
-  vertex 207.80 512.00 466.50
-  vertex 207.80 512.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 195.80 512.00 466.50
-  vertex 207.80 512.00 478.50
-  vertex 195.80 512.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 195.80 530.00 466.50
-  vertex 195.80 530.00 478.50
-  vertex 207.80 530.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 195.80 530.00 466.50
-  vertex 207.80 530.00 478.50
-  vertex 207.80 530.00 466.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 195.80 512.00 466.50
-  vertex 195.80 512.00 478.50
-  vertex 195.80 530.00 478.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 195.80 512.00 466.50
-  vertex 195.80 530.00 478.50
-  vertex 195.80 530.00 466.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 207.80 512.00 466.50
-  vertex 207.80 530.00 466.50
-  vertex 207.80 530.00 478.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 207.80 512.00 466.50
-  vertex 207.80 530.00 478.50
-  vertex 207.80 512.00 478.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 195.80 512.00 497.50
-  vertex 195.80 530.00 497.50
-  vertex 207.80 530.00 497.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 195.80 512.00 497.50
-  vertex 207.80 530.00 497.50
-  vertex 207.80 512.00 497.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 195.80 512.00 509.50
-  vertex 207.80 512.00 509.50
-  vertex 207.80 530.00 509.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 195.80 512.00 509.50
-  vertex 207.80 530.00 509.50
-  vertex 195.80 530.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 195.80 512.00 497.50
-  vertex 207.80 512.00 497.50
-  vertex 207.80 512.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 195.80 512.00 497.50
-  vertex 207.80 512.00 509.50
-  vertex 195.80 512.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 195.80 530.00 497.50
-  vertex 195.80 530.00 509.50
-  vertex 207.80 530.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 195.80 530.00 497.50
-  vertex 207.80 530.00 509.50
-  vertex 207.80 530.00 497.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 195.80 512.00 497.50
-  vertex 195.80 512.00 509.50
-  vertex 195.80 530.00 509.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 195.80 512.00 497.50
-  vertex 195.80 530.00 509.50
-  vertex 195.80 530.00 497.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 207.80 512.00 497.50
-  vertex 207.80 530.00 497.50
-  vertex 207.80 530.00 509.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 207.80 512.00 497.50
-  vertex 207.80 530.00 509.50
-  vertex 207.80 512.00 509.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 195.80 512.00 528.50
-  vertex 195.80 530.00 528.50
-  vertex 207.80 530.00 528.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 195.80 512.00 528.50
-  vertex 207.80 530.00 528.50
-  vertex 207.80 512.00 528.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 195.80 512.00 540.50
-  vertex 207.80 512.00 540.50
-  vertex 207.80 530.00 540.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 195.80 512.00 540.50
-  vertex 207.80 530.00 540.50
-  vertex 195.80 530.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 195.80 512.00 528.50
-  vertex 207.80 512.00 528.50
-  vertex 207.80 512.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 195.80 512.00 528.50
-  vertex 207.80 512.00 540.50
-  vertex 195.80 512.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 195.80 530.00 528.50
-  vertex 195.80 530.00 540.50
-  vertex 207.80 530.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 195.80 530.00 528.50
-  vertex 207.80 530.00 540.50
-  vertex 207.80 530.00 528.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 195.80 512.00 528.50
-  vertex 195.80 512.00 540.50
-  vertex 195.80 530.00 540.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 195.80 512.00 528.50
-  vertex 195.80 530.00 540.50
-  vertex 195.80 530.00 528.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 207.80 512.00 528.50
-  vertex 207.80 530.00 528.50
-  vertex 207.80 530.00 540.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 207.80 512.00 528.50
-  vertex 207.80 530.00 540.50
-  vertex 207.80 512.00 540.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 246.60 512.00 466.50
-  vertex 246.60 530.00 466.50
-  vertex 258.60 530.00 466.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 246.60 512.00 466.50
-  vertex 258.60 530.00 466.50
-  vertex 258.60 512.00 466.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 246.60 512.00 478.50
-  vertex 258.60 512.00 478.50
-  vertex 258.60 530.00 478.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 246.60 512.00 478.50
-  vertex 258.60 530.00 478.50
-  vertex 246.60 530.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 246.60 512.00 466.50
-  vertex 258.60 512.00 466.50
-  vertex 258.60 512.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 246.60 512.00 466.50
-  vertex 258.60 512.00 478.50
-  vertex 246.60 512.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 246.60 530.00 466.50
-  vertex 246.60 530.00 478.50
-  vertex 258.60 530.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 246.60 530.00 466.50
-  vertex 258.60 530.00 478.50
-  vertex 258.60 530.00 466.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 246.60 512.00 466.50
-  vertex 246.60 512.00 478.50
-  vertex 246.60 530.00 478.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 246.60 512.00 466.50
-  vertex 246.60 530.00 478.50
-  vertex 246.60 530.00 466.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 258.60 512.00 466.50
-  vertex 258.60 530.00 466.50
-  vertex 258.60 530.00 478.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 258.60 512.00 466.50
-  vertex 258.60 530.00 478.50
-  vertex 258.60 512.00 478.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 246.60 512.00 497.50
-  vertex 246.60 530.00 497.50
-  vertex 258.60 530.00 497.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 246.60 512.00 497.50
-  vertex 258.60 530.00 497.50
-  vertex 258.60 512.00 497.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 246.60 512.00 509.50
-  vertex 258.60 512.00 509.50
-  vertex 258.60 530.00 509.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 246.60 512.00 509.50
-  vertex 258.60 530.00 509.50
-  vertex 246.60 530.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 246.60 512.00 497.50
-  vertex 258.60 512.00 497.50
-  vertex 258.60 512.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 246.60 512.00 497.50
-  vertex 258.60 512.00 509.50
-  vertex 246.60 512.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 246.60 530.00 497.50
-  vertex 246.60 530.00 509.50
-  vertex 258.60 530.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 246.60 530.00 497.50
-  vertex 258.60 530.00 509.50
-  vertex 258.60 530.00 497.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 246.60 512.00 497.50
-  vertex 246.60 512.00 509.50
-  vertex 246.60 530.00 509.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 246.60 512.00 497.50
-  vertex 246.60 530.00 509.50
-  vertex 246.60 530.00 497.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 258.60 512.00 497.50
-  vertex 258.60 530.00 497.50
-  vertex 258.60 530.00 509.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 258.60 512.00 497.50
-  vertex 258.60 530.00 509.50
-  vertex 258.60 512.00 509.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 246.60 512.00 528.50
-  vertex 246.60 530.00 528.50
-  vertex 258.60 530.00 528.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 246.60 512.00 528.50
-  vertex 258.60 530.00 528.50
-  vertex 258.60 512.00 528.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 246.60 512.00 540.50
-  vertex 258.60 512.00 540.50
-  vertex 258.60 530.00 540.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 246.60 512.00 540.50
-  vertex 258.60 530.00 540.50
-  vertex 246.60 530.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 246.60 512.00 528.50
-  vertex 258.60 512.00 528.50
-  vertex 258.60 512.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 246.60 512.00 528.50
-  vertex 258.60 512.00 540.50
-  vertex 246.60 512.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 246.60 530.00 528.50
-  vertex 246.60 530.00 540.50
-  vertex 258.60 530.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 246.60 530.00 528.50
-  vertex 258.60 530.00 540.50
-  vertex 258.60 530.00 528.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 246.60 512.00 528.50
-  vertex 246.60 512.00 540.50
-  vertex 246.60 530.00 540.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 246.60 512.00 528.50
-  vertex 246.60 530.00 540.50
-  vertex 246.60 530.00 528.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 258.60 512.00 528.50
-  vertex 258.60 530.00 528.50
-  vertex 258.60 530.00 540.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 258.60 512.00 528.50
-  vertex 258.60 530.00 540.50
-  vertex 258.60 512.00 540.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 297.40 512.00 466.50
-  vertex 297.40 530.00 466.50
-  vertex 309.40 530.00 466.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 297.40 512.00 466.50
-  vertex 309.40 530.00 466.50
-  vertex 309.40 512.00 466.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 297.40 512.00 478.50
-  vertex 309.40 512.00 478.50
-  vertex 309.40 530.00 478.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 297.40 512.00 478.50
-  vertex 309.40 530.00 478.50
-  vertex 297.40 530.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 297.40 512.00 466.50
-  vertex 309.40 512.00 466.50
-  vertex 309.40 512.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 297.40 512.00 466.50
-  vertex 309.40 512.00 478.50
-  vertex 297.40 512.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 297.40 530.00 466.50
-  vertex 297.40 530.00 478.50
-  vertex 309.40 530.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 297.40 530.00 466.50
-  vertex 309.40 530.00 478.50
-  vertex 309.40 530.00 466.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 297.40 512.00 466.50
-  vertex 297.40 512.00 478.50
-  vertex 297.40 530.00 478.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 297.40 512.00 466.50
-  vertex 297.40 530.00 478.50
-  vertex 297.40 530.00 466.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 309.40 512.00 466.50
-  vertex 309.40 530.00 466.50
-  vertex 309.40 530.00 478.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 309.40 512.00 466.50
-  vertex 309.40 530.00 478.50
-  vertex 309.40 512.00 478.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 297.40 512.00 497.50
-  vertex 297.40 530.00 497.50
-  vertex 309.40 530.00 497.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 297.40 512.00 497.50
-  vertex 309.40 530.00 497.50
-  vertex 309.40 512.00 497.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 297.40 512.00 509.50
-  vertex 309.40 512.00 509.50
-  vertex 309.40 530.00 509.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 297.40 512.00 509.50
-  vertex 309.40 530.00 509.50
-  vertex 297.40 530.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 297.40 512.00 497.50
-  vertex 309.40 512.00 497.50
-  vertex 309.40 512.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 297.40 512.00 497.50
-  vertex 309.40 512.00 509.50
-  vertex 297.40 512.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 297.40 530.00 497.50
-  vertex 297.40 530.00 509.50
-  vertex 309.40 530.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 297.40 530.00 497.50
-  vertex 309.40 530.00 509.50
-  vertex 309.40 530.00 497.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 297.40 512.00 497.50
-  vertex 297.40 512.00 509.50
-  vertex 297.40 530.00 509.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 297.40 512.00 497.50
-  vertex 297.40 530.00 509.50
-  vertex 297.40 530.00 497.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 309.40 512.00 497.50
-  vertex 309.40 530.00 497.50
-  vertex 309.40 530.00 509.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 309.40 512.00 497.50
-  vertex 309.40 530.00 509.50
-  vertex 309.40 512.00 509.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 297.40 512.00 528.50
-  vertex 297.40 530.00 528.50
-  vertex 309.40 530.00 528.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 297.40 512.00 528.50
-  vertex 309.40 530.00 528.50
-  vertex 309.40 512.00 528.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 297.40 512.00 540.50
-  vertex 309.40 512.00 540.50
-  vertex 309.40 530.00 540.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 297.40 512.00 540.50
-  vertex 309.40 530.00 540.50
-  vertex 297.40 530.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 297.40 512.00 528.50
-  vertex 309.40 512.00 528.50
-  vertex 309.40 512.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 297.40 512.00 528.50
-  vertex 309.40 512.00 540.50
-  vertex 297.40 512.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 297.40 530.00 528.50
-  vertex 297.40 530.00 540.50
-  vertex 309.40 530.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 297.40 530.00 528.50
-  vertex 309.40 530.00 540.50
-  vertex 309.40 530.00 528.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 297.40 512.00 528.50
-  vertex 297.40 512.00 540.50
-  vertex 297.40 530.00 540.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 297.40 512.00 528.50
-  vertex 297.40 530.00 540.50
-  vertex 297.40 530.00 528.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 309.40 512.00 528.50
-  vertex 309.40 530.00 528.50
-  vertex 309.40 530.00 540.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 309.40 512.00 528.50
-  vertex 309.40 530.00 540.50
-  vertex 309.40 512.00 540.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 348.20 512.00 466.50
-  vertex 348.20 530.00 466.50
-  vertex 360.20 530.00 466.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 348.20 512.00 466.50
-  vertex 360.20 530.00 466.50
-  vertex 360.20 512.00 466.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 348.20 512.00 478.50
-  vertex 360.20 512.00 478.50
-  vertex 360.20 530.00 478.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 348.20 512.00 478.50
-  vertex 360.20 530.00 478.50
-  vertex 348.20 530.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 348.20 512.00 466.50
-  vertex 360.20 512.00 466.50
-  vertex 360.20 512.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 348.20 512.00 466.50
-  vertex 360.20 512.00 478.50
-  vertex 348.20 512.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 348.20 530.00 466.50
-  vertex 348.20 530.00 478.50
-  vertex 360.20 530.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 348.20 530.00 466.50
-  vertex 360.20 530.00 478.50
-  vertex 360.20 530.00 466.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 348.20 512.00 466.50
-  vertex 348.20 512.00 478.50
-  vertex 348.20 530.00 478.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 348.20 512.00 466.50
-  vertex 348.20 530.00 478.50
-  vertex 348.20 530.00 466.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 360.20 512.00 466.50
-  vertex 360.20 530.00 466.50
-  vertex 360.20 530.00 478.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 360.20 512.00 466.50
-  vertex 360.20 530.00 478.50
-  vertex 360.20 512.00 478.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 348.20 512.00 497.50
-  vertex 348.20 530.00 497.50
-  vertex 360.20 530.00 497.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 348.20 512.00 497.50
-  vertex 360.20 530.00 497.50
-  vertex 360.20 512.00 497.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 348.20 512.00 509.50
-  vertex 360.20 512.00 509.50
-  vertex 360.20 530.00 509.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 348.20 512.00 509.50
-  vertex 360.20 530.00 509.50
-  vertex 348.20 530.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 348.20 512.00 497.50
-  vertex 360.20 512.00 497.50
-  vertex 360.20 512.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 348.20 512.00 497.50
-  vertex 360.20 512.00 509.50
-  vertex 348.20 512.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 348.20 530.00 497.50
-  vertex 348.20 530.00 509.50
-  vertex 360.20 530.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 348.20 530.00 497.50
-  vertex 360.20 530.00 509.50
-  vertex 360.20 530.00 497.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 348.20 512.00 497.50
-  vertex 348.20 512.00 509.50
-  vertex 348.20 530.00 509.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 348.20 512.00 497.50
-  vertex 348.20 530.00 509.50
-  vertex 348.20 530.00 497.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 360.20 512.00 497.50
-  vertex 360.20 530.00 497.50
-  vertex 360.20 530.00 509.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 360.20 512.00 497.50
-  vertex 360.20 530.00 509.50
-  vertex 360.20 512.00 509.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 348.20 512.00 528.50
-  vertex 348.20 530.00 528.50
-  vertex 360.20 530.00 528.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 348.20 512.00 528.50
-  vertex 360.20 530.00 528.50
-  vertex 360.20 512.00 528.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 348.20 512.00 540.50
-  vertex 360.20 512.00 540.50
-  vertex 360.20 530.00 540.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 348.20 512.00 540.50
-  vertex 360.20 530.00 540.50
-  vertex 348.20 530.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 348.20 512.00 528.50
-  vertex 360.20 512.00 528.50
-  vertex 360.20 512.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 348.20 512.00 528.50
-  vertex 360.20 512.00 540.50
-  vertex 348.20 512.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 348.20 530.00 528.50
-  vertex 348.20 530.00 540.50
-  vertex 360.20 530.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 348.20 530.00 528.50
-  vertex 360.20 530.00 540.50
-  vertex 360.20 530.00 528.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 348.20 512.00 528.50
-  vertex 348.20 512.00 540.50
-  vertex 348.20 530.00 540.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 348.20 512.00 528.50
-  vertex 348.20 530.00 540.50
-  vertex 348.20 530.00 528.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 360.20 512.00 528.50
-  vertex 360.20 530.00 528.50
-  vertex 360.20 530.00 540.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 360.20 512.00 528.50
-  vertex 360.20 530.00 540.50
-  vertex 360.20 512.00 540.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 399.00 512.00 466.50
-  vertex 399.00 530.00 466.50
-  vertex 411.00 530.00 466.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 399.00 512.00 466.50
-  vertex 411.00 530.00 466.50
-  vertex 411.00 512.00 466.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 399.00 512.00 478.50
-  vertex 411.00 512.00 478.50
-  vertex 411.00 530.00 478.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 399.00 512.00 478.50
-  vertex 411.00 530.00 478.50
-  vertex 399.00 530.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 399.00 512.00 466.50
-  vertex 411.00 512.00 466.50
-  vertex 411.00 512.00 478.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 399.00 512.00 466.50
-  vertex 411.00 512.00 478.50
-  vertex 399.00 512.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 399.00 530.00 466.50
-  vertex 399.00 530.00 478.50
-  vertex 411.00 530.00 478.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 399.00 530.00 466.50
-  vertex 411.00 530.00 478.50
-  vertex 411.00 530.00 466.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 399.00 512.00 466.50
-  vertex 399.00 512.00 478.50
-  vertex 399.00 530.00 478.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 399.00 512.00 466.50
-  vertex 399.00 530.00 478.50
-  vertex 399.00 530.00 466.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 411.00 512.00 466.50
-  vertex 411.00 530.00 466.50
-  vertex 411.00 530.00 478.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 411.00 512.00 466.50
-  vertex 411.00 530.00 478.50
-  vertex 411.00 512.00 478.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 399.00 512.00 497.50
-  vertex 399.00 530.00 497.50
-  vertex 411.00 530.00 497.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 399.00 512.00 497.50
-  vertex 411.00 530.00 497.50
-  vertex 411.00 512.00 497.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 399.00 512.00 509.50
-  vertex 411.00 512.00 509.50
-  vertex 411.00 530.00 509.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 399.00 512.00 509.50
-  vertex 411.00 530.00 509.50
-  vertex 399.00 530.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 399.00 512.00 497.50
-  vertex 411.00 512.00 497.50
-  vertex 411.00 512.00 509.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 399.00 512.00 497.50
-  vertex 411.00 512.00 509.50
-  vertex 399.00 512.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 399.00 530.00 497.50
-  vertex 399.00 530.00 509.50
-  vertex 411.00 530.00 509.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 399.00 530.00 497.50
-  vertex 411.00 530.00 509.50
-  vertex 411.00 530.00 497.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 399.00 512.00 497.50
-  vertex 399.00 512.00 509.50
-  vertex 399.00 530.00 509.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 399.00 512.00 497.50
-  vertex 399.00 530.00 509.50
-  vertex 399.00 530.00 497.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 411.00 512.00 497.50
-  vertex 411.00 530.00 497.50
-  vertex 411.00 530.00 509.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 411.00 512.00 497.50
-  vertex 411.00 530.00 509.50
-  vertex 411.00 512.00 509.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 399.00 512.00 528.50
-  vertex 399.00 530.00 528.50
-  vertex 411.00 530.00 528.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 399.00 512.00 528.50
-  vertex 411.00 530.00 528.50
-  vertex 411.00 512.00 528.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 399.00 512.00 540.50
-  vertex 411.00 512.00 540.50
-  vertex 411.00 530.00 540.50
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 399.00 512.00 540.50
-  vertex 411.00 530.00 540.50
-  vertex 399.00 530.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 399.00 512.00 528.50
-  vertex 411.00 512.00 528.50
-  vertex 411.00 512.00 540.50
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 399.00 512.00 528.50
-  vertex 411.00 512.00 540.50
-  vertex 399.00 512.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 399.00 530.00 528.50
-  vertex 399.00 530.00 540.50
-  vertex 411.00 530.00 540.50
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 399.00 530.00 528.50
-  vertex 411.00 530.00 540.50
-  vertex 411.00 530.00 528.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 399.00 512.00 528.50
-  vertex 399.00 512.00 540.50
-  vertex 399.00 530.00 540.50
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 399.00 512.00 528.50
-  vertex 399.00 530.00 540.50
-  vertex 399.00 530.00 528.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 411.00 512.00 528.50
-  vertex 411.00 530.00 528.50
-  vertex 411.00 530.00 540.50
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 411.00 512.00 528.50
-  vertex 411.00 530.00 540.50
-  vertex 411.00 512.00 540.50
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 430.40 530.00 439.00
-  vertex 430.40 533.00 439.00
-  vertex 460.88 533.00 439.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 430.40 530.00 439.00
-  vertex 460.88 533.00 439.00
-  vertex 460.88 530.00 439.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 430.40 530.00 568.00
-  vertex 460.88 530.00 568.00
-  vertex 460.88 533.00 568.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 430.40 530.00 568.00
-  vertex 460.88 533.00 568.00
-  vertex 430.40 533.00 568.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 430.40 530.00 439.00
-  vertex 460.88 530.00 439.00
-  vertex 460.88 530.00 568.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 430.40 530.00 439.00
-  vertex 460.88 530.00 568.00
-  vertex 430.40 530.00 568.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 430.40 533.00 439.00
-  vertex 430.40 533.00 568.00
-  vertex 460.88 533.00 568.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 430.40 533.00 439.00
-  vertex 460.88 533.00 568.00
-  vertex 460.88 533.00 439.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 430.40 530.00 439.00
-  vertex 430.40 530.00 568.00
-  vertex 430.40 533.00 568.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 430.40 530.00 439.00
-  vertex 430.40 533.00 568.00
-  vertex 430.40 533.00 439.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 460.88 530.00 439.00
-  vertex 460.88 533.00 439.00
-  vertex 460.88 533.00 568.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 460.88 530.00 439.00
-  vertex 460.88 533.00 568.00
-  vertex 460.88 530.00 568.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 460.88 530.00 439.00
-  vertex 460.88 533.00 439.00
-  vertex 786.00 533.00 439.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 460.88 530.00 439.00
-  vertex 786.00 533.00 439.00
-  vertex 786.00 530.00 439.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 460.88 530.00 568.00
-  vertex 786.00 530.00 568.00
-  vertex 786.00 533.00 568.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 460.88 530.00 568.00
-  vertex 786.00 533.00 568.00
-  vertex 460.88 533.00 568.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 460.88 530.00 439.00
-  vertex 786.00 530.00 439.00
-  vertex 786.00 530.00 568.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 460.88 530.00 439.00
-  vertex 786.00 530.00 568.00
-  vertex 460.88 530.00 568.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 460.88 533.00 439.00
-  vertex 460.88 533.00 568.00
-  vertex 786.00 533.00 568.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 460.88 533.00 439.00
-  vertex 786.00 533.00 568.00
-  vertex 786.00 533.00 439.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 460.88 530.00 439.00
-  vertex 460.88 530.00 568.00
-  vertex 460.88 533.00 568.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 460.88 530.00 439.00
-  vertex 460.88 533.00 568.00
-  vertex 460.88 533.00 439.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
   vertex 786.00 530.00 439.00
   vertex 786.00 533.00 439.00
   vertex 786.00 533.00 568.00
@@ -16719,41 +14535,41 @@ facet normal 0 0 -1
  outer loop
   vertex 24.00 530.00 305.00
   vertex 24.00 533.00 305.00
-  vertex 328.80 533.00 305.00
+  vertex 430.40 533.00 305.00
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
   vertex 24.00 530.00 305.00
-  vertex 328.80 533.00 305.00
-  vertex 328.80 530.00 305.00
+  vertex 430.40 533.00 305.00
+  vertex 430.40 530.00 305.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
   vertex 24.00 530.00 435.00
-  vertex 328.80 530.00 435.00
-  vertex 328.80 533.00 435.00
+  vertex 430.40 530.00 435.00
+  vertex 430.40 533.00 435.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
   vertex 24.00 530.00 435.00
-  vertex 328.80 533.00 435.00
+  vertex 430.40 533.00 435.00
   vertex 24.00 533.00 435.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
   vertex 24.00 530.00 305.00
-  vertex 328.80 530.00 305.00
-  vertex 328.80 530.00 435.00
+  vertex 430.40 530.00 305.00
+  vertex 430.40 530.00 435.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
   vertex 24.00 530.00 305.00
-  vertex 328.80 530.00 435.00
+  vertex 430.40 530.00 435.00
   vertex 24.00 530.00 435.00
  endloop
 endfacet
@@ -16761,14 +14577,14 @@ facet normal 0 1 0
  outer loop
   vertex 24.00 533.00 305.00
   vertex 24.00 533.00 435.00
-  vertex 328.80 533.00 435.00
+  vertex 430.40 533.00 435.00
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
   vertex 24.00 533.00 305.00
-  vertex 328.80 533.00 435.00
-  vertex 328.80 533.00 305.00
+  vertex 430.40 533.00 435.00
+  vertex 430.40 533.00 305.00
  endloop
 endfacet
 facet normal -1 0 0
@@ -16787,16 +14603,16 @@ facet normal -1 0 0
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 328.80 530.00 305.00
-  vertex 328.80 533.00 305.00
-  vertex 328.80 533.00 435.00
+  vertex 430.40 530.00 305.00
+  vertex 430.40 533.00 305.00
+  vertex 430.40 533.00 435.00
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 328.80 530.00 305.00
-  vertex 328.80 533.00 435.00
-  vertex 328.80 530.00 435.00
+  vertex 430.40 530.00 305.00
+  vertex 430.40 533.00 435.00
+  vertex 430.40 530.00 435.00
  endloop
 endfacet
 facet normal 0 0 -1
@@ -18313,2004 +16129,576 @@ facet normal 1 0 0
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 328.80 530.00 305.00
-  vertex 328.80 533.00 305.00
-  vertex 359.28 533.00 305.00
+  vertex 348.20 512.00 332.67
+  vertex 348.20 530.00 332.67
+  vertex 360.20 530.00 332.67
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 328.80 530.00 305.00
-  vertex 359.28 533.00 305.00
-  vertex 359.28 530.00 305.00
+  vertex 348.20 512.00 332.67
+  vertex 360.20 530.00 332.67
+  vertex 360.20 512.00 332.67
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 328.80 530.00 435.00
-  vertex 359.28 530.00 435.00
-  vertex 359.28 533.00 435.00
+  vertex 348.20 512.00 344.67
+  vertex 360.20 512.00 344.67
+  vertex 360.20 530.00 344.67
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 328.80 530.00 435.00
-  vertex 359.28 533.00 435.00
-  vertex 328.80 533.00 435.00
+  vertex 348.20 512.00 344.67
+  vertex 360.20 530.00 344.67
+  vertex 348.20 530.00 344.67
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 328.80 530.00 305.00
-  vertex 359.28 530.00 305.00
-  vertex 359.28 530.00 435.00
+  vertex 348.20 512.00 332.67
+  vertex 360.20 512.00 332.67
+  vertex 360.20 512.00 344.67
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 328.80 530.00 305.00
-  vertex 359.28 530.00 435.00
-  vertex 328.80 530.00 435.00
+  vertex 348.20 512.00 332.67
+  vertex 360.20 512.00 344.67
+  vertex 348.20 512.00 344.67
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 328.80 533.00 305.00
-  vertex 328.80 533.00 435.00
-  vertex 359.28 533.00 435.00
+  vertex 348.20 530.00 332.67
+  vertex 348.20 530.00 344.67
+  vertex 360.20 530.00 344.67
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 328.80 533.00 305.00
-  vertex 359.28 533.00 435.00
-  vertex 359.28 533.00 305.00
+  vertex 348.20 530.00 332.67
+  vertex 360.20 530.00 344.67
+  vertex 360.20 530.00 332.67
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 328.80 530.00 305.00
-  vertex 328.80 530.00 435.00
-  vertex 328.80 533.00 435.00
+  vertex 348.20 512.00 332.67
+  vertex 348.20 512.00 344.67
+  vertex 348.20 530.00 344.67
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 328.80 530.00 305.00
-  vertex 328.80 533.00 435.00
-  vertex 328.80 533.00 305.00
+  vertex 348.20 512.00 332.67
+  vertex 348.20 530.00 344.67
+  vertex 348.20 530.00 332.67
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 359.28 530.00 305.00
-  vertex 359.28 533.00 305.00
-  vertex 359.28 533.00 435.00
+  vertex 360.20 512.00 332.67
+  vertex 360.20 530.00 332.67
+  vertex 360.20 530.00 344.67
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 359.28 530.00 305.00
-  vertex 359.28 533.00 435.00
-  vertex 359.28 530.00 435.00
+  vertex 360.20 512.00 332.67
+  vertex 360.20 530.00 344.67
+  vertex 360.20 512.00 344.67
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 359.28 530.00 305.00
-  vertex 359.28 533.00 305.00
-  vertex 714.88 533.00 305.00
+  vertex 348.20 512.00 364.00
+  vertex 348.20 530.00 364.00
+  vertex 360.20 530.00 364.00
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 359.28 530.00 305.00
-  vertex 714.88 533.00 305.00
-  vertex 714.88 530.00 305.00
+  vertex 348.20 512.00 364.00
+  vertex 360.20 530.00 364.00
+  vertex 360.20 512.00 364.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 359.28 530.00 435.00
-  vertex 714.88 530.00 435.00
-  vertex 714.88 533.00 435.00
+  vertex 348.20 512.00 376.00
+  vertex 360.20 512.00 376.00
+  vertex 360.20 530.00 376.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 359.28 530.00 435.00
-  vertex 714.88 533.00 435.00
-  vertex 359.28 533.00 435.00
+  vertex 348.20 512.00 376.00
+  vertex 360.20 530.00 376.00
+  vertex 348.20 530.00 376.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 359.28 530.00 305.00
-  vertex 714.88 530.00 305.00
-  vertex 714.88 530.00 435.00
+  vertex 348.20 512.00 364.00
+  vertex 360.20 512.00 364.00
+  vertex 360.20 512.00 376.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 359.28 530.00 305.00
-  vertex 714.88 530.00 435.00
-  vertex 359.28 530.00 435.00
+  vertex 348.20 512.00 364.00
+  vertex 360.20 512.00 376.00
+  vertex 348.20 512.00 376.00
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 359.28 533.00 305.00
-  vertex 359.28 533.00 435.00
-  vertex 714.88 533.00 435.00
+  vertex 348.20 530.00 364.00
+  vertex 348.20 530.00 376.00
+  vertex 360.20 530.00 376.00
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 359.28 533.00 305.00
-  vertex 714.88 533.00 435.00
-  vertex 714.88 533.00 305.00
+  vertex 348.20 530.00 364.00
+  vertex 360.20 530.00 376.00
+  vertex 360.20 530.00 364.00
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 359.28 530.00 305.00
-  vertex 359.28 530.00 435.00
-  vertex 359.28 533.00 435.00
+  vertex 348.20 512.00 364.00
+  vertex 348.20 512.00 376.00
+  vertex 348.20 530.00 376.00
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 359.28 530.00 305.00
-  vertex 359.28 533.00 435.00
-  vertex 359.28 533.00 305.00
+  vertex 348.20 512.00 364.00
+  vertex 348.20 530.00 376.00
+  vertex 348.20 530.00 364.00
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 714.88 530.00 305.00
-  vertex 714.88 533.00 305.00
-  vertex 714.88 533.00 435.00
+  vertex 360.20 512.00 364.00
+  vertex 360.20 530.00 364.00
+  vertex 360.20 530.00 376.00
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 714.88 530.00 305.00
-  vertex 714.88 533.00 435.00
-  vertex 714.88 530.00 435.00
+  vertex 360.20 512.00 364.00
+  vertex 360.20 530.00 376.00
+  vertex 360.20 512.00 376.00
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 378.68 512.00 332.67
-  vertex 378.68 530.00 332.67
-  vertex 390.68 530.00 332.67
+  vertex 348.20 512.00 395.33
+  vertex 348.20 530.00 395.33
+  vertex 360.20 530.00 395.33
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 378.68 512.00 332.67
-  vertex 390.68 530.00 332.67
-  vertex 390.68 512.00 332.67
+  vertex 348.20 512.00 395.33
+  vertex 360.20 530.00 395.33
+  vertex 360.20 512.00 395.33
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 378.68 512.00 344.67
-  vertex 390.68 512.00 344.67
-  vertex 390.68 530.00 344.67
+  vertex 348.20 512.00 407.33
+  vertex 360.20 512.00 407.33
+  vertex 360.20 530.00 407.33
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 378.68 512.00 344.67
-  vertex 390.68 530.00 344.67
-  vertex 378.68 530.00 344.67
+  vertex 348.20 512.00 407.33
+  vertex 360.20 530.00 407.33
+  vertex 348.20 530.00 407.33
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 378.68 512.00 332.67
-  vertex 390.68 512.00 332.67
-  vertex 390.68 512.00 344.67
+  vertex 348.20 512.00 395.33
+  vertex 360.20 512.00 395.33
+  vertex 360.20 512.00 407.33
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 378.68 512.00 332.67
-  vertex 390.68 512.00 344.67
-  vertex 378.68 512.00 344.67
+  vertex 348.20 512.00 395.33
+  vertex 360.20 512.00 407.33
+  vertex 348.20 512.00 407.33
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 378.68 530.00 332.67
-  vertex 378.68 530.00 344.67
-  vertex 390.68 530.00 344.67
+  vertex 348.20 530.00 395.33
+  vertex 348.20 530.00 407.33
+  vertex 360.20 530.00 407.33
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 378.68 530.00 332.67
-  vertex 390.68 530.00 344.67
-  vertex 390.68 530.00 332.67
+  vertex 348.20 530.00 395.33
+  vertex 360.20 530.00 407.33
+  vertex 360.20 530.00 395.33
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 378.68 512.00 332.67
-  vertex 378.68 512.00 344.67
-  vertex 378.68 530.00 344.67
+  vertex 348.20 512.00 395.33
+  vertex 348.20 512.00 407.33
+  vertex 348.20 530.00 407.33
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 378.68 512.00 332.67
-  vertex 378.68 530.00 344.67
-  vertex 378.68 530.00 332.67
+  vertex 348.20 512.00 395.33
+  vertex 348.20 530.00 407.33
+  vertex 348.20 530.00 395.33
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 390.68 512.00 332.67
-  vertex 390.68 530.00 332.67
-  vertex 390.68 530.00 344.67
+  vertex 360.20 512.00 395.33
+  vertex 360.20 530.00 395.33
+  vertex 360.20 530.00 407.33
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 390.68 512.00 332.67
-  vertex 390.68 530.00 344.67
-  vertex 390.68 512.00 344.67
+  vertex 360.20 512.00 395.33
+  vertex 360.20 530.00 407.33
+  vertex 360.20 512.00 407.33
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 378.68 512.00 364.00
-  vertex 378.68 530.00 364.00
-  vertex 390.68 530.00 364.00
+  vertex 399.00 512.00 332.67
+  vertex 399.00 530.00 332.67
+  vertex 411.00 530.00 332.67
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 378.68 512.00 364.00
-  vertex 390.68 530.00 364.00
-  vertex 390.68 512.00 364.00
+  vertex 399.00 512.00 332.67
+  vertex 411.00 530.00 332.67
+  vertex 411.00 512.00 332.67
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 378.68 512.00 376.00
-  vertex 390.68 512.00 376.00
-  vertex 390.68 530.00 376.00
+  vertex 399.00 512.00 344.67
+  vertex 411.00 512.00 344.67
+  vertex 411.00 530.00 344.67
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 378.68 512.00 376.00
-  vertex 390.68 530.00 376.00
-  vertex 378.68 530.00 376.00
+  vertex 399.00 512.00 344.67
+  vertex 411.00 530.00 344.67
+  vertex 399.00 530.00 344.67
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 378.68 512.00 364.00
-  vertex 390.68 512.00 364.00
-  vertex 390.68 512.00 376.00
+  vertex 399.00 512.00 332.67
+  vertex 411.00 512.00 332.67
+  vertex 411.00 512.00 344.67
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 378.68 512.00 364.00
-  vertex 390.68 512.00 376.00
-  vertex 378.68 512.00 376.00
+  vertex 399.00 512.00 332.67
+  vertex 411.00 512.00 344.67
+  vertex 399.00 512.00 344.67
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 378.68 530.00 364.00
-  vertex 378.68 530.00 376.00
-  vertex 390.68 530.00 376.00
+  vertex 399.00 530.00 332.67
+  vertex 399.00 530.00 344.67
+  vertex 411.00 530.00 344.67
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 378.68 530.00 364.00
-  vertex 390.68 530.00 376.00
-  vertex 390.68 530.00 364.00
+  vertex 399.00 530.00 332.67
+  vertex 411.00 530.00 344.67
+  vertex 411.00 530.00 332.67
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 378.68 512.00 364.00
-  vertex 378.68 512.00 376.00
-  vertex 378.68 530.00 376.00
+  vertex 399.00 512.00 332.67
+  vertex 399.00 512.00 344.67
+  vertex 399.00 530.00 344.67
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 378.68 512.00 364.00
-  vertex 378.68 530.00 376.00
-  vertex 378.68 530.00 364.00
+  vertex 399.00 512.00 332.67
+  vertex 399.00 530.00 344.67
+  vertex 399.00 530.00 332.67
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 390.68 512.00 364.00
-  vertex 390.68 530.00 364.00
-  vertex 390.68 530.00 376.00
+  vertex 411.00 512.00 332.67
+  vertex 411.00 530.00 332.67
+  vertex 411.00 530.00 344.67
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 390.68 512.00 364.00
-  vertex 390.68 530.00 376.00
-  vertex 390.68 512.00 376.00
+  vertex 411.00 512.00 332.67
+  vertex 411.00 530.00 344.67
+  vertex 411.00 512.00 344.67
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 378.68 512.00 395.33
-  vertex 378.68 530.00 395.33
-  vertex 390.68 530.00 395.33
+  vertex 399.00 512.00 364.00
+  vertex 399.00 530.00 364.00
+  vertex 411.00 530.00 364.00
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 378.68 512.00 395.33
-  vertex 390.68 530.00 395.33
-  vertex 390.68 512.00 395.33
+  vertex 399.00 512.00 364.00
+  vertex 411.00 530.00 364.00
+  vertex 411.00 512.00 364.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 378.68 512.00 407.33
-  vertex 390.68 512.00 407.33
-  vertex 390.68 530.00 407.33
+  vertex 399.00 512.00 376.00
+  vertex 411.00 512.00 376.00
+  vertex 411.00 530.00 376.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 378.68 512.00 407.33
-  vertex 390.68 530.00 407.33
-  vertex 378.68 530.00 407.33
+  vertex 399.00 512.00 376.00
+  vertex 411.00 530.00 376.00
+  vertex 399.00 530.00 376.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 378.68 512.00 395.33
-  vertex 390.68 512.00 395.33
-  vertex 390.68 512.00 407.33
+  vertex 399.00 512.00 364.00
+  vertex 411.00 512.00 364.00
+  vertex 411.00 512.00 376.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 378.68 512.00 395.33
-  vertex 390.68 512.00 407.33
-  vertex 378.68 512.00 407.33
+  vertex 399.00 512.00 364.00
+  vertex 411.00 512.00 376.00
+  vertex 399.00 512.00 376.00
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 378.68 530.00 395.33
-  vertex 378.68 530.00 407.33
-  vertex 390.68 530.00 407.33
+  vertex 399.00 530.00 364.00
+  vertex 399.00 530.00 376.00
+  vertex 411.00 530.00 376.00
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 378.68 530.00 395.33
-  vertex 390.68 530.00 407.33
-  vertex 390.68 530.00 395.33
+  vertex 399.00 530.00 364.00
+  vertex 411.00 530.00 376.00
+  vertex 411.00 530.00 364.00
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 378.68 512.00 395.33
-  vertex 378.68 512.00 407.33
-  vertex 378.68 530.00 407.33
+  vertex 399.00 512.00 364.00
+  vertex 399.00 512.00 376.00
+  vertex 399.00 530.00 376.00
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 378.68 512.00 395.33
-  vertex 378.68 530.00 407.33
-  vertex 378.68 530.00 395.33
+  vertex 399.00 512.00 364.00
+  vertex 399.00 530.00 376.00
+  vertex 399.00 530.00 364.00
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 390.68 512.00 395.33
-  vertex 390.68 530.00 395.33
-  vertex 390.68 530.00 407.33
+  vertex 411.00 512.00 364.00
+  vertex 411.00 530.00 364.00
+  vertex 411.00 530.00 376.00
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 390.68 512.00 395.33
-  vertex 390.68 530.00 407.33
-  vertex 390.68 512.00 407.33
+  vertex 411.00 512.00 364.00
+  vertex 411.00 530.00 376.00
+  vertex 411.00 512.00 376.00
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 429.48 512.00 332.67
-  vertex 429.48 530.00 332.67
-  vertex 441.48 530.00 332.67
+  vertex 399.00 512.00 395.33
+  vertex 399.00 530.00 395.33
+  vertex 411.00 530.00 395.33
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 429.48 512.00 332.67
-  vertex 441.48 530.00 332.67
-  vertex 441.48 512.00 332.67
+  vertex 399.00 512.00 395.33
+  vertex 411.00 530.00 395.33
+  vertex 411.00 512.00 395.33
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 429.48 512.00 344.67
-  vertex 441.48 512.00 344.67
-  vertex 441.48 530.00 344.67
+  vertex 399.00 512.00 407.33
+  vertex 411.00 512.00 407.33
+  vertex 411.00 530.00 407.33
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 429.48 512.00 344.67
-  vertex 441.48 530.00 344.67
-  vertex 429.48 530.00 344.67
+  vertex 399.00 512.00 407.33
+  vertex 411.00 530.00 407.33
+  vertex 399.00 530.00 407.33
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 429.48 512.00 332.67
-  vertex 441.48 512.00 332.67
-  vertex 441.48 512.00 344.67
+  vertex 399.00 512.00 395.33
+  vertex 411.00 512.00 395.33
+  vertex 411.00 512.00 407.33
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 429.48 512.00 332.67
-  vertex 441.48 512.00 344.67
-  vertex 429.48 512.00 344.67
+  vertex 399.00 512.00 395.33
+  vertex 411.00 512.00 407.33
+  vertex 399.00 512.00 407.33
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 429.48 530.00 332.67
-  vertex 429.48 530.00 344.67
-  vertex 441.48 530.00 344.67
+  vertex 399.00 530.00 395.33
+  vertex 399.00 530.00 407.33
+  vertex 411.00 530.00 407.33
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 429.48 530.00 332.67
-  vertex 441.48 530.00 344.67
-  vertex 441.48 530.00 332.67
+  vertex 399.00 530.00 395.33
+  vertex 411.00 530.00 407.33
+  vertex 411.00 530.00 395.33
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 429.48 512.00 332.67
-  vertex 429.48 512.00 344.67
-  vertex 429.48 530.00 344.67
+  vertex 399.00 512.00 395.33
+  vertex 399.00 512.00 407.33
+  vertex 399.00 530.00 407.33
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 429.48 512.00 332.67
-  vertex 429.48 530.00 344.67
-  vertex 429.48 530.00 332.67
+  vertex 399.00 512.00 395.33
+  vertex 399.00 530.00 407.33
+  vertex 399.00 530.00 395.33
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 441.48 512.00 332.67
-  vertex 441.48 530.00 332.67
-  vertex 441.48 530.00 344.67
+  vertex 411.00 512.00 395.33
+  vertex 411.00 530.00 395.33
+  vertex 411.00 530.00 407.33
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 441.48 512.00 332.67
-  vertex 441.48 530.00 344.67
-  vertex 441.48 512.00 344.67
+  vertex 411.00 512.00 395.33
+  vertex 411.00 530.00 407.33
+  vertex 411.00 512.00 407.33
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 429.48 512.00 364.00
-  vertex 429.48 530.00 364.00
-  vertex 441.48 530.00 364.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 429.48 512.00 364.00
-  vertex 441.48 530.00 364.00
-  vertex 441.48 512.00 364.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 429.48 512.00 376.00
-  vertex 441.48 512.00 376.00
-  vertex 441.48 530.00 376.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 429.48 512.00 376.00
-  vertex 441.48 530.00 376.00
-  vertex 429.48 530.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 429.48 512.00 364.00
-  vertex 441.48 512.00 364.00
-  vertex 441.48 512.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 429.48 512.00 364.00
-  vertex 441.48 512.00 376.00
-  vertex 429.48 512.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 429.48 530.00 364.00
-  vertex 429.48 530.00 376.00
-  vertex 441.48 530.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 429.48 530.00 364.00
-  vertex 441.48 530.00 376.00
-  vertex 441.48 530.00 364.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 429.48 512.00 364.00
-  vertex 429.48 512.00 376.00
-  vertex 429.48 530.00 376.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 429.48 512.00 364.00
-  vertex 429.48 530.00 376.00
-  vertex 429.48 530.00 364.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 441.48 512.00 364.00
-  vertex 441.48 530.00 364.00
-  vertex 441.48 530.00 376.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 441.48 512.00 364.00
-  vertex 441.48 530.00 376.00
-  vertex 441.48 512.00 376.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 429.48 512.00 395.33
-  vertex 429.48 530.00 395.33
-  vertex 441.48 530.00 395.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 429.48 512.00 395.33
-  vertex 441.48 530.00 395.33
-  vertex 441.48 512.00 395.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 429.48 512.00 407.33
-  vertex 441.48 512.00 407.33
-  vertex 441.48 530.00 407.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 429.48 512.00 407.33
-  vertex 441.48 530.00 407.33
-  vertex 429.48 530.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 429.48 512.00 395.33
-  vertex 441.48 512.00 395.33
-  vertex 441.48 512.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 429.48 512.00 395.33
-  vertex 441.48 512.00 407.33
-  vertex 429.48 512.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 429.48 530.00 395.33
-  vertex 429.48 530.00 407.33
-  vertex 441.48 530.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 429.48 530.00 395.33
-  vertex 441.48 530.00 407.33
-  vertex 441.48 530.00 395.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 429.48 512.00 395.33
-  vertex 429.48 512.00 407.33
-  vertex 429.48 530.00 407.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 429.48 512.00 395.33
-  vertex 429.48 530.00 407.33
-  vertex 429.48 530.00 395.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 441.48 512.00 395.33
-  vertex 441.48 530.00 395.33
-  vertex 441.48 530.00 407.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 441.48 512.00 395.33
-  vertex 441.48 530.00 407.33
-  vertex 441.48 512.00 407.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 480.28 512.00 332.67
-  vertex 480.28 530.00 332.67
-  vertex 492.28 530.00 332.67
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 480.28 512.00 332.67
-  vertex 492.28 530.00 332.67
-  vertex 492.28 512.00 332.67
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 480.28 512.00 344.67
-  vertex 492.28 512.00 344.67
-  vertex 492.28 530.00 344.67
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 480.28 512.00 344.67
-  vertex 492.28 530.00 344.67
-  vertex 480.28 530.00 344.67
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 480.28 512.00 332.67
-  vertex 492.28 512.00 332.67
-  vertex 492.28 512.00 344.67
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 480.28 512.00 332.67
-  vertex 492.28 512.00 344.67
-  vertex 480.28 512.00 344.67
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 480.28 530.00 332.67
-  vertex 480.28 530.00 344.67
-  vertex 492.28 530.00 344.67
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 480.28 530.00 332.67
-  vertex 492.28 530.00 344.67
-  vertex 492.28 530.00 332.67
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 480.28 512.00 332.67
-  vertex 480.28 512.00 344.67
-  vertex 480.28 530.00 344.67
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 480.28 512.00 332.67
-  vertex 480.28 530.00 344.67
-  vertex 480.28 530.00 332.67
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 492.28 512.00 332.67
-  vertex 492.28 530.00 332.67
-  vertex 492.28 530.00 344.67
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 492.28 512.00 332.67
-  vertex 492.28 530.00 344.67
-  vertex 492.28 512.00 344.67
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 480.28 512.00 364.00
-  vertex 480.28 530.00 364.00
-  vertex 492.28 530.00 364.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 480.28 512.00 364.00
-  vertex 492.28 530.00 364.00
-  vertex 492.28 512.00 364.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 480.28 512.00 376.00
-  vertex 492.28 512.00 376.00
-  vertex 492.28 530.00 376.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 480.28 512.00 376.00
-  vertex 492.28 530.00 376.00
-  vertex 480.28 530.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 480.28 512.00 364.00
-  vertex 492.28 512.00 364.00
-  vertex 492.28 512.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 480.28 512.00 364.00
-  vertex 492.28 512.00 376.00
-  vertex 480.28 512.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 480.28 530.00 364.00
-  vertex 480.28 530.00 376.00
-  vertex 492.28 530.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 480.28 530.00 364.00
-  vertex 492.28 530.00 376.00
-  vertex 492.28 530.00 364.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 480.28 512.00 364.00
-  vertex 480.28 512.00 376.00
-  vertex 480.28 530.00 376.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 480.28 512.00 364.00
-  vertex 480.28 530.00 376.00
-  vertex 480.28 530.00 364.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 492.28 512.00 364.00
-  vertex 492.28 530.00 364.00
-  vertex 492.28 530.00 376.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 492.28 512.00 364.00
-  vertex 492.28 530.00 376.00
-  vertex 492.28 512.00 376.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 480.28 512.00 395.33
-  vertex 480.28 530.00 395.33
-  vertex 492.28 530.00 395.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 480.28 512.00 395.33
-  vertex 492.28 530.00 395.33
-  vertex 492.28 512.00 395.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 480.28 512.00 407.33
-  vertex 492.28 512.00 407.33
-  vertex 492.28 530.00 407.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 480.28 512.00 407.33
-  vertex 492.28 530.00 407.33
-  vertex 480.28 530.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 480.28 512.00 395.33
-  vertex 492.28 512.00 395.33
-  vertex 492.28 512.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 480.28 512.00 395.33
-  vertex 492.28 512.00 407.33
-  vertex 480.28 512.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 480.28 530.00 395.33
-  vertex 480.28 530.00 407.33
-  vertex 492.28 530.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 480.28 530.00 395.33
-  vertex 492.28 530.00 407.33
-  vertex 492.28 530.00 395.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 480.28 512.00 395.33
-  vertex 480.28 512.00 407.33
-  vertex 480.28 530.00 407.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 480.28 512.00 395.33
-  vertex 480.28 530.00 407.33
-  vertex 480.28 530.00 395.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 492.28 512.00 395.33
-  vertex 492.28 530.00 395.33
-  vertex 492.28 530.00 407.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 492.28 512.00 395.33
-  vertex 492.28 530.00 407.33
-  vertex 492.28 512.00 407.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 531.08 512.00 332.67
-  vertex 531.08 530.00 332.67
-  vertex 543.08 530.00 332.67
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 531.08 512.00 332.67
-  vertex 543.08 530.00 332.67
-  vertex 543.08 512.00 332.67
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 531.08 512.00 344.67
-  vertex 543.08 512.00 344.67
-  vertex 543.08 530.00 344.67
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 531.08 512.00 344.67
-  vertex 543.08 530.00 344.67
-  vertex 531.08 530.00 344.67
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 531.08 512.00 332.67
-  vertex 543.08 512.00 332.67
-  vertex 543.08 512.00 344.67
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 531.08 512.00 332.67
-  vertex 543.08 512.00 344.67
-  vertex 531.08 512.00 344.67
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 531.08 530.00 332.67
-  vertex 531.08 530.00 344.67
-  vertex 543.08 530.00 344.67
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 531.08 530.00 332.67
-  vertex 543.08 530.00 344.67
-  vertex 543.08 530.00 332.67
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 531.08 512.00 332.67
-  vertex 531.08 512.00 344.67
-  vertex 531.08 530.00 344.67
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 531.08 512.00 332.67
-  vertex 531.08 530.00 344.67
-  vertex 531.08 530.00 332.67
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 543.08 512.00 332.67
-  vertex 543.08 530.00 332.67
-  vertex 543.08 530.00 344.67
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 543.08 512.00 332.67
-  vertex 543.08 530.00 344.67
-  vertex 543.08 512.00 344.67
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 531.08 512.00 364.00
-  vertex 531.08 530.00 364.00
-  vertex 543.08 530.00 364.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 531.08 512.00 364.00
-  vertex 543.08 530.00 364.00
-  vertex 543.08 512.00 364.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 531.08 512.00 376.00
-  vertex 543.08 512.00 376.00
-  vertex 543.08 530.00 376.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 531.08 512.00 376.00
-  vertex 543.08 530.00 376.00
-  vertex 531.08 530.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 531.08 512.00 364.00
-  vertex 543.08 512.00 364.00
-  vertex 543.08 512.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 531.08 512.00 364.00
-  vertex 543.08 512.00 376.00
-  vertex 531.08 512.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 531.08 530.00 364.00
-  vertex 531.08 530.00 376.00
-  vertex 543.08 530.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 531.08 530.00 364.00
-  vertex 543.08 530.00 376.00
-  vertex 543.08 530.00 364.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 531.08 512.00 364.00
-  vertex 531.08 512.00 376.00
-  vertex 531.08 530.00 376.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 531.08 512.00 364.00
-  vertex 531.08 530.00 376.00
-  vertex 531.08 530.00 364.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 543.08 512.00 364.00
-  vertex 543.08 530.00 364.00
-  vertex 543.08 530.00 376.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 543.08 512.00 364.00
-  vertex 543.08 530.00 376.00
-  vertex 543.08 512.00 376.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 531.08 512.00 395.33
-  vertex 531.08 530.00 395.33
-  vertex 543.08 530.00 395.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 531.08 512.00 395.33
-  vertex 543.08 530.00 395.33
-  vertex 543.08 512.00 395.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 531.08 512.00 407.33
-  vertex 543.08 512.00 407.33
-  vertex 543.08 530.00 407.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 531.08 512.00 407.33
-  vertex 543.08 530.00 407.33
-  vertex 531.08 530.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 531.08 512.00 395.33
-  vertex 543.08 512.00 395.33
-  vertex 543.08 512.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 531.08 512.00 395.33
-  vertex 543.08 512.00 407.33
-  vertex 531.08 512.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 531.08 530.00 395.33
-  vertex 531.08 530.00 407.33
-  vertex 543.08 530.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 531.08 530.00 395.33
-  vertex 543.08 530.00 407.33
-  vertex 543.08 530.00 395.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 531.08 512.00 395.33
-  vertex 531.08 512.00 407.33
-  vertex 531.08 530.00 407.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 531.08 512.00 395.33
-  vertex 531.08 530.00 407.33
-  vertex 531.08 530.00 395.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 543.08 512.00 395.33
-  vertex 543.08 530.00 395.33
-  vertex 543.08 530.00 407.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 543.08 512.00 395.33
-  vertex 543.08 530.00 407.33
-  vertex 543.08 512.00 407.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 581.88 512.00 332.67
-  vertex 581.88 530.00 332.67
-  vertex 593.88 530.00 332.67
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 581.88 512.00 332.67
-  vertex 593.88 530.00 332.67
-  vertex 593.88 512.00 332.67
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 581.88 512.00 344.67
-  vertex 593.88 512.00 344.67
-  vertex 593.88 530.00 344.67
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 581.88 512.00 344.67
-  vertex 593.88 530.00 344.67
-  vertex 581.88 530.00 344.67
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 581.88 512.00 332.67
-  vertex 593.88 512.00 332.67
-  vertex 593.88 512.00 344.67
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 581.88 512.00 332.67
-  vertex 593.88 512.00 344.67
-  vertex 581.88 512.00 344.67
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 581.88 530.00 332.67
-  vertex 581.88 530.00 344.67
-  vertex 593.88 530.00 344.67
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 581.88 530.00 332.67
-  vertex 593.88 530.00 344.67
-  vertex 593.88 530.00 332.67
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 581.88 512.00 332.67
-  vertex 581.88 512.00 344.67
-  vertex 581.88 530.00 344.67
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 581.88 512.00 332.67
-  vertex 581.88 530.00 344.67
-  vertex 581.88 530.00 332.67
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 593.88 512.00 332.67
-  vertex 593.88 530.00 332.67
-  vertex 593.88 530.00 344.67
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 593.88 512.00 332.67
-  vertex 593.88 530.00 344.67
-  vertex 593.88 512.00 344.67
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 581.88 512.00 364.00
-  vertex 581.88 530.00 364.00
-  vertex 593.88 530.00 364.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 581.88 512.00 364.00
-  vertex 593.88 530.00 364.00
-  vertex 593.88 512.00 364.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 581.88 512.00 376.00
-  vertex 593.88 512.00 376.00
-  vertex 593.88 530.00 376.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 581.88 512.00 376.00
-  vertex 593.88 530.00 376.00
-  vertex 581.88 530.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 581.88 512.00 364.00
-  vertex 593.88 512.00 364.00
-  vertex 593.88 512.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 581.88 512.00 364.00
-  vertex 593.88 512.00 376.00
-  vertex 581.88 512.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 581.88 530.00 364.00
-  vertex 581.88 530.00 376.00
-  vertex 593.88 530.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 581.88 530.00 364.00
-  vertex 593.88 530.00 376.00
-  vertex 593.88 530.00 364.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 581.88 512.00 364.00
-  vertex 581.88 512.00 376.00
-  vertex 581.88 530.00 376.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 581.88 512.00 364.00
-  vertex 581.88 530.00 376.00
-  vertex 581.88 530.00 364.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 593.88 512.00 364.00
-  vertex 593.88 530.00 364.00
-  vertex 593.88 530.00 376.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 593.88 512.00 364.00
-  vertex 593.88 530.00 376.00
-  vertex 593.88 512.00 376.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 581.88 512.00 395.33
-  vertex 581.88 530.00 395.33
-  vertex 593.88 530.00 395.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 581.88 512.00 395.33
-  vertex 593.88 530.00 395.33
-  vertex 593.88 512.00 395.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 581.88 512.00 407.33
-  vertex 593.88 512.00 407.33
-  vertex 593.88 530.00 407.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 581.88 512.00 407.33
-  vertex 593.88 530.00 407.33
-  vertex 581.88 530.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 581.88 512.00 395.33
-  vertex 593.88 512.00 395.33
-  vertex 593.88 512.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 581.88 512.00 395.33
-  vertex 593.88 512.00 407.33
-  vertex 581.88 512.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 581.88 530.00 395.33
-  vertex 581.88 530.00 407.33
-  vertex 593.88 530.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 581.88 530.00 395.33
-  vertex 593.88 530.00 407.33
-  vertex 593.88 530.00 395.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 581.88 512.00 395.33
-  vertex 581.88 512.00 407.33
-  vertex 581.88 530.00 407.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 581.88 512.00 395.33
-  vertex 581.88 530.00 407.33
-  vertex 581.88 530.00 395.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 593.88 512.00 395.33
-  vertex 593.88 530.00 395.33
-  vertex 593.88 530.00 407.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 593.88 512.00 395.33
-  vertex 593.88 530.00 407.33
-  vertex 593.88 512.00 407.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 632.68 512.00 332.67
-  vertex 632.68 530.00 332.67
-  vertex 644.68 530.00 332.67
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 632.68 512.00 332.67
-  vertex 644.68 530.00 332.67
-  vertex 644.68 512.00 332.67
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 632.68 512.00 344.67
-  vertex 644.68 512.00 344.67
-  vertex 644.68 530.00 344.67
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 632.68 512.00 344.67
-  vertex 644.68 530.00 344.67
-  vertex 632.68 530.00 344.67
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 632.68 512.00 332.67
-  vertex 644.68 512.00 332.67
-  vertex 644.68 512.00 344.67
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 632.68 512.00 332.67
-  vertex 644.68 512.00 344.67
-  vertex 632.68 512.00 344.67
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 632.68 530.00 332.67
-  vertex 632.68 530.00 344.67
-  vertex 644.68 530.00 344.67
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 632.68 530.00 332.67
-  vertex 644.68 530.00 344.67
-  vertex 644.68 530.00 332.67
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 632.68 512.00 332.67
-  vertex 632.68 512.00 344.67
-  vertex 632.68 530.00 344.67
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 632.68 512.00 332.67
-  vertex 632.68 530.00 344.67
-  vertex 632.68 530.00 332.67
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 644.68 512.00 332.67
-  vertex 644.68 530.00 332.67
-  vertex 644.68 530.00 344.67
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 644.68 512.00 332.67
-  vertex 644.68 530.00 344.67
-  vertex 644.68 512.00 344.67
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 632.68 512.00 364.00
-  vertex 632.68 530.00 364.00
-  vertex 644.68 530.00 364.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 632.68 512.00 364.00
-  vertex 644.68 530.00 364.00
-  vertex 644.68 512.00 364.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 632.68 512.00 376.00
-  vertex 644.68 512.00 376.00
-  vertex 644.68 530.00 376.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 632.68 512.00 376.00
-  vertex 644.68 530.00 376.00
-  vertex 632.68 530.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 632.68 512.00 364.00
-  vertex 644.68 512.00 364.00
-  vertex 644.68 512.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 632.68 512.00 364.00
-  vertex 644.68 512.00 376.00
-  vertex 632.68 512.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 632.68 530.00 364.00
-  vertex 632.68 530.00 376.00
-  vertex 644.68 530.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 632.68 530.00 364.00
-  vertex 644.68 530.00 376.00
-  vertex 644.68 530.00 364.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 632.68 512.00 364.00
-  vertex 632.68 512.00 376.00
-  vertex 632.68 530.00 376.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 632.68 512.00 364.00
-  vertex 632.68 530.00 376.00
-  vertex 632.68 530.00 364.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 644.68 512.00 364.00
-  vertex 644.68 530.00 364.00
-  vertex 644.68 530.00 376.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 644.68 512.00 364.00
-  vertex 644.68 530.00 376.00
-  vertex 644.68 512.00 376.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 632.68 512.00 395.33
-  vertex 632.68 530.00 395.33
-  vertex 644.68 530.00 395.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 632.68 512.00 395.33
-  vertex 644.68 530.00 395.33
-  vertex 644.68 512.00 395.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 632.68 512.00 407.33
-  vertex 644.68 512.00 407.33
-  vertex 644.68 530.00 407.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 632.68 512.00 407.33
-  vertex 644.68 530.00 407.33
-  vertex 632.68 530.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 632.68 512.00 395.33
-  vertex 644.68 512.00 395.33
-  vertex 644.68 512.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 632.68 512.00 395.33
-  vertex 644.68 512.00 407.33
-  vertex 632.68 512.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 632.68 530.00 395.33
-  vertex 632.68 530.00 407.33
-  vertex 644.68 530.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 632.68 530.00 395.33
-  vertex 644.68 530.00 407.33
-  vertex 644.68 530.00 395.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 632.68 512.00 395.33
-  vertex 632.68 512.00 407.33
-  vertex 632.68 530.00 407.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 632.68 512.00 395.33
-  vertex 632.68 530.00 407.33
-  vertex 632.68 530.00 395.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 644.68 512.00 395.33
-  vertex 644.68 530.00 395.33
-  vertex 644.68 530.00 407.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 644.68 512.00 395.33
-  vertex 644.68 530.00 407.33
-  vertex 644.68 512.00 407.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 683.48 512.00 332.67
-  vertex 683.48 530.00 332.67
-  vertex 695.48 530.00 332.67
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 683.48 512.00 332.67
-  vertex 695.48 530.00 332.67
-  vertex 695.48 512.00 332.67
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 683.48 512.00 344.67
-  vertex 695.48 512.00 344.67
-  vertex 695.48 530.00 344.67
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 683.48 512.00 344.67
-  vertex 695.48 530.00 344.67
-  vertex 683.48 530.00 344.67
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 683.48 512.00 332.67
-  vertex 695.48 512.00 332.67
-  vertex 695.48 512.00 344.67
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 683.48 512.00 332.67
-  vertex 695.48 512.00 344.67
-  vertex 683.48 512.00 344.67
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 683.48 530.00 332.67
-  vertex 683.48 530.00 344.67
-  vertex 695.48 530.00 344.67
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 683.48 530.00 332.67
-  vertex 695.48 530.00 344.67
-  vertex 695.48 530.00 332.67
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 683.48 512.00 332.67
-  vertex 683.48 512.00 344.67
-  vertex 683.48 530.00 344.67
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 683.48 512.00 332.67
-  vertex 683.48 530.00 344.67
-  vertex 683.48 530.00 332.67
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 695.48 512.00 332.67
-  vertex 695.48 530.00 332.67
-  vertex 695.48 530.00 344.67
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 695.48 512.00 332.67
-  vertex 695.48 530.00 344.67
-  vertex 695.48 512.00 344.67
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 683.48 512.00 364.00
-  vertex 683.48 530.00 364.00
-  vertex 695.48 530.00 364.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 683.48 512.00 364.00
-  vertex 695.48 530.00 364.00
-  vertex 695.48 512.00 364.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 683.48 512.00 376.00
-  vertex 695.48 512.00 376.00
-  vertex 695.48 530.00 376.00
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 683.48 512.00 376.00
-  vertex 695.48 530.00 376.00
-  vertex 683.48 530.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 683.48 512.00 364.00
-  vertex 695.48 512.00 364.00
-  vertex 695.48 512.00 376.00
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 683.48 512.00 364.00
-  vertex 695.48 512.00 376.00
-  vertex 683.48 512.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 683.48 530.00 364.00
-  vertex 683.48 530.00 376.00
-  vertex 695.48 530.00 376.00
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 683.48 530.00 364.00
-  vertex 695.48 530.00 376.00
-  vertex 695.48 530.00 364.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 683.48 512.00 364.00
-  vertex 683.48 512.00 376.00
-  vertex 683.48 530.00 376.00
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 683.48 512.00 364.00
-  vertex 683.48 530.00 376.00
-  vertex 683.48 530.00 364.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 695.48 512.00 364.00
-  vertex 695.48 530.00 364.00
-  vertex 695.48 530.00 376.00
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 695.48 512.00 364.00
-  vertex 695.48 530.00 376.00
-  vertex 695.48 512.00 376.00
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 683.48 512.00 395.33
-  vertex 683.48 530.00 395.33
-  vertex 695.48 530.00 395.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 683.48 512.00 395.33
-  vertex 695.48 530.00 395.33
-  vertex 695.48 512.00 395.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 683.48 512.00 407.33
-  vertex 695.48 512.00 407.33
-  vertex 695.48 530.00 407.33
- endloop
-endfacet
-facet normal 0 0 1
- outer loop
-  vertex 683.48 512.00 407.33
-  vertex 695.48 530.00 407.33
-  vertex 683.48 530.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 683.48 512.00 395.33
-  vertex 695.48 512.00 395.33
-  vertex 695.48 512.00 407.33
- endloop
-endfacet
-facet normal 0 -1 0
- outer loop
-  vertex 683.48 512.00 395.33
-  vertex 695.48 512.00 407.33
-  vertex 683.48 512.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 683.48 530.00 395.33
-  vertex 683.48 530.00 407.33
-  vertex 695.48 530.00 407.33
- endloop
-endfacet
-facet normal 0 1 0
- outer loop
-  vertex 683.48 530.00 395.33
-  vertex 695.48 530.00 407.33
-  vertex 695.48 530.00 395.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 683.48 512.00 395.33
-  vertex 683.48 512.00 407.33
-  vertex 683.48 530.00 407.33
- endloop
-endfacet
-facet normal -1 0 0
- outer loop
-  vertex 683.48 512.00 395.33
-  vertex 683.48 530.00 407.33
-  vertex 683.48 530.00 395.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 695.48 512.00 395.33
-  vertex 695.48 530.00 395.33
-  vertex 695.48 530.00 407.33
- endloop
-endfacet
-facet normal 1 0 0
- outer loop
-  vertex 695.48 512.00 395.33
-  vertex 695.48 530.00 407.33
-  vertex 695.48 512.00 407.33
- endloop
-endfacet
-facet normal 0 0 -1
- outer loop
-  vertex 714.88 530.00 305.00
-  vertex 714.88 533.00 305.00
+  vertex 430.40 530.00 305.00
+  vertex 430.40 533.00 305.00
   vertex 786.00 533.00 305.00
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 714.88 530.00 305.00
+  vertex 430.40 530.00 305.00
   vertex 786.00 533.00 305.00
   vertex 786.00 530.00 305.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 714.88 530.00 435.00
+  vertex 430.40 530.00 435.00
   vertex 786.00 530.00 435.00
   vertex 786.00 533.00 435.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 714.88 530.00 435.00
+  vertex 430.40 530.00 435.00
   vertex 786.00 533.00 435.00
-  vertex 714.88 533.00 435.00
+  vertex 430.40 533.00 435.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 714.88 530.00 305.00
+  vertex 430.40 530.00 305.00
   vertex 786.00 530.00 305.00
   vertex 786.00 530.00 435.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 714.88 530.00 305.00
+  vertex 430.40 530.00 305.00
   vertex 786.00 530.00 435.00
-  vertex 714.88 530.00 435.00
+  vertex 430.40 530.00 435.00
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 714.88 533.00 305.00
-  vertex 714.88 533.00 435.00
+  vertex 430.40 533.00 305.00
+  vertex 430.40 533.00 435.00
   vertex 786.00 533.00 435.00
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 714.88 533.00 305.00
+  vertex 430.40 533.00 305.00
   vertex 786.00 533.00 435.00
   vertex 786.00 533.00 305.00
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 714.88 530.00 305.00
-  vertex 714.88 530.00 435.00
-  vertex 714.88 533.00 435.00
+  vertex 430.40 530.00 305.00
+  vertex 430.40 530.00 435.00
+  vertex 430.40 533.00 435.00
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 714.88 530.00 305.00
-  vertex 714.88 533.00 435.00
-  vertex 714.88 533.00 305.00
+  vertex 430.40 530.00 305.00
+  vertex 430.40 533.00 435.00
+  vertex 430.40 533.00 305.00
  endloop
 endfacet
 facet normal 1 0 0
@@ -20329,84 +16717,420 @@ facet normal 1 0 0
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 24.00 530.00 172.00
-  vertex 24.00 533.00 172.00
-  vertex 786.00 533.00 172.00
+  vertex 24.00 530.00 260.50
+  vertex 24.00 533.00 260.50
+  vertex 227.20 533.00 260.50
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
-  vertex 24.00 530.00 172.00
-  vertex 786.00 533.00 172.00
-  vertex 786.00 530.00 172.00
+  vertex 24.00 530.00 260.50
+  vertex 227.20 533.00 260.50
+  vertex 227.20 530.00 260.50
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
   vertex 24.00 530.00 301.00
+  vertex 227.20 530.00 301.00
+  vertex 227.20 533.00 301.00
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 24.00 530.00 301.00
+  vertex 227.20 533.00 301.00
+  vertex 24.00 533.00 301.00
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 24.00 530.00 260.50
+  vertex 227.20 530.00 260.50
+  vertex 227.20 530.00 301.00
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 24.00 530.00 260.50
+  vertex 227.20 530.00 301.00
+  vertex 24.00 530.00 301.00
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 24.00 533.00 260.50
+  vertex 24.00 533.00 301.00
+  vertex 227.20 533.00 301.00
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 24.00 533.00 260.50
+  vertex 227.20 533.00 301.00
+  vertex 227.20 533.00 260.50
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 24.00 530.00 260.50
+  vertex 24.00 530.00 301.00
+  vertex 24.00 533.00 301.00
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 24.00 530.00 260.50
+  vertex 24.00 533.00 301.00
+  vertex 24.00 533.00 260.50
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 227.20 530.00 260.50
+  vertex 227.20 533.00 260.50
+  vertex 227.20 533.00 301.00
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 227.20 530.00 260.50
+  vertex 227.20 533.00 301.00
+  vertex 227.20 530.00 301.00
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 227.20 530.00 260.50
+  vertex 227.20 533.00 260.50
+  vertex 430.40 533.00 260.50
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 227.20 530.00 260.50
+  vertex 430.40 533.00 260.50
+  vertex 430.40 530.00 260.50
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 227.20 530.00 301.00
+  vertex 430.40 530.00 301.00
+  vertex 430.40 533.00 301.00
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 227.20 530.00 301.00
+  vertex 430.40 533.00 301.00
+  vertex 227.20 533.00 301.00
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 227.20 530.00 260.50
+  vertex 430.40 530.00 260.50
+  vertex 430.40 530.00 301.00
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 227.20 530.00 260.50
+  vertex 430.40 530.00 301.00
+  vertex 227.20 530.00 301.00
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 227.20 533.00 260.50
+  vertex 227.20 533.00 301.00
+  vertex 430.40 533.00 301.00
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 227.20 533.00 260.50
+  vertex 430.40 533.00 301.00
+  vertex 430.40 533.00 260.50
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 227.20 530.00 260.50
+  vertex 227.20 530.00 301.00
+  vertex 227.20 533.00 301.00
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 227.20 530.00 260.50
+  vertex 227.20 533.00 301.00
+  vertex 227.20 533.00 260.50
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 430.40 530.00 260.50
+  vertex 430.40 533.00 260.50
+  vertex 430.40 533.00 301.00
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 430.40 530.00 260.50
+  vertex 430.40 533.00 301.00
+  vertex 430.40 530.00 301.00
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 430.40 530.00 260.50
+  vertex 430.40 533.00 260.50
+  vertex 608.20 533.00 260.50
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 430.40 530.00 260.50
+  vertex 608.20 533.00 260.50
+  vertex 608.20 530.00 260.50
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 430.40 530.00 301.00
+  vertex 608.20 530.00 301.00
+  vertex 608.20 533.00 301.00
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 430.40 530.00 301.00
+  vertex 608.20 533.00 301.00
+  vertex 430.40 533.00 301.00
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 430.40 530.00 260.50
+  vertex 608.20 530.00 260.50
+  vertex 608.20 530.00 301.00
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 430.40 530.00 260.50
+  vertex 608.20 530.00 301.00
+  vertex 430.40 530.00 301.00
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 430.40 533.00 260.50
+  vertex 430.40 533.00 301.00
+  vertex 608.20 533.00 301.00
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 430.40 533.00 260.50
+  vertex 608.20 533.00 301.00
+  vertex 608.20 533.00 260.50
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 430.40 530.00 260.50
+  vertex 430.40 530.00 301.00
+  vertex 430.40 533.00 301.00
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 430.40 530.00 260.50
+  vertex 430.40 533.00 301.00
+  vertex 430.40 533.00 260.50
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 608.20 530.00 260.50
+  vertex 608.20 533.00 260.50
+  vertex 608.20 533.00 301.00
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 608.20 530.00 260.50
+  vertex 608.20 533.00 301.00
+  vertex 608.20 530.00 301.00
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 608.20 530.00 260.50
+  vertex 608.20 533.00 260.50
+  vertex 709.80 533.00 260.50
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 608.20 530.00 260.50
+  vertex 709.80 533.00 260.50
+  vertex 709.80 530.00 260.50
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 608.20 530.00 301.00
+  vertex 709.80 530.00 301.00
+  vertex 709.80 533.00 301.00
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 608.20 530.00 301.00
+  vertex 709.80 533.00 301.00
+  vertex 608.20 533.00 301.00
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 608.20 530.00 260.50
+  vertex 709.80 530.00 260.50
+  vertex 709.80 530.00 301.00
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 608.20 530.00 260.50
+  vertex 709.80 530.00 301.00
+  vertex 608.20 530.00 301.00
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 608.20 533.00 260.50
+  vertex 608.20 533.00 301.00
+  vertex 709.80 533.00 301.00
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 608.20 533.00 260.50
+  vertex 709.80 533.00 301.00
+  vertex 709.80 533.00 260.50
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 608.20 530.00 260.50
+  vertex 608.20 530.00 301.00
+  vertex 608.20 533.00 301.00
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 608.20 530.00 260.50
+  vertex 608.20 533.00 301.00
+  vertex 608.20 533.00 260.50
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 709.80 530.00 260.50
+  vertex 709.80 533.00 260.50
+  vertex 709.80 533.00 301.00
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 709.80 530.00 260.50
+  vertex 709.80 533.00 301.00
+  vertex 709.80 530.00 301.00
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 709.80 530.00 260.50
+  vertex 709.80 533.00 260.50
+  vertex 786.00 533.00 260.50
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 709.80 530.00 260.50
+  vertex 786.00 533.00 260.50
+  vertex 786.00 530.00 260.50
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 709.80 530.00 301.00
   vertex 786.00 530.00 301.00
   vertex 786.00 533.00 301.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 24.00 530.00 301.00
+  vertex 709.80 530.00 301.00
   vertex 786.00 533.00 301.00
-  vertex 24.00 533.00 301.00
+  vertex 709.80 533.00 301.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 24.00 530.00 172.00
-  vertex 786.00 530.00 172.00
+  vertex 709.80 530.00 260.50
+  vertex 786.00 530.00 260.50
   vertex 786.00 530.00 301.00
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 24.00 530.00 172.00
+  vertex 709.80 530.00 260.50
   vertex 786.00 530.00 301.00
-  vertex 24.00 530.00 301.00
+  vertex 709.80 530.00 301.00
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 24.00 533.00 172.00
-  vertex 24.00 533.00 301.00
+  vertex 709.80 533.00 260.50
+  vertex 709.80 533.00 301.00
   vertex 786.00 533.00 301.00
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 24.00 533.00 172.00
+  vertex 709.80 533.00 260.50
   vertex 786.00 533.00 301.00
-  vertex 786.00 533.00 172.00
+  vertex 786.00 533.00 260.50
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 24.00 530.00 172.00
-  vertex 24.00 530.00 301.00
-  vertex 24.00 533.00 301.00
+  vertex 709.80 530.00 260.50
+  vertex 709.80 530.00 301.00
+  vertex 709.80 533.00 301.00
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 24.00 530.00 172.00
-  vertex 24.00 533.00 301.00
-  vertex 24.00 533.00 172.00
+  vertex 709.80 530.00 260.50
+  vertex 709.80 533.00 301.00
+  vertex 709.80 533.00 260.50
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 786.00 530.00 172.00
-  vertex 786.00 533.00 172.00
+  vertex 786.00 530.00 260.50
+  vertex 786.00 533.00 260.50
   vertex 786.00 533.00 301.00
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
-  vertex 786.00 530.00 172.00
+  vertex 786.00 530.00 260.50
   vertex 786.00 533.00 301.00
   vertex 786.00 530.00 301.00
  endloop
@@ -20415,84 +17139,3528 @@ facet normal 0 0 -1
  outer loop
   vertex 24.00 530.00 127.00
   vertex 24.00 533.00 127.00
-  vertex 786.00 533.00 127.00
+  vertex 328.80 533.00 127.00
  endloop
 endfacet
 facet normal 0 0 -1
  outer loop
   vertex 24.00 530.00 127.00
+  vertex 328.80 533.00 127.00
+  vertex 328.80 530.00 127.00
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 24.00 530.00 256.50
+  vertex 328.80 530.00 256.50
+  vertex 328.80 533.00 256.50
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 24.00 530.00 256.50
+  vertex 328.80 533.00 256.50
+  vertex 24.00 533.00 256.50
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 24.00 530.00 127.00
+  vertex 328.80 530.00 127.00
+  vertex 328.80 530.00 256.50
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 24.00 530.00 127.00
+  vertex 328.80 530.00 256.50
+  vertex 24.00 530.00 256.50
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 24.00 533.00 127.00
+  vertex 24.00 533.00 256.50
+  vertex 328.80 533.00 256.50
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 24.00 533.00 127.00
+  vertex 328.80 533.00 256.50
+  vertex 328.80 533.00 127.00
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 24.00 530.00 127.00
+  vertex 24.00 530.00 256.50
+  vertex 24.00 533.00 256.50
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 24.00 530.00 127.00
+  vertex 24.00 533.00 256.50
+  vertex 24.00 533.00 127.00
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 328.80 530.00 127.00
+  vertex 328.80 533.00 127.00
+  vertex 328.80 533.00 256.50
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 328.80 530.00 127.00
+  vertex 328.80 533.00 256.50
+  vertex 328.80 530.00 256.50
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 43.40 512.00 154.58
+  vertex 43.40 530.00 154.58
+  vertex 55.40 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 43.40 512.00 154.58
+  vertex 55.40 530.00 154.58
+  vertex 55.40 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 43.40 512.00 166.58
+  vertex 55.40 512.00 166.58
+  vertex 55.40 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 43.40 512.00 166.58
+  vertex 55.40 530.00 166.58
+  vertex 43.40 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 43.40 512.00 154.58
+  vertex 55.40 512.00 154.58
+  vertex 55.40 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 43.40 512.00 154.58
+  vertex 55.40 512.00 166.58
+  vertex 43.40 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 43.40 530.00 154.58
+  vertex 43.40 530.00 166.58
+  vertex 55.40 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 43.40 530.00 154.58
+  vertex 55.40 530.00 166.58
+  vertex 55.40 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 43.40 512.00 154.58
+  vertex 43.40 512.00 166.58
+  vertex 43.40 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 43.40 512.00 154.58
+  vertex 43.40 530.00 166.58
+  vertex 43.40 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 55.40 512.00 154.58
+  vertex 55.40 530.00 154.58
+  vertex 55.40 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 55.40 512.00 154.58
+  vertex 55.40 530.00 166.58
+  vertex 55.40 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 43.40 512.00 185.75
+  vertex 43.40 530.00 185.75
+  vertex 55.40 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 43.40 512.00 185.75
+  vertex 55.40 530.00 185.75
+  vertex 55.40 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 43.40 512.00 197.75
+  vertex 55.40 512.00 197.75
+  vertex 55.40 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 43.40 512.00 197.75
+  vertex 55.40 530.00 197.75
+  vertex 43.40 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 43.40 512.00 185.75
+  vertex 55.40 512.00 185.75
+  vertex 55.40 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 43.40 512.00 185.75
+  vertex 55.40 512.00 197.75
+  vertex 43.40 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 43.40 530.00 185.75
+  vertex 43.40 530.00 197.75
+  vertex 55.40 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 43.40 530.00 185.75
+  vertex 55.40 530.00 197.75
+  vertex 55.40 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 43.40 512.00 185.75
+  vertex 43.40 512.00 197.75
+  vertex 43.40 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 43.40 512.00 185.75
+  vertex 43.40 530.00 197.75
+  vertex 43.40 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 55.40 512.00 185.75
+  vertex 55.40 530.00 185.75
+  vertex 55.40 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 55.40 512.00 185.75
+  vertex 55.40 530.00 197.75
+  vertex 55.40 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 43.40 512.00 216.92
+  vertex 43.40 530.00 216.92
+  vertex 55.40 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 43.40 512.00 216.92
+  vertex 55.40 530.00 216.92
+  vertex 55.40 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 43.40 512.00 228.92
+  vertex 55.40 512.00 228.92
+  vertex 55.40 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 43.40 512.00 228.92
+  vertex 55.40 530.00 228.92
+  vertex 43.40 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 43.40 512.00 216.92
+  vertex 55.40 512.00 216.92
+  vertex 55.40 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 43.40 512.00 216.92
+  vertex 55.40 512.00 228.92
+  vertex 43.40 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 43.40 530.00 216.92
+  vertex 43.40 530.00 228.92
+  vertex 55.40 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 43.40 530.00 216.92
+  vertex 55.40 530.00 228.92
+  vertex 55.40 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 43.40 512.00 216.92
+  vertex 43.40 512.00 228.92
+  vertex 43.40 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 43.40 512.00 216.92
+  vertex 43.40 530.00 228.92
+  vertex 43.40 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 55.40 512.00 216.92
+  vertex 55.40 530.00 216.92
+  vertex 55.40 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 55.40 512.00 216.92
+  vertex 55.40 530.00 228.92
+  vertex 55.40 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 94.20 512.00 154.58
+  vertex 94.20 530.00 154.58
+  vertex 106.20 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 94.20 512.00 154.58
+  vertex 106.20 530.00 154.58
+  vertex 106.20 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 94.20 512.00 166.58
+  vertex 106.20 512.00 166.58
+  vertex 106.20 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 94.20 512.00 166.58
+  vertex 106.20 530.00 166.58
+  vertex 94.20 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 94.20 512.00 154.58
+  vertex 106.20 512.00 154.58
+  vertex 106.20 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 94.20 512.00 154.58
+  vertex 106.20 512.00 166.58
+  vertex 94.20 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 94.20 530.00 154.58
+  vertex 94.20 530.00 166.58
+  vertex 106.20 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 94.20 530.00 154.58
+  vertex 106.20 530.00 166.58
+  vertex 106.20 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 94.20 512.00 154.58
+  vertex 94.20 512.00 166.58
+  vertex 94.20 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 94.20 512.00 154.58
+  vertex 94.20 530.00 166.58
+  vertex 94.20 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 106.20 512.00 154.58
+  vertex 106.20 530.00 154.58
+  vertex 106.20 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 106.20 512.00 154.58
+  vertex 106.20 530.00 166.58
+  vertex 106.20 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 94.20 512.00 185.75
+  vertex 94.20 530.00 185.75
+  vertex 106.20 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 94.20 512.00 185.75
+  vertex 106.20 530.00 185.75
+  vertex 106.20 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 94.20 512.00 197.75
+  vertex 106.20 512.00 197.75
+  vertex 106.20 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 94.20 512.00 197.75
+  vertex 106.20 530.00 197.75
+  vertex 94.20 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 94.20 512.00 185.75
+  vertex 106.20 512.00 185.75
+  vertex 106.20 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 94.20 512.00 185.75
+  vertex 106.20 512.00 197.75
+  vertex 94.20 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 94.20 530.00 185.75
+  vertex 94.20 530.00 197.75
+  vertex 106.20 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 94.20 530.00 185.75
+  vertex 106.20 530.00 197.75
+  vertex 106.20 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 94.20 512.00 185.75
+  vertex 94.20 512.00 197.75
+  vertex 94.20 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 94.20 512.00 185.75
+  vertex 94.20 530.00 197.75
+  vertex 94.20 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 106.20 512.00 185.75
+  vertex 106.20 530.00 185.75
+  vertex 106.20 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 106.20 512.00 185.75
+  vertex 106.20 530.00 197.75
+  vertex 106.20 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 94.20 512.00 216.92
+  vertex 94.20 530.00 216.92
+  vertex 106.20 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 94.20 512.00 216.92
+  vertex 106.20 530.00 216.92
+  vertex 106.20 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 94.20 512.00 228.92
+  vertex 106.20 512.00 228.92
+  vertex 106.20 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 94.20 512.00 228.92
+  vertex 106.20 530.00 228.92
+  vertex 94.20 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 94.20 512.00 216.92
+  vertex 106.20 512.00 216.92
+  vertex 106.20 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 94.20 512.00 216.92
+  vertex 106.20 512.00 228.92
+  vertex 94.20 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 94.20 530.00 216.92
+  vertex 94.20 530.00 228.92
+  vertex 106.20 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 94.20 530.00 216.92
+  vertex 106.20 530.00 228.92
+  vertex 106.20 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 94.20 512.00 216.92
+  vertex 94.20 512.00 228.92
+  vertex 94.20 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 94.20 512.00 216.92
+  vertex 94.20 530.00 228.92
+  vertex 94.20 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 106.20 512.00 216.92
+  vertex 106.20 530.00 216.92
+  vertex 106.20 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 106.20 512.00 216.92
+  vertex 106.20 530.00 228.92
+  vertex 106.20 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 145.00 512.00 154.58
+  vertex 145.00 530.00 154.58
+  vertex 157.00 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 145.00 512.00 154.58
+  vertex 157.00 530.00 154.58
+  vertex 157.00 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 145.00 512.00 166.58
+  vertex 157.00 512.00 166.58
+  vertex 157.00 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 145.00 512.00 166.58
+  vertex 157.00 530.00 166.58
+  vertex 145.00 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 145.00 512.00 154.58
+  vertex 157.00 512.00 154.58
+  vertex 157.00 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 145.00 512.00 154.58
+  vertex 157.00 512.00 166.58
+  vertex 145.00 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 145.00 530.00 154.58
+  vertex 145.00 530.00 166.58
+  vertex 157.00 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 145.00 530.00 154.58
+  vertex 157.00 530.00 166.58
+  vertex 157.00 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 145.00 512.00 154.58
+  vertex 145.00 512.00 166.58
+  vertex 145.00 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 145.00 512.00 154.58
+  vertex 145.00 530.00 166.58
+  vertex 145.00 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 157.00 512.00 154.58
+  vertex 157.00 530.00 154.58
+  vertex 157.00 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 157.00 512.00 154.58
+  vertex 157.00 530.00 166.58
+  vertex 157.00 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 145.00 512.00 185.75
+  vertex 145.00 530.00 185.75
+  vertex 157.00 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 145.00 512.00 185.75
+  vertex 157.00 530.00 185.75
+  vertex 157.00 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 145.00 512.00 197.75
+  vertex 157.00 512.00 197.75
+  vertex 157.00 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 145.00 512.00 197.75
+  vertex 157.00 530.00 197.75
+  vertex 145.00 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 145.00 512.00 185.75
+  vertex 157.00 512.00 185.75
+  vertex 157.00 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 145.00 512.00 185.75
+  vertex 157.00 512.00 197.75
+  vertex 145.00 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 145.00 530.00 185.75
+  vertex 145.00 530.00 197.75
+  vertex 157.00 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 145.00 530.00 185.75
+  vertex 157.00 530.00 197.75
+  vertex 157.00 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 145.00 512.00 185.75
+  vertex 145.00 512.00 197.75
+  vertex 145.00 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 145.00 512.00 185.75
+  vertex 145.00 530.00 197.75
+  vertex 145.00 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 157.00 512.00 185.75
+  vertex 157.00 530.00 185.75
+  vertex 157.00 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 157.00 512.00 185.75
+  vertex 157.00 530.00 197.75
+  vertex 157.00 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 145.00 512.00 216.92
+  vertex 145.00 530.00 216.92
+  vertex 157.00 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 145.00 512.00 216.92
+  vertex 157.00 530.00 216.92
+  vertex 157.00 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 145.00 512.00 228.92
+  vertex 157.00 512.00 228.92
+  vertex 157.00 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 145.00 512.00 228.92
+  vertex 157.00 530.00 228.92
+  vertex 145.00 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 145.00 512.00 216.92
+  vertex 157.00 512.00 216.92
+  vertex 157.00 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 145.00 512.00 216.92
+  vertex 157.00 512.00 228.92
+  vertex 145.00 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 145.00 530.00 216.92
+  vertex 145.00 530.00 228.92
+  vertex 157.00 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 145.00 530.00 216.92
+  vertex 157.00 530.00 228.92
+  vertex 157.00 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 145.00 512.00 216.92
+  vertex 145.00 512.00 228.92
+  vertex 145.00 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 145.00 512.00 216.92
+  vertex 145.00 530.00 228.92
+  vertex 145.00 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 157.00 512.00 216.92
+  vertex 157.00 530.00 216.92
+  vertex 157.00 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 157.00 512.00 216.92
+  vertex 157.00 530.00 228.92
+  vertex 157.00 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 195.80 512.00 154.58
+  vertex 195.80 530.00 154.58
+  vertex 207.80 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 195.80 512.00 154.58
+  vertex 207.80 530.00 154.58
+  vertex 207.80 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 195.80 512.00 166.58
+  vertex 207.80 512.00 166.58
+  vertex 207.80 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 195.80 512.00 166.58
+  vertex 207.80 530.00 166.58
+  vertex 195.80 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 195.80 512.00 154.58
+  vertex 207.80 512.00 154.58
+  vertex 207.80 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 195.80 512.00 154.58
+  vertex 207.80 512.00 166.58
+  vertex 195.80 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 195.80 530.00 154.58
+  vertex 195.80 530.00 166.58
+  vertex 207.80 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 195.80 530.00 154.58
+  vertex 207.80 530.00 166.58
+  vertex 207.80 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 195.80 512.00 154.58
+  vertex 195.80 512.00 166.58
+  vertex 195.80 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 195.80 512.00 154.58
+  vertex 195.80 530.00 166.58
+  vertex 195.80 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 207.80 512.00 154.58
+  vertex 207.80 530.00 154.58
+  vertex 207.80 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 207.80 512.00 154.58
+  vertex 207.80 530.00 166.58
+  vertex 207.80 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 195.80 512.00 185.75
+  vertex 195.80 530.00 185.75
+  vertex 207.80 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 195.80 512.00 185.75
+  vertex 207.80 530.00 185.75
+  vertex 207.80 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 195.80 512.00 197.75
+  vertex 207.80 512.00 197.75
+  vertex 207.80 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 195.80 512.00 197.75
+  vertex 207.80 530.00 197.75
+  vertex 195.80 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 195.80 512.00 185.75
+  vertex 207.80 512.00 185.75
+  vertex 207.80 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 195.80 512.00 185.75
+  vertex 207.80 512.00 197.75
+  vertex 195.80 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 195.80 530.00 185.75
+  vertex 195.80 530.00 197.75
+  vertex 207.80 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 195.80 530.00 185.75
+  vertex 207.80 530.00 197.75
+  vertex 207.80 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 195.80 512.00 185.75
+  vertex 195.80 512.00 197.75
+  vertex 195.80 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 195.80 512.00 185.75
+  vertex 195.80 530.00 197.75
+  vertex 195.80 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 207.80 512.00 185.75
+  vertex 207.80 530.00 185.75
+  vertex 207.80 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 207.80 512.00 185.75
+  vertex 207.80 530.00 197.75
+  vertex 207.80 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 195.80 512.00 216.92
+  vertex 195.80 530.00 216.92
+  vertex 207.80 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 195.80 512.00 216.92
+  vertex 207.80 530.00 216.92
+  vertex 207.80 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 195.80 512.00 228.92
+  vertex 207.80 512.00 228.92
+  vertex 207.80 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 195.80 512.00 228.92
+  vertex 207.80 530.00 228.92
+  vertex 195.80 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 195.80 512.00 216.92
+  vertex 207.80 512.00 216.92
+  vertex 207.80 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 195.80 512.00 216.92
+  vertex 207.80 512.00 228.92
+  vertex 195.80 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 195.80 530.00 216.92
+  vertex 195.80 530.00 228.92
+  vertex 207.80 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 195.80 530.00 216.92
+  vertex 207.80 530.00 228.92
+  vertex 207.80 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 195.80 512.00 216.92
+  vertex 195.80 512.00 228.92
+  vertex 195.80 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 195.80 512.00 216.92
+  vertex 195.80 530.00 228.92
+  vertex 195.80 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 207.80 512.00 216.92
+  vertex 207.80 530.00 216.92
+  vertex 207.80 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 207.80 512.00 216.92
+  vertex 207.80 530.00 228.92
+  vertex 207.80 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 246.60 512.00 154.58
+  vertex 246.60 530.00 154.58
+  vertex 258.60 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 246.60 512.00 154.58
+  vertex 258.60 530.00 154.58
+  vertex 258.60 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 246.60 512.00 166.58
+  vertex 258.60 512.00 166.58
+  vertex 258.60 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 246.60 512.00 166.58
+  vertex 258.60 530.00 166.58
+  vertex 246.60 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 246.60 512.00 154.58
+  vertex 258.60 512.00 154.58
+  vertex 258.60 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 246.60 512.00 154.58
+  vertex 258.60 512.00 166.58
+  vertex 246.60 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 246.60 530.00 154.58
+  vertex 246.60 530.00 166.58
+  vertex 258.60 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 246.60 530.00 154.58
+  vertex 258.60 530.00 166.58
+  vertex 258.60 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 246.60 512.00 154.58
+  vertex 246.60 512.00 166.58
+  vertex 246.60 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 246.60 512.00 154.58
+  vertex 246.60 530.00 166.58
+  vertex 246.60 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 258.60 512.00 154.58
+  vertex 258.60 530.00 154.58
+  vertex 258.60 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 258.60 512.00 154.58
+  vertex 258.60 530.00 166.58
+  vertex 258.60 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 246.60 512.00 185.75
+  vertex 246.60 530.00 185.75
+  vertex 258.60 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 246.60 512.00 185.75
+  vertex 258.60 530.00 185.75
+  vertex 258.60 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 246.60 512.00 197.75
+  vertex 258.60 512.00 197.75
+  vertex 258.60 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 246.60 512.00 197.75
+  vertex 258.60 530.00 197.75
+  vertex 246.60 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 246.60 512.00 185.75
+  vertex 258.60 512.00 185.75
+  vertex 258.60 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 246.60 512.00 185.75
+  vertex 258.60 512.00 197.75
+  vertex 246.60 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 246.60 530.00 185.75
+  vertex 246.60 530.00 197.75
+  vertex 258.60 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 246.60 530.00 185.75
+  vertex 258.60 530.00 197.75
+  vertex 258.60 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 246.60 512.00 185.75
+  vertex 246.60 512.00 197.75
+  vertex 246.60 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 246.60 512.00 185.75
+  vertex 246.60 530.00 197.75
+  vertex 246.60 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 258.60 512.00 185.75
+  vertex 258.60 530.00 185.75
+  vertex 258.60 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 258.60 512.00 185.75
+  vertex 258.60 530.00 197.75
+  vertex 258.60 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 246.60 512.00 216.92
+  vertex 246.60 530.00 216.92
+  vertex 258.60 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 246.60 512.00 216.92
+  vertex 258.60 530.00 216.92
+  vertex 258.60 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 246.60 512.00 228.92
+  vertex 258.60 512.00 228.92
+  vertex 258.60 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 246.60 512.00 228.92
+  vertex 258.60 530.00 228.92
+  vertex 246.60 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 246.60 512.00 216.92
+  vertex 258.60 512.00 216.92
+  vertex 258.60 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 246.60 512.00 216.92
+  vertex 258.60 512.00 228.92
+  vertex 246.60 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 246.60 530.00 216.92
+  vertex 246.60 530.00 228.92
+  vertex 258.60 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 246.60 530.00 216.92
+  vertex 258.60 530.00 228.92
+  vertex 258.60 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 246.60 512.00 216.92
+  vertex 246.60 512.00 228.92
+  vertex 246.60 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 246.60 512.00 216.92
+  vertex 246.60 530.00 228.92
+  vertex 246.60 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 258.60 512.00 216.92
+  vertex 258.60 530.00 216.92
+  vertex 258.60 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 258.60 512.00 216.92
+  vertex 258.60 530.00 228.92
+  vertex 258.60 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 297.40 512.00 154.58
+  vertex 297.40 530.00 154.58
+  vertex 309.40 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 297.40 512.00 154.58
+  vertex 309.40 530.00 154.58
+  vertex 309.40 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 297.40 512.00 166.58
+  vertex 309.40 512.00 166.58
+  vertex 309.40 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 297.40 512.00 166.58
+  vertex 309.40 530.00 166.58
+  vertex 297.40 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 297.40 512.00 154.58
+  vertex 309.40 512.00 154.58
+  vertex 309.40 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 297.40 512.00 154.58
+  vertex 309.40 512.00 166.58
+  vertex 297.40 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 297.40 530.00 154.58
+  vertex 297.40 530.00 166.58
+  vertex 309.40 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 297.40 530.00 154.58
+  vertex 309.40 530.00 166.58
+  vertex 309.40 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 297.40 512.00 154.58
+  vertex 297.40 512.00 166.58
+  vertex 297.40 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 297.40 512.00 154.58
+  vertex 297.40 530.00 166.58
+  vertex 297.40 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 309.40 512.00 154.58
+  vertex 309.40 530.00 154.58
+  vertex 309.40 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 309.40 512.00 154.58
+  vertex 309.40 530.00 166.58
+  vertex 309.40 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 297.40 512.00 185.75
+  vertex 297.40 530.00 185.75
+  vertex 309.40 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 297.40 512.00 185.75
+  vertex 309.40 530.00 185.75
+  vertex 309.40 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 297.40 512.00 197.75
+  vertex 309.40 512.00 197.75
+  vertex 309.40 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 297.40 512.00 197.75
+  vertex 309.40 530.00 197.75
+  vertex 297.40 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 297.40 512.00 185.75
+  vertex 309.40 512.00 185.75
+  vertex 309.40 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 297.40 512.00 185.75
+  vertex 309.40 512.00 197.75
+  vertex 297.40 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 297.40 530.00 185.75
+  vertex 297.40 530.00 197.75
+  vertex 309.40 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 297.40 530.00 185.75
+  vertex 309.40 530.00 197.75
+  vertex 309.40 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 297.40 512.00 185.75
+  vertex 297.40 512.00 197.75
+  vertex 297.40 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 297.40 512.00 185.75
+  vertex 297.40 530.00 197.75
+  vertex 297.40 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 309.40 512.00 185.75
+  vertex 309.40 530.00 185.75
+  vertex 309.40 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 309.40 512.00 185.75
+  vertex 309.40 530.00 197.75
+  vertex 309.40 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 297.40 512.00 216.92
+  vertex 297.40 530.00 216.92
+  vertex 309.40 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 297.40 512.00 216.92
+  vertex 309.40 530.00 216.92
+  vertex 309.40 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 297.40 512.00 228.92
+  vertex 309.40 512.00 228.92
+  vertex 309.40 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 297.40 512.00 228.92
+  vertex 309.40 530.00 228.92
+  vertex 297.40 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 297.40 512.00 216.92
+  vertex 309.40 512.00 216.92
+  vertex 309.40 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 297.40 512.00 216.92
+  vertex 309.40 512.00 228.92
+  vertex 297.40 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 297.40 530.00 216.92
+  vertex 297.40 530.00 228.92
+  vertex 309.40 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 297.40 530.00 216.92
+  vertex 309.40 530.00 228.92
+  vertex 309.40 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 297.40 512.00 216.92
+  vertex 297.40 512.00 228.92
+  vertex 297.40 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 297.40 512.00 216.92
+  vertex 297.40 530.00 228.92
+  vertex 297.40 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 309.40 512.00 216.92
+  vertex 309.40 530.00 216.92
+  vertex 309.40 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 309.40 512.00 216.92
+  vertex 309.40 530.00 228.92
+  vertex 309.40 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 328.80 530.00 127.00
+  vertex 328.80 533.00 127.00
+  vertex 684.40 533.00 127.00
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 328.80 530.00 127.00
+  vertex 684.40 533.00 127.00
+  vertex 684.40 530.00 127.00
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 328.80 530.00 256.50
+  vertex 684.40 530.00 256.50
+  vertex 684.40 533.00 256.50
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 328.80 530.00 256.50
+  vertex 684.40 533.00 256.50
+  vertex 328.80 533.00 256.50
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 328.80 530.00 127.00
+  vertex 684.40 530.00 127.00
+  vertex 684.40 530.00 256.50
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 328.80 530.00 127.00
+  vertex 684.40 530.00 256.50
+  vertex 328.80 530.00 256.50
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 328.80 533.00 127.00
+  vertex 328.80 533.00 256.50
+  vertex 684.40 533.00 256.50
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 328.80 533.00 127.00
+  vertex 684.40 533.00 256.50
+  vertex 684.40 533.00 127.00
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 328.80 530.00 127.00
+  vertex 328.80 530.00 256.50
+  vertex 328.80 533.00 256.50
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 328.80 530.00 127.00
+  vertex 328.80 533.00 256.50
+  vertex 328.80 533.00 127.00
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 684.40 530.00 127.00
+  vertex 684.40 533.00 127.00
+  vertex 684.40 533.00 256.50
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 684.40 530.00 127.00
+  vertex 684.40 533.00 256.50
+  vertex 684.40 530.00 256.50
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 348.20 512.00 154.58
+  vertex 348.20 530.00 154.58
+  vertex 360.20 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 348.20 512.00 154.58
+  vertex 360.20 530.00 154.58
+  vertex 360.20 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 348.20 512.00 166.58
+  vertex 360.20 512.00 166.58
+  vertex 360.20 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 348.20 512.00 166.58
+  vertex 360.20 530.00 166.58
+  vertex 348.20 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 348.20 512.00 154.58
+  vertex 360.20 512.00 154.58
+  vertex 360.20 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 348.20 512.00 154.58
+  vertex 360.20 512.00 166.58
+  vertex 348.20 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 348.20 530.00 154.58
+  vertex 348.20 530.00 166.58
+  vertex 360.20 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 348.20 530.00 154.58
+  vertex 360.20 530.00 166.58
+  vertex 360.20 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 348.20 512.00 154.58
+  vertex 348.20 512.00 166.58
+  vertex 348.20 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 348.20 512.00 154.58
+  vertex 348.20 530.00 166.58
+  vertex 348.20 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 360.20 512.00 154.58
+  vertex 360.20 530.00 154.58
+  vertex 360.20 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 360.20 512.00 154.58
+  vertex 360.20 530.00 166.58
+  vertex 360.20 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 348.20 512.00 185.75
+  vertex 348.20 530.00 185.75
+  vertex 360.20 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 348.20 512.00 185.75
+  vertex 360.20 530.00 185.75
+  vertex 360.20 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 348.20 512.00 197.75
+  vertex 360.20 512.00 197.75
+  vertex 360.20 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 348.20 512.00 197.75
+  vertex 360.20 530.00 197.75
+  vertex 348.20 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 348.20 512.00 185.75
+  vertex 360.20 512.00 185.75
+  vertex 360.20 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 348.20 512.00 185.75
+  vertex 360.20 512.00 197.75
+  vertex 348.20 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 348.20 530.00 185.75
+  vertex 348.20 530.00 197.75
+  vertex 360.20 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 348.20 530.00 185.75
+  vertex 360.20 530.00 197.75
+  vertex 360.20 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 348.20 512.00 185.75
+  vertex 348.20 512.00 197.75
+  vertex 348.20 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 348.20 512.00 185.75
+  vertex 348.20 530.00 197.75
+  vertex 348.20 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 360.20 512.00 185.75
+  vertex 360.20 530.00 185.75
+  vertex 360.20 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 360.20 512.00 185.75
+  vertex 360.20 530.00 197.75
+  vertex 360.20 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 348.20 512.00 216.92
+  vertex 348.20 530.00 216.92
+  vertex 360.20 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 348.20 512.00 216.92
+  vertex 360.20 530.00 216.92
+  vertex 360.20 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 348.20 512.00 228.92
+  vertex 360.20 512.00 228.92
+  vertex 360.20 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 348.20 512.00 228.92
+  vertex 360.20 530.00 228.92
+  vertex 348.20 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 348.20 512.00 216.92
+  vertex 360.20 512.00 216.92
+  vertex 360.20 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 348.20 512.00 216.92
+  vertex 360.20 512.00 228.92
+  vertex 348.20 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 348.20 530.00 216.92
+  vertex 348.20 530.00 228.92
+  vertex 360.20 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 348.20 530.00 216.92
+  vertex 360.20 530.00 228.92
+  vertex 360.20 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 348.20 512.00 216.92
+  vertex 348.20 512.00 228.92
+  vertex 348.20 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 348.20 512.00 216.92
+  vertex 348.20 530.00 228.92
+  vertex 348.20 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 360.20 512.00 216.92
+  vertex 360.20 530.00 216.92
+  vertex 360.20 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 360.20 512.00 216.92
+  vertex 360.20 530.00 228.92
+  vertex 360.20 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 399.00 512.00 154.58
+  vertex 399.00 530.00 154.58
+  vertex 411.00 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 399.00 512.00 154.58
+  vertex 411.00 530.00 154.58
+  vertex 411.00 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 399.00 512.00 166.58
+  vertex 411.00 512.00 166.58
+  vertex 411.00 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 399.00 512.00 166.58
+  vertex 411.00 530.00 166.58
+  vertex 399.00 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 399.00 512.00 154.58
+  vertex 411.00 512.00 154.58
+  vertex 411.00 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 399.00 512.00 154.58
+  vertex 411.00 512.00 166.58
+  vertex 399.00 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 399.00 530.00 154.58
+  vertex 399.00 530.00 166.58
+  vertex 411.00 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 399.00 530.00 154.58
+  vertex 411.00 530.00 166.58
+  vertex 411.00 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 399.00 512.00 154.58
+  vertex 399.00 512.00 166.58
+  vertex 399.00 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 399.00 512.00 154.58
+  vertex 399.00 530.00 166.58
+  vertex 399.00 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 411.00 512.00 154.58
+  vertex 411.00 530.00 154.58
+  vertex 411.00 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 411.00 512.00 154.58
+  vertex 411.00 530.00 166.58
+  vertex 411.00 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 399.00 512.00 185.75
+  vertex 399.00 530.00 185.75
+  vertex 411.00 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 399.00 512.00 185.75
+  vertex 411.00 530.00 185.75
+  vertex 411.00 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 399.00 512.00 197.75
+  vertex 411.00 512.00 197.75
+  vertex 411.00 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 399.00 512.00 197.75
+  vertex 411.00 530.00 197.75
+  vertex 399.00 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 399.00 512.00 185.75
+  vertex 411.00 512.00 185.75
+  vertex 411.00 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 399.00 512.00 185.75
+  vertex 411.00 512.00 197.75
+  vertex 399.00 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 399.00 530.00 185.75
+  vertex 399.00 530.00 197.75
+  vertex 411.00 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 399.00 530.00 185.75
+  vertex 411.00 530.00 197.75
+  vertex 411.00 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 399.00 512.00 185.75
+  vertex 399.00 512.00 197.75
+  vertex 399.00 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 399.00 512.00 185.75
+  vertex 399.00 530.00 197.75
+  vertex 399.00 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 411.00 512.00 185.75
+  vertex 411.00 530.00 185.75
+  vertex 411.00 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 411.00 512.00 185.75
+  vertex 411.00 530.00 197.75
+  vertex 411.00 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 399.00 512.00 216.92
+  vertex 399.00 530.00 216.92
+  vertex 411.00 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 399.00 512.00 216.92
+  vertex 411.00 530.00 216.92
+  vertex 411.00 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 399.00 512.00 228.92
+  vertex 411.00 512.00 228.92
+  vertex 411.00 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 399.00 512.00 228.92
+  vertex 411.00 530.00 228.92
+  vertex 399.00 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 399.00 512.00 216.92
+  vertex 411.00 512.00 216.92
+  vertex 411.00 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 399.00 512.00 216.92
+  vertex 411.00 512.00 228.92
+  vertex 399.00 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 399.00 530.00 216.92
+  vertex 399.00 530.00 228.92
+  vertex 411.00 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 399.00 530.00 216.92
+  vertex 411.00 530.00 228.92
+  vertex 411.00 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 399.00 512.00 216.92
+  vertex 399.00 512.00 228.92
+  vertex 399.00 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 399.00 512.00 216.92
+  vertex 399.00 530.00 228.92
+  vertex 399.00 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 411.00 512.00 216.92
+  vertex 411.00 530.00 216.92
+  vertex 411.00 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 411.00 512.00 216.92
+  vertex 411.00 530.00 228.92
+  vertex 411.00 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 449.80 512.00 154.58
+  vertex 449.80 530.00 154.58
+  vertex 461.80 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 449.80 512.00 154.58
+  vertex 461.80 530.00 154.58
+  vertex 461.80 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 449.80 512.00 166.58
+  vertex 461.80 512.00 166.58
+  vertex 461.80 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 449.80 512.00 166.58
+  vertex 461.80 530.00 166.58
+  vertex 449.80 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 449.80 512.00 154.58
+  vertex 461.80 512.00 154.58
+  vertex 461.80 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 449.80 512.00 154.58
+  vertex 461.80 512.00 166.58
+  vertex 449.80 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 449.80 530.00 154.58
+  vertex 449.80 530.00 166.58
+  vertex 461.80 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 449.80 530.00 154.58
+  vertex 461.80 530.00 166.58
+  vertex 461.80 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 449.80 512.00 154.58
+  vertex 449.80 512.00 166.58
+  vertex 449.80 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 449.80 512.00 154.58
+  vertex 449.80 530.00 166.58
+  vertex 449.80 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 461.80 512.00 154.58
+  vertex 461.80 530.00 154.58
+  vertex 461.80 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 461.80 512.00 154.58
+  vertex 461.80 530.00 166.58
+  vertex 461.80 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 449.80 512.00 185.75
+  vertex 449.80 530.00 185.75
+  vertex 461.80 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 449.80 512.00 185.75
+  vertex 461.80 530.00 185.75
+  vertex 461.80 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 449.80 512.00 197.75
+  vertex 461.80 512.00 197.75
+  vertex 461.80 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 449.80 512.00 197.75
+  vertex 461.80 530.00 197.75
+  vertex 449.80 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 449.80 512.00 185.75
+  vertex 461.80 512.00 185.75
+  vertex 461.80 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 449.80 512.00 185.75
+  vertex 461.80 512.00 197.75
+  vertex 449.80 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 449.80 530.00 185.75
+  vertex 449.80 530.00 197.75
+  vertex 461.80 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 449.80 530.00 185.75
+  vertex 461.80 530.00 197.75
+  vertex 461.80 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 449.80 512.00 185.75
+  vertex 449.80 512.00 197.75
+  vertex 449.80 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 449.80 512.00 185.75
+  vertex 449.80 530.00 197.75
+  vertex 449.80 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 461.80 512.00 185.75
+  vertex 461.80 530.00 185.75
+  vertex 461.80 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 461.80 512.00 185.75
+  vertex 461.80 530.00 197.75
+  vertex 461.80 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 449.80 512.00 216.92
+  vertex 449.80 530.00 216.92
+  vertex 461.80 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 449.80 512.00 216.92
+  vertex 461.80 530.00 216.92
+  vertex 461.80 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 449.80 512.00 228.92
+  vertex 461.80 512.00 228.92
+  vertex 461.80 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 449.80 512.00 228.92
+  vertex 461.80 530.00 228.92
+  vertex 449.80 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 449.80 512.00 216.92
+  vertex 461.80 512.00 216.92
+  vertex 461.80 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 449.80 512.00 216.92
+  vertex 461.80 512.00 228.92
+  vertex 449.80 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 449.80 530.00 216.92
+  vertex 449.80 530.00 228.92
+  vertex 461.80 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 449.80 530.00 216.92
+  vertex 461.80 530.00 228.92
+  vertex 461.80 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 449.80 512.00 216.92
+  vertex 449.80 512.00 228.92
+  vertex 449.80 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 449.80 512.00 216.92
+  vertex 449.80 530.00 228.92
+  vertex 449.80 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 461.80 512.00 216.92
+  vertex 461.80 530.00 216.92
+  vertex 461.80 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 461.80 512.00 216.92
+  vertex 461.80 530.00 228.92
+  vertex 461.80 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 500.60 512.00 154.58
+  vertex 500.60 530.00 154.58
+  vertex 512.60 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 500.60 512.00 154.58
+  vertex 512.60 530.00 154.58
+  vertex 512.60 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 500.60 512.00 166.58
+  vertex 512.60 512.00 166.58
+  vertex 512.60 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 500.60 512.00 166.58
+  vertex 512.60 530.00 166.58
+  vertex 500.60 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 500.60 512.00 154.58
+  vertex 512.60 512.00 154.58
+  vertex 512.60 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 500.60 512.00 154.58
+  vertex 512.60 512.00 166.58
+  vertex 500.60 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 500.60 530.00 154.58
+  vertex 500.60 530.00 166.58
+  vertex 512.60 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 500.60 530.00 154.58
+  vertex 512.60 530.00 166.58
+  vertex 512.60 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 500.60 512.00 154.58
+  vertex 500.60 512.00 166.58
+  vertex 500.60 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 500.60 512.00 154.58
+  vertex 500.60 530.00 166.58
+  vertex 500.60 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 512.60 512.00 154.58
+  vertex 512.60 530.00 154.58
+  vertex 512.60 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 512.60 512.00 154.58
+  vertex 512.60 530.00 166.58
+  vertex 512.60 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 500.60 512.00 185.75
+  vertex 500.60 530.00 185.75
+  vertex 512.60 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 500.60 512.00 185.75
+  vertex 512.60 530.00 185.75
+  vertex 512.60 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 500.60 512.00 197.75
+  vertex 512.60 512.00 197.75
+  vertex 512.60 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 500.60 512.00 197.75
+  vertex 512.60 530.00 197.75
+  vertex 500.60 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 500.60 512.00 185.75
+  vertex 512.60 512.00 185.75
+  vertex 512.60 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 500.60 512.00 185.75
+  vertex 512.60 512.00 197.75
+  vertex 500.60 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 500.60 530.00 185.75
+  vertex 500.60 530.00 197.75
+  vertex 512.60 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 500.60 530.00 185.75
+  vertex 512.60 530.00 197.75
+  vertex 512.60 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 500.60 512.00 185.75
+  vertex 500.60 512.00 197.75
+  vertex 500.60 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 500.60 512.00 185.75
+  vertex 500.60 530.00 197.75
+  vertex 500.60 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 512.60 512.00 185.75
+  vertex 512.60 530.00 185.75
+  vertex 512.60 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 512.60 512.00 185.75
+  vertex 512.60 530.00 197.75
+  vertex 512.60 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 500.60 512.00 216.92
+  vertex 500.60 530.00 216.92
+  vertex 512.60 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 500.60 512.00 216.92
+  vertex 512.60 530.00 216.92
+  vertex 512.60 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 500.60 512.00 228.92
+  vertex 512.60 512.00 228.92
+  vertex 512.60 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 500.60 512.00 228.92
+  vertex 512.60 530.00 228.92
+  vertex 500.60 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 500.60 512.00 216.92
+  vertex 512.60 512.00 216.92
+  vertex 512.60 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 500.60 512.00 216.92
+  vertex 512.60 512.00 228.92
+  vertex 500.60 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 500.60 530.00 216.92
+  vertex 500.60 530.00 228.92
+  vertex 512.60 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 500.60 530.00 216.92
+  vertex 512.60 530.00 228.92
+  vertex 512.60 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 500.60 512.00 216.92
+  vertex 500.60 512.00 228.92
+  vertex 500.60 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 500.60 512.00 216.92
+  vertex 500.60 530.00 228.92
+  vertex 500.60 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 512.60 512.00 216.92
+  vertex 512.60 530.00 216.92
+  vertex 512.60 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 512.60 512.00 216.92
+  vertex 512.60 530.00 228.92
+  vertex 512.60 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 551.40 512.00 154.58
+  vertex 551.40 530.00 154.58
+  vertex 563.40 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 551.40 512.00 154.58
+  vertex 563.40 530.00 154.58
+  vertex 563.40 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 551.40 512.00 166.58
+  vertex 563.40 512.00 166.58
+  vertex 563.40 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 551.40 512.00 166.58
+  vertex 563.40 530.00 166.58
+  vertex 551.40 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 551.40 512.00 154.58
+  vertex 563.40 512.00 154.58
+  vertex 563.40 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 551.40 512.00 154.58
+  vertex 563.40 512.00 166.58
+  vertex 551.40 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 551.40 530.00 154.58
+  vertex 551.40 530.00 166.58
+  vertex 563.40 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 551.40 530.00 154.58
+  vertex 563.40 530.00 166.58
+  vertex 563.40 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 551.40 512.00 154.58
+  vertex 551.40 512.00 166.58
+  vertex 551.40 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 551.40 512.00 154.58
+  vertex 551.40 530.00 166.58
+  vertex 551.40 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 563.40 512.00 154.58
+  vertex 563.40 530.00 154.58
+  vertex 563.40 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 563.40 512.00 154.58
+  vertex 563.40 530.00 166.58
+  vertex 563.40 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 551.40 512.00 185.75
+  vertex 551.40 530.00 185.75
+  vertex 563.40 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 551.40 512.00 185.75
+  vertex 563.40 530.00 185.75
+  vertex 563.40 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 551.40 512.00 197.75
+  vertex 563.40 512.00 197.75
+  vertex 563.40 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 551.40 512.00 197.75
+  vertex 563.40 530.00 197.75
+  vertex 551.40 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 551.40 512.00 185.75
+  vertex 563.40 512.00 185.75
+  vertex 563.40 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 551.40 512.00 185.75
+  vertex 563.40 512.00 197.75
+  vertex 551.40 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 551.40 530.00 185.75
+  vertex 551.40 530.00 197.75
+  vertex 563.40 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 551.40 530.00 185.75
+  vertex 563.40 530.00 197.75
+  vertex 563.40 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 551.40 512.00 185.75
+  vertex 551.40 512.00 197.75
+  vertex 551.40 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 551.40 512.00 185.75
+  vertex 551.40 530.00 197.75
+  vertex 551.40 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 563.40 512.00 185.75
+  vertex 563.40 530.00 185.75
+  vertex 563.40 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 563.40 512.00 185.75
+  vertex 563.40 530.00 197.75
+  vertex 563.40 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 551.40 512.00 216.92
+  vertex 551.40 530.00 216.92
+  vertex 563.40 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 551.40 512.00 216.92
+  vertex 563.40 530.00 216.92
+  vertex 563.40 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 551.40 512.00 228.92
+  vertex 563.40 512.00 228.92
+  vertex 563.40 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 551.40 512.00 228.92
+  vertex 563.40 530.00 228.92
+  vertex 551.40 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 551.40 512.00 216.92
+  vertex 563.40 512.00 216.92
+  vertex 563.40 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 551.40 512.00 216.92
+  vertex 563.40 512.00 228.92
+  vertex 551.40 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 551.40 530.00 216.92
+  vertex 551.40 530.00 228.92
+  vertex 563.40 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 551.40 530.00 216.92
+  vertex 563.40 530.00 228.92
+  vertex 563.40 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 551.40 512.00 216.92
+  vertex 551.40 512.00 228.92
+  vertex 551.40 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 551.40 512.00 216.92
+  vertex 551.40 530.00 228.92
+  vertex 551.40 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 563.40 512.00 216.92
+  vertex 563.40 530.00 216.92
+  vertex 563.40 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 563.40 512.00 216.92
+  vertex 563.40 530.00 228.92
+  vertex 563.40 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 602.20 512.00 154.58
+  vertex 602.20 530.00 154.58
+  vertex 614.20 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 602.20 512.00 154.58
+  vertex 614.20 530.00 154.58
+  vertex 614.20 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 602.20 512.00 166.58
+  vertex 614.20 512.00 166.58
+  vertex 614.20 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 602.20 512.00 166.58
+  vertex 614.20 530.00 166.58
+  vertex 602.20 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 602.20 512.00 154.58
+  vertex 614.20 512.00 154.58
+  vertex 614.20 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 602.20 512.00 154.58
+  vertex 614.20 512.00 166.58
+  vertex 602.20 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 602.20 530.00 154.58
+  vertex 602.20 530.00 166.58
+  vertex 614.20 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 602.20 530.00 154.58
+  vertex 614.20 530.00 166.58
+  vertex 614.20 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 602.20 512.00 154.58
+  vertex 602.20 512.00 166.58
+  vertex 602.20 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 602.20 512.00 154.58
+  vertex 602.20 530.00 166.58
+  vertex 602.20 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 614.20 512.00 154.58
+  vertex 614.20 530.00 154.58
+  vertex 614.20 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 614.20 512.00 154.58
+  vertex 614.20 530.00 166.58
+  vertex 614.20 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 602.20 512.00 185.75
+  vertex 602.20 530.00 185.75
+  vertex 614.20 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 602.20 512.00 185.75
+  vertex 614.20 530.00 185.75
+  vertex 614.20 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 602.20 512.00 197.75
+  vertex 614.20 512.00 197.75
+  vertex 614.20 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 602.20 512.00 197.75
+  vertex 614.20 530.00 197.75
+  vertex 602.20 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 602.20 512.00 185.75
+  vertex 614.20 512.00 185.75
+  vertex 614.20 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 602.20 512.00 185.75
+  vertex 614.20 512.00 197.75
+  vertex 602.20 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 602.20 530.00 185.75
+  vertex 602.20 530.00 197.75
+  vertex 614.20 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 602.20 530.00 185.75
+  vertex 614.20 530.00 197.75
+  vertex 614.20 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 602.20 512.00 185.75
+  vertex 602.20 512.00 197.75
+  vertex 602.20 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 602.20 512.00 185.75
+  vertex 602.20 530.00 197.75
+  vertex 602.20 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 614.20 512.00 185.75
+  vertex 614.20 530.00 185.75
+  vertex 614.20 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 614.20 512.00 185.75
+  vertex 614.20 530.00 197.75
+  vertex 614.20 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 602.20 512.00 216.92
+  vertex 602.20 530.00 216.92
+  vertex 614.20 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 602.20 512.00 216.92
+  vertex 614.20 530.00 216.92
+  vertex 614.20 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 602.20 512.00 228.92
+  vertex 614.20 512.00 228.92
+  vertex 614.20 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 602.20 512.00 228.92
+  vertex 614.20 530.00 228.92
+  vertex 602.20 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 602.20 512.00 216.92
+  vertex 614.20 512.00 216.92
+  vertex 614.20 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 602.20 512.00 216.92
+  vertex 614.20 512.00 228.92
+  vertex 602.20 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 602.20 530.00 216.92
+  vertex 602.20 530.00 228.92
+  vertex 614.20 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 602.20 530.00 216.92
+  vertex 614.20 530.00 228.92
+  vertex 614.20 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 602.20 512.00 216.92
+  vertex 602.20 512.00 228.92
+  vertex 602.20 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 602.20 512.00 216.92
+  vertex 602.20 530.00 228.92
+  vertex 602.20 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 614.20 512.00 216.92
+  vertex 614.20 530.00 216.92
+  vertex 614.20 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 614.20 512.00 216.92
+  vertex 614.20 530.00 228.92
+  vertex 614.20 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 653.00 512.00 154.58
+  vertex 653.00 530.00 154.58
+  vertex 665.00 530.00 154.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 653.00 512.00 154.58
+  vertex 665.00 530.00 154.58
+  vertex 665.00 512.00 154.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 653.00 512.00 166.58
+  vertex 665.00 512.00 166.58
+  vertex 665.00 530.00 166.58
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 653.00 512.00 166.58
+  vertex 665.00 530.00 166.58
+  vertex 653.00 530.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 653.00 512.00 154.58
+  vertex 665.00 512.00 154.58
+  vertex 665.00 512.00 166.58
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 653.00 512.00 154.58
+  vertex 665.00 512.00 166.58
+  vertex 653.00 512.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 653.00 530.00 154.58
+  vertex 653.00 530.00 166.58
+  vertex 665.00 530.00 166.58
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 653.00 530.00 154.58
+  vertex 665.00 530.00 166.58
+  vertex 665.00 530.00 154.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 653.00 512.00 154.58
+  vertex 653.00 512.00 166.58
+  vertex 653.00 530.00 166.58
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 653.00 512.00 154.58
+  vertex 653.00 530.00 166.58
+  vertex 653.00 530.00 154.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 665.00 512.00 154.58
+  vertex 665.00 530.00 154.58
+  vertex 665.00 530.00 166.58
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 665.00 512.00 154.58
+  vertex 665.00 530.00 166.58
+  vertex 665.00 512.00 166.58
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 653.00 512.00 185.75
+  vertex 653.00 530.00 185.75
+  vertex 665.00 530.00 185.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 653.00 512.00 185.75
+  vertex 665.00 530.00 185.75
+  vertex 665.00 512.00 185.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 653.00 512.00 197.75
+  vertex 665.00 512.00 197.75
+  vertex 665.00 530.00 197.75
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 653.00 512.00 197.75
+  vertex 665.00 530.00 197.75
+  vertex 653.00 530.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 653.00 512.00 185.75
+  vertex 665.00 512.00 185.75
+  vertex 665.00 512.00 197.75
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 653.00 512.00 185.75
+  vertex 665.00 512.00 197.75
+  vertex 653.00 512.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 653.00 530.00 185.75
+  vertex 653.00 530.00 197.75
+  vertex 665.00 530.00 197.75
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 653.00 530.00 185.75
+  vertex 665.00 530.00 197.75
+  vertex 665.00 530.00 185.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 653.00 512.00 185.75
+  vertex 653.00 512.00 197.75
+  vertex 653.00 530.00 197.75
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 653.00 512.00 185.75
+  vertex 653.00 530.00 197.75
+  vertex 653.00 530.00 185.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 665.00 512.00 185.75
+  vertex 665.00 530.00 185.75
+  vertex 665.00 530.00 197.75
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 665.00 512.00 185.75
+  vertex 665.00 530.00 197.75
+  vertex 665.00 512.00 197.75
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 653.00 512.00 216.92
+  vertex 653.00 530.00 216.92
+  vertex 665.00 530.00 216.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 653.00 512.00 216.92
+  vertex 665.00 530.00 216.92
+  vertex 665.00 512.00 216.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 653.00 512.00 228.92
+  vertex 665.00 512.00 228.92
+  vertex 665.00 530.00 228.92
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 653.00 512.00 228.92
+  vertex 665.00 530.00 228.92
+  vertex 653.00 530.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 653.00 512.00 216.92
+  vertex 665.00 512.00 216.92
+  vertex 665.00 512.00 228.92
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 653.00 512.00 216.92
+  vertex 665.00 512.00 228.92
+  vertex 653.00 512.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 653.00 530.00 216.92
+  vertex 653.00 530.00 228.92
+  vertex 665.00 530.00 228.92
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 653.00 530.00 216.92
+  vertex 665.00 530.00 228.92
+  vertex 665.00 530.00 216.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 653.00 512.00 216.92
+  vertex 653.00 512.00 228.92
+  vertex 653.00 530.00 228.92
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 653.00 512.00 216.92
+  vertex 653.00 530.00 228.92
+  vertex 653.00 530.00 216.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 665.00 512.00 216.92
+  vertex 665.00 530.00 216.92
+  vertex 665.00 530.00 228.92
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 665.00 512.00 216.92
+  vertex 665.00 530.00 228.92
+  vertex 665.00 512.00 228.92
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 684.40 530.00 127.00
+  vertex 684.40 533.00 127.00
+  vertex 786.00 533.00 127.00
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 684.40 530.00 127.00
   vertex 786.00 533.00 127.00
   vertex 786.00 530.00 127.00
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 24.00 530.00 168.00
-  vertex 786.00 530.00 168.00
-  vertex 786.00 533.00 168.00
+  vertex 684.40 530.00 256.50
+  vertex 786.00 530.00 256.50
+  vertex 786.00 533.00 256.50
  endloop
 endfacet
 facet normal 0 0 1
  outer loop
-  vertex 24.00 530.00 168.00
-  vertex 786.00 533.00 168.00
-  vertex 24.00 533.00 168.00
+  vertex 684.40 530.00 256.50
+  vertex 786.00 533.00 256.50
+  vertex 684.40 533.00 256.50
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 24.00 530.00 127.00
+  vertex 684.40 530.00 127.00
   vertex 786.00 530.00 127.00
-  vertex 786.00 530.00 168.00
+  vertex 786.00 530.00 256.50
  endloop
 endfacet
 facet normal 0 -1 0
  outer loop
-  vertex 24.00 530.00 127.00
-  vertex 786.00 530.00 168.00
-  vertex 24.00 530.00 168.00
+  vertex 684.40 530.00 127.00
+  vertex 786.00 530.00 256.50
+  vertex 684.40 530.00 256.50
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 24.00 533.00 127.00
-  vertex 24.00 533.00 168.00
-  vertex 786.00 533.00 168.00
+  vertex 684.40 533.00 127.00
+  vertex 684.40 533.00 256.50
+  vertex 786.00 533.00 256.50
  endloop
 endfacet
 facet normal 0 1 0
  outer loop
-  vertex 24.00 533.00 127.00
-  vertex 786.00 533.00 168.00
+  vertex 684.40 533.00 127.00
+  vertex 786.00 533.00 256.50
   vertex 786.00 533.00 127.00
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 24.00 530.00 127.00
-  vertex 24.00 530.00 168.00
-  vertex 24.00 533.00 168.00
+  vertex 684.40 530.00 127.00
+  vertex 684.40 530.00 256.50
+  vertex 684.40 533.00 256.50
  endloop
 endfacet
 facet normal -1 0 0
  outer loop
-  vertex 24.00 530.00 127.00
-  vertex 24.00 533.00 168.00
-  vertex 24.00 533.00 127.00
+  vertex 684.40 530.00 127.00
+  vertex 684.40 533.00 256.50
+  vertex 684.40 533.00 127.00
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
   vertex 786.00 530.00 127.00
   vertex 786.00 533.00 127.00
-  vertex 786.00 533.00 168.00
+  vertex 786.00 533.00 256.50
  endloop
 endfacet
 facet normal 1 0 0
  outer loop
   vertex 786.00 530.00 127.00
-  vertex 786.00 533.00 168.00
-  vertex 786.00 530.00 168.00
+  vertex 786.00 533.00 256.50
+  vertex 786.00 530.00 256.50
  endloop
 endfacet
 endsolid flightcase

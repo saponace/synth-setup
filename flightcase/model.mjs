@@ -46,8 +46,9 @@ box("lid cheek R", 786, 800, 530, 605, 114, 579, WOOD_IN);
 
 // eurorack face at y = 530 (45 mm behind the lid rim), rails 150HP from x = 24
 const HP = 5.08, X0 = 24, PANEL_Y0 = 530, PANEL_Y1 = 533;
-const rows = { r1: [437, 570], r2: [303, 437], r3: [170, 303], u1: [125, 170] };
-for (const z of [570, 437, 303, 170, 125]) box("rail", X0, X0 + 150 * HP, PANEL_Y0 + 1, PANEL_Y1 + 6, z - 2, z + 2, "#9a9a9a");
+// top → hinge: row 1 (empty), row 2 (Proton), 1U (brush panels), row 3 (DFAM + Model D)
+const rows = { r1: [437, 570], r2: [303, 437], u1: [258.5, 303], r3: [125, 258.5] };
+for (const z of [570, 437, 303, 258.5, 125]) box("rail", X0, X0 + 150 * HP, PANEL_Y0 + 1, PANEL_Y1 + 6, z - 2, z + 2, "#9a9a9a");
 const panel = (name, row, hpFrom, hp, color, label) => {
   const [z0, z1] = rows[row];
   box(name, X0 + hpFrom * HP, X0 + (hpFrom + hp) * HP, PANEL_Y0, PANEL_Y1, z0 + 2, z1 - 2, color, label);
@@ -60,15 +61,17 @@ const knobs = (row, hpFrom, hp, cols, rowsN, color) => {
   }
 };
 const BRUSH = "#555555", BLANK = "#d9d9dc";
-panel("Proton", "r1", 0, 80, "#e7f4ec", "Proton"); knobs("r1", 0, 80, 8, 3, "#2b2b2b");
-panel("brush", "r1", 80, 6, BRUSH);
-panel("blank", "r1", 86, 64, BLANK);
-panel("DFAM", "r2", 0, 60, "#e7f4ec", "DFAM"); knobs("r2", 0, 60, 6, 3, "#2b2b2b");
-panel("brush", "r2", 60, 6, BRUSH);
-panel("Model D", "r2", 66, 70, "#e7f4ec", "Model D"); knobs("r2", 66, 70, 7, 3, "#2b2b2b");
-panel("blank", "r2", 136, 14, BLANK);
-panel("row 3 free", "r3", 0, 150, BLANK, "row 3 free");
-panel("1U free", "u1", 0, 150, BLANK);
+panel("row 1 free", "r1", 0, 150, BLANK, "row 1 free");
+panel("Proton", "r2", 0, 80, "#e7f4ec", "Proton"); knobs("r2", 0, 80, 8, 3, "#2b2b2b");
+panel("blank", "r2", 80, 70, BLANK);
+panel("1U free", "u1", 0, 40, BLANK);
+panel("1U brush", "u1", 40, 40, BRUSH);
+panel("1U free", "u1", 80, 35, BLANK);
+panel("1U brush", "u1", 115, 20, BRUSH);
+panel("1U free", "u1", 135, 15, BLANK);
+panel("DFAM", "r3", 0, 60, "#e7f4ec", "DFAM"); knobs("r3", 0, 60, 6, 3, "#2b2b2b");
+panel("Model D", "r3", 60, 70, "#e7f4ec", "Model D"); knobs("r3", 60, 70, 7, 3, "#2b2b2b");
+panel("blank", "r3", 130, 20, BLANK);
 
 // ---------- STL ----------
 const tri = [];

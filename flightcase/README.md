@@ -27,16 +27,16 @@ What decides it is how many cables have to cross the hinge.
 
 | | L6max in the lid | **L6max in the bottom (chosen)** |
 | --- | --- | --- |
-| audio across the hinge today | DrumBrute ×2, XD ×2, AUX sends ×2, pedal returns ×2–4, main out ×2 → **10–12** | DFAM, Model D, Proton (×1–2) → **3–4** |
-| CV / MIDI / DC across | Hapax CV ×4, Hapax MIDI to the eurorack and to the L6max, DC | Hapax CV ×4, MIDI ×2, DC |
-| **total today** | **≈ 17** | **≈ 10–11** |
+| audio across the hinge today | DrumBrute ×2, XD ×2, AUX sends ×2, pedal returns ×2–4, main out ×2 → **10–12** | DFAM, Model D, Proton → **3** |
+| gate / MIDI / DC across | Hapax gate ×1, Hapax MIDI to the eurorack and to the L6max, DC | Hapax gate ×1, MIDI ×2, DC |
+| **total today** | **≈ 16** | **7** |
 | + 1 future eurorack instrument | +0 | +1, or +0 summed in a eurorack mixer |
 | + eurorack FX on AUX 2 | +0 | +3 (send up, stereo return down) |
-| total with both | ≈ 17 | ≈ 13–14 |
+| total with both | ≈ 16 | ≈ 11 |
 | where the mixer is | ~53 cm away, vertical | ~30–41 cm away (behind the Hapax), flat |
 | extra parts | ERL-6 (~$130), right-angle plugs on all 12 inputs | none |
 
-With the L6max in the bottom, there are fewer crossings even after the future additions you expect up top. It's also closer to your hands and needs no ERL-6. The price is pedal space: the back row holds **2 pedals** instead of 4. Pedal 3+ goes to eurorack FX in row 3 (where you expect sends to end up anyway). Or, once the DrumBrute is replaced by eurorack, the drum tray becomes a 4-pedal tray.
+With the L6max in the bottom, there are fewer crossings even after the future additions you expect up top. It's also closer to your hands and needs no ERL-6. The price is pedal space: the back row holds **2 pedals** instead of 4. Pedal 3+ goes to eurorack FX in the lid's empty row 1 (where you expect sends to end up anyway). Or, once the DrumBrute is replaced by eurorack, the drum tray becomes a 4-pedal tray.
 
 ## Bottom half
 
@@ -66,10 +66,10 @@ The stack, from the bottom up: case floor → **6 mm ply deck** on threaded inse
 
 ![lid front](lid-front.svg)
 
-- 3 rows of 3U plus 1 row of 1U, 150HP wide. Build cheeks, rails and back panel as a removable **pod** that screws into the lid.
-- Row 1: Proton 80 + 6HP brush blank + 64 free. Row 2: **DFAM 60 (left) + 6HP brush blank + Model D 70 (right)** + 14 free. Row 3: **150HP free** for the next instrument, eurorack FX on AUX 2, or a small mixer to share a strip. 1U row: 150HP free (Intellijel-format 1U tiles, or blank). That's **228HP of 3U free**.
-- The TPS80W sits behind row 2. DFAM (26 mm) and Model D (30 mm) are both shallow there, and the ribbons reach rows 1 and 3. A module added to row 2's last 14HP must be ≤ 45 mm deep.
-- **Brush blanks**: a blank panel with a slot lined with brush strip. Cables from the hinge loom come out of the lid through them, right next to the jacks they plug into. Row 1: next to the Proton (MIDI In, VCA out). Row 2: between DFAM and Model D (DFAM out + ADV/CLOCK, Model D out + cutoff + MIDI In). Buy them, or cut a slot in a 6HP blank and glue in brush strip.
+- From top to hinge: 3U row 1, 3U row 2, **1U row**, 3U row 3. 150HP wide. Build cheeks, rails and back panel as a removable **pod** that screws into the lid.
+- Row 1 (top): **150HP free, empty for now**: the next instrument, eurorack FX on AUX 2, or a small mixer to share a strip. Row 2: **Proton 80** + 70 free. 1U row: **2 custom brush panels** + ~90HP free (Intellijel-format 1U tiles, or blank). Row 3 (lowest, closest to your hands): **DFAM 60 (left) + Model D 70 (right)** + 20 free. That's **240HP of 3U free**.
+- The TPS80W (20 mm thick) sits behind row 3: DFAM (26 mm) and Model D (30 mm) are shallow enough to clear it, the Proton (45 mm) isn't. The ribbons reach row 2 and the 1U row easily; modules in row 1 need ~50 cm ribbons. A module added to row 3's last 20HP must be ≤ 45 mm deep.
+- **1U brush panels**: homemade 1U plates (2 mm aluminium, 39.65 mm tall) with a long slot lined with brush strip. They sit between the Proton and DFAM / Model D, so each loom cable comes out right under or above the jack it plugs into, and the 3U rows keep their full width. The slot is ~16–20 mm tall, enough for a moulded DIN plug. As drawn, the left one (HP 40–80) serves the Proton out + MIDI In, DFAM out + ADV/CLOCK and Model D MIDI In; the right one (HP 115–135) serves Model D's MAIN OUT at its right end. Measure where your jacks really are and cut the panels to match. They're cheap to remake.
 
 ### MIDI to the lid synths
 
@@ -80,10 +80,10 @@ Yes, once racked, MIDI can only get in through the front panel:
 | Model D | **MIDI In**, MIDI Thru (5-pin DIN), USB-B, in its MIDI section at the left end of the panel | ¼" outputs, MIDI channel switches | defaults to **ch 1**. Change it with SysEx over the front USB (the manual's MIDI-OX procedure). The README has Model D on ch 4 and DrumBrute on ch 1, so do this or they'll clash |
 | Proton | **MIDI In** (5-pin DIN) only | MIDI Thru, USB, channel DIP switches, ¼" main out, phones | set the channel (DIPs or the SynthTribe app) **before racking**; the switches and USB are gone afterwards [whether an app setting survives is unverified] |
 
-- **Your plan works.** The two MIDI cables come up with the loom, run behind the panels (clipped to the pod's back panel, clear of the TPS80W headers), and come out through the brush blank next to each synth's MIDI In. A brush slot lets a moulded DIN plug through, so ready-made MIDI cables are fine.
-- Model D's MIDI section is at its left end, so row 2's brush blank sits between DFAM and Model D (60 + 6 + 70 = 136HP, fits the 150HP row). For the Proton, put its brush blank on whichever side its MIDI In is.
+- **Your plan works.** The two MIDI cables come up with the loom, run behind the panels (clipped to the pod's back panel, clear of the TPS80W headers), and come out through the 1U brush panel next to each synth's MIDI In. A brush slot lets a moulded DIN plug through, so ready-made MIDI cables are fine.
+- Model D's MIDI section is at its left end, right below the left 1U brush panel. DFAM's ADV/CLOCK gate comes out through the same slot.
 - With Donner and Shruthi gone, the thru box has outputs free: one to Model D, one to Proton. Daisy-chaining through Model D's front Thru is the alternative, with one less loom cable but one more front-panel cable.
-- **Audio outs once racked**: the Proton and DFAM ¼" outs are on their rear panels, so they're gone. Use **Proton VCA 1 out** (VCA 2 for a second voice) and **DFAM VCA out**, both 3.5 mm on their patchbays. Model D's 3.5 mm MAIN OUT is on its front panel.
+- **Audio outs once racked**: the Proton and DFAM ¼" outs are on their rear panels, so they're gone. **Proton VCA 1 out** (Out patchbay, 3.5 mm) is the end of its whole chain: it's the signal that feeds the ¼" main out, just without the output level knob. That's the permanent loom cable; any other output can be patched in on the fly. DFAM: use its **VCA out**. Model D's 3.5 mm MAIN OUT is on its front panel.
 
 ## Side section, closed and open
 
@@ -104,18 +104,18 @@ With Donner and Shruthi gone, the Proton takes Shruthi's strip and Donner's stri
 | 3 | mono | DFAM | loom |
 | 4 | mono | Model D | loom |
 | 5 | stereo, pad | Minilogue XD (external) | I/O panel, local |
-| 6 | stereo, pad | **Proton** (was Shruthi), VCA 1 / VCA 2 outs | loom |
+| 6 | stereo, pad | **Proton** (was Shruthi), VCA 1 out = full chain | loom |
 | 7 | stereo, pad | **flex** (was Donner): next eurorack instrument, or the return of eurorack FX on AUX 2 | loom, cable added when used |
 | 8 | stereo | FX return A: pedals on AUX 1 | local |
 
-When both the next instrument and eurorack FX turn up, strip 7 is contested. Put a small eurorack mixer in row 3 and sum two lid sources into one strip, e.g. DFAM + the new drum module → strip 3. The root README, and possibly the Hapax project files in `hapax-sd/`, still describe Donner and Shruthi; they aren't updated here.
+When both the next instrument and eurorack FX turn up, strip 7 is contested. Put a small eurorack mixer in row 1 and sum two lid sources into one strip, e.g. DFAM + the new drum module → strip 3. The root README, and possibly the Hapax project files in `hapax-sd/`, still describe Donner and Shruthi; they aren't updated here.
 
 ## Effects
 
 The L6max has **2 mono AUX sends** (pre/post fader selectable), and returns come back on stereo strips. The plan:
 
 - **AUX 1 → pedals (bottom) → strip 8.** One serial chain on the FX patch strip: drive/filter → mod → MS-70CDR+ (stereo out). Each channel's send knob sets how much of it goes to the pedals.
-- **AUX 2 → eurorack FX (row 3, later) → strip 7.** Three cables added to the loom then: AUX 2 send up, stereo return down.
+- **AUX 2 → eurorack FX (row 1, later) → strip 7.** Three cables added to the loom then: AUX 2 send up, stereo return down.
 - **Insert**: a pedal in line with one bottom instrument (e.g. DrumBrute mix → drive → strip 1). No strip and no send are used, but only that instrument gets it. For lid instruments, use eurorack FX in the patch instead.
 
 ```mermaid
@@ -123,7 +123,7 @@ flowchart LR
     subgraph BOTTOM["bottom"]
         A1["AUX 1"] --> P1["pedal 2"] --> P2["MS-70CDR+"] --> S8["strip 8"]
     end
-    subgraph LID["lid, row 3 (later)"]
+    subgraph LID["lid, row 1 (later)"]
         A2["AUX 2"] -- "loom up" --> E1["eurorack FX"] -- "loom down" --> S7["strip 7"]
     end
 ```
@@ -139,7 +139,7 @@ Eurorack runs on ±12 V. Only **15 V DC** crosses the hinge, and the busboard in
 | Proton | 80 | 45 mm | ≈ 800 mA | [ModularGrid](https://modulargrid.net/e/behringer-proton-) (manual: 12 V 1 A standalone) |
 | DFAM | 60 | 26 mm | 230 mA | [Moog support](https://inmusicsupport.freshdesk.com/en/support/solutions/articles/69000840755) |
 | Model D | 70 | 30 mm | 583 mA | [ModularGrid](https://modulargrid.net/e/behringer-model-d) |
-| **total** | 210 | | **1.61 A of 3 A** | none of these use −12 V; 1.4 A left for row 3 |
+| **total** | 210 | | **1.61 A of 3 A** | none of these use −12 V; 1.4 A left for row 1 |
 
 **Intellijel TPS80W** (+12 V 3 A / −12 V 3 A / +5 V 1.5 A, 20 headers), powered by a 15 V 90 W Mean Well brick (GSM90A15, 2.5 × 5.5 mm barrel) through a panel-mount barrel jack on the pod's back.
 
@@ -148,7 +148,7 @@ flowchart LR
     WALL["120 V wall"] --> INLET["recessed inlet<br/>right wall"] --> STRIP["4-outlet strip"]
     STRIP --> B90["15 V 90 W brick"]
     B90 -- "15 V DC across hinge" --> TPS["TPS80W (lid)"]
-    TPS --> PROTON["Proton"] & DFAM["DFAM"] & MODELD["Model D"] & EXP["row 3"]
+    TPS --> PROTON["Proton"] & DFAM["DFAM"] & MODELD["Model D"] & EXP["row 1 (future)"]
     STRIP --> BH["Hapax PSU 15 V 1.2 A"] --> HAPAX["Hapax"]
     STRIP --> BD["DrumBrute PSU"] --> DBI["DrumBrute Impact"]
     STRIP --> USB["2-port USB-C charger"] --> L6["L6max (5 V 1 A)"] & FX["MS-70CDR+"]
@@ -162,12 +162,12 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A["L6max ch 3 input<br/>bottom · ¼&quot; right-angle plug"] --> B["cable channel<br/>to the hinge"] --> C["hinge: bundle in sleeve,<br/>service loop, clamped"] --> D["lid: behind the panels,<br/>slack coiled behind row 3"] --> E["out through the<br/>row 2 brush blank"] --> F["DFAM VCA out<br/>3.5 mm plug"]
+    A["L6max ch 3 input<br/>bottom · ¼&quot; right-angle plug"] --> B["cable channel<br/>to the hinge"] --> C["hinge: bundle in sleeve,<br/>service loop, clamped"] --> D["lid: behind the panels,<br/>slack coiled behind empty row 1"] --> E["out through a<br/>1U brush panel"] --> F["DFAM VCA out<br/>3.5 mm plug"]
 ```
 
 - **Adding or removing a cable later**: snip the zip ties, plug it in at both ends through the same path, re-tie. No spares needed now.
 - **Removing the lid**: unplug the bottom ends and the DC, and the loom stays with the lid.
-- **Lengths**: buy standard 1.5 m / 2 m cables and coil the slack behind empty row 3, where there's room.
+- **Lengths**: buy standard 1.5 m / 2 m cables and coil the slack behind empty row 1, where there's room.
 - Cross close to the hinge axis, put the bundle in braided sleeve with a service loop, and clamp it on both sides of the hinge so the plugs never take the strain.
 
 ### Cables on day one
@@ -176,15 +176,13 @@ flowchart LR
 | --- | --- | --- | --- | --- |
 | 1 | L6max ch 3 | DFAM VCA out | 3.5 mm TS ↔ ¼" TS right-angle | 1.5 m |
 | 2 | L6max ch 4 | Model D MAIN OUT | 3.5 mm TS ↔ ¼" TS right-angle | 1.5 m |
-| 3 | L6max ch 6 | Proton VCA 1 out | 3.5 mm TS ↔ ¼" TS right-angle | 1.5 m |
-| (4) | L6max ch 6 R | Proton VCA 2 out, only if you want both | 3.5 mm TS ↔ ¼" TS right-angle | 1.5 m |
-| 5 | Hapax CV 1 | Model D cutoff in | 3.5 ↔ 3.5 | 1.5 m |
-| 6 | Hapax Gate 1 | DFAM ADV/CLOCK in | 3.5 ↔ 3.5 | 1.5 m |
-| 7 | thru box | Model D MIDI In | 5-pin DIN | 1.5 m |
-| 8 | thru box | Proton MIDI In | 5-pin DIN | 2 m |
-| 9 | 15 V brick | TPS80W (barrel jack on the pod's back) | DC lead | 1.5 m |
+| 3 | L6max ch 6 | Proton VCA 1 out (full chain) | 3.5 mm TS ↔ ¼" TS right-angle | 1.5 m |
+| 4 | Hapax Gate 1 | DFAM ADV/CLOCK in (via the left 1U brush panel) | 3.5 ↔ 3.5 | 1.5 m |
+| 5 | thru box | Model D MIDI In | 5-pin DIN | 1.5 m |
+| 6 | thru box | Proton MIDI In | 5-pin DIN | 1.5 m |
+| 7 | 15 V brick | TPS80W (barrel jack on the pod's back) | DC lead | 1.5 m |
 
-**8 cables + DC** (9 with Proton VCA 2), a bundle about 15–18 mm thick. The ¼" ends at the L6max must be right-angle so the lid closes. If you can't find 3.5 mm ↔ ¼" right-angle cables, buy 3.5 ↔ 3.5 cables, cut one end off, and fit a solderless right-angle ¼" plug (George L's, Evidence Audio SIS). Still no soldering.
+**6 cables + DC**, a bundle about 15 mm thick. That's the permanent base setup; anything else gets patched on the fly in the lid. The ¼" ends at the L6max must be right-angle so the lid closes. If you can't find 3.5 mm ↔ ¼" right-angle cables, buy 3.5 ↔ 3.5 cables, cut one end off, and fit a solderless right-angle ¼" plug (George L's, Evidence Audio SIS). Still no soldering.
 
 ### Other options considered
 
@@ -211,11 +209,11 @@ There's no patchbay. A DB25 "snake" is a fan-out cable: one DB25 connector at on
 | change | what to do |
 | --- | --- |
 | DrumBrute → another hardware drum box | cut a new 12 mm template for the drum tray. As drawn it fits ≤ 345 × 245 mm; up to ≈ 370 wide if it has no side jacks. Height ≤ ≈ 70 mm including knobs (≈ 85 if the bottom is built at 100 inside). Deeper than ~250 doesn't fit: the power bay is behind the drum tray. Swapping it with the Hapax doesn't help: the bottom is the same height everywhere, and on the left side the L6max is directly behind. It stays local to the L6max, so no loom change |
-| DrumBrute → eurorack drums | modules go in row 3; add 2 cables to L6max ch 1–2, or sum through a mixer onto ch 7. The drum tray becomes a **4-pedal tray** |
-| MS-70CDR+ leaves | replaced by eurorack FX in row 3 on AUX 2: add 3 cables (AUX 2 send up, stereo return down to ch 7). The pedal tray stays as an empty ≈ 250 × 165 spot; a new pedal goes there on AUX 1 → ch 8 |
-| more pedals | 2 slots now. More: eurorack FX in row 3 on AUX 2, or the drum tray once the DrumBrute leaves |
-| next eurorack instrument | row 3 (150HP), one more cable to L6max ch 7; +12 V has 1.4 A left |
-| 9th sound source | sum two lid sources in a small eurorack mixer in row 3 → one cable → one strip |
+| DrumBrute → eurorack drums | modules go in row 1; add 2 cables to L6max ch 1–2, or sum through a mixer onto ch 7. The drum tray becomes a **4-pedal tray** |
+| MS-70CDR+ leaves | replaced by eurorack FX in row 1 on AUX 2: add 3 cables (AUX 2 send up, stereo return down to ch 7). The pedal tray stays as an empty ≈ 250 × 165 spot; a new pedal goes there on AUX 1 → ch 8 |
+| more pedals | 2 slots now. More: eurorack FX in row 1 on AUX 2, or the drum tray once the DrumBrute leaves |
+| next eurorack instrument | row 1 (150HP), one more cable to L6max ch 7; +12 V has 1.4 A left |
+| 9th sound source | sum two lid sources in a small eurorack mixer in row 1 → one cable → one strip |
 
 ## Custom cables
 
@@ -237,16 +235,16 @@ Estimates in USD, excluding tax, shipping, tools and the gear you already own. T
 | eurorack rails, 4 pairs (3 × 3U + 1U), 168HP cut to 150HP, + sliding nuts | bought | 120 | 300 |
 | pod: ply cheeks, back panel, ribbons, barrel jack, wire | DIY + bought parts | 20 | 40 |
 | Intellijel TPS80W + 90 W brick | bought | 240 | 240 |
-| blanks (228HP of 3U + 150HP of 1U) + 2 brush blanks | DIY (cut 2 mm aluminium) or bought | 40 | 250 |
+| blanks (240HP of 3U + ~90HP of 1U) + 2 custom 1U brush panels | DIY (cut 2 mm aluminium) or bought | 40 | 250 |
 | deck, trays, templates, EVA foam, keeper bar | DIY | 60 | 120 |
 | 3M Dual Lock | bought | 20 | 35 |
 | printed lip clips + brick cradles | ordered printed (PETG/ASA) | 30 | 80 |
 | 4-outlet strip, recessed cable port / inlet, 2-port USB-C charger | bought | 55 | 110 |
 | isolated pedal supply, only once there's a 2nd pedal | bought, can wait | 0 | 300 |
-| hinge loom: 8 ready-made cables (3.5 ↔ ¼" right-angle, 3.5 ↔ 3.5, DIN), DC lead, sleeve, zip ties | bought | 60 | 120 |
+| hinge loom: 6 ready-made cables (3.5 ↔ ¼" right-angle, 3.5 ↔ 3.5, DIN), DC lead, sleeve, zip ties | bought | 50 | 100 |
 | FX patch strip + external I/O panel (D-size feed-throughs, plate) | DIY + bought parts | 60 | 150 |
 | cables inside the bottom (pedal chain, DrumBrute → L6max, Hapax MIDI), solderless kit, tester | DIY + bought parts | 150 | 300 |
-| **total** | | **≈ 1,230** | **≈ 2,740** |
+| **total** | | **≈ 1,220** | **≈ 2,720** |
 
 Cheaper ways to do it: cut the blanks from aluminium sheet yourself (−$100–200) and use generic rails instead of Tiptop (−$100). For comparison, a road-case shop quote for a custom case this size with fitted interior runs several hundred to over $1,000 [rough, not quoted]. That's for the shell and interior only, before any of the eurorack, power or loom parts.
 
@@ -255,7 +253,7 @@ Cheaper ways to do it: cut the blanks from aluminium sheet yourself (−$100–2
 - [ ] Each device with plugs in: real footprint, which sides have jacks, plug protrusion. The Hapax jack layout is assumed.
 - [ ] L6max: the underside thread, and the height of right-angle plugs on its top jacks (must stay under 85 mm with the lid closed).
 - [ ] Your real power bricks and strip fit in 179 × 165 mm.
-- [ ] Proton depth, the position of its MIDI In on the panel, and the depth of any planned modules (≤ 45 mm in row 2's free 14HP, ≤ 65 mm elsewhere).
+- [ ] Proton depth, where its MIDI In and VCA 1 out are on the panel (sets the 1U brush panel positions), and the depth of any planned modules (≤ 45 mm in row 3's free 20HP, ≤ 65 mm elsewhere).
 - [ ] Proton MIDI channel set before racking; Model D channel set over USB after racking.
 - [ ] Lid closed with all patch cables in: nothing touches.
 - [ ] Reach to the L6max over the Hapax during a set (mock it up with cardboard).
