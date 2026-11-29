@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 800" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1c20">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 700" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1c20">
   <defs>
     <pattern id="cab" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
       <rect width="8" height="8" fill="#f3f3f3"/>
@@ -8,108 +8,109 @@
       <path d="M0,0 L10,5 L0,10 z" fill="#1c1c20"/>
     </marker>
   </defs>
-  <rect width="920" height="800" fill="#ffffff"/>
+  <rect width="1050" height="700" fill="#ffffff"/>
 
-  <text x="440" y="30" text-anchor="middle" font-size="18" font-weight="bold">Bottom half — top view, 1 px = 1 mm</text>
+  <text x="505" y="28" text-anchor="middle" font-size="18" font-weight="bold">Bottom half — top view, 1 px = 1 mm</text>
   <text x="110" y="52" font-weight="bold">BACK · piano hinge</text>
 
-  <!-- shell: inner 660 x 550 at (110,90) -->
-  <rect x="100" y="80" width="680" height="570" fill="#c8a26b" stroke="#6b4f2a" stroke-width="2"/>
-  <rect x="110" y="90" width="660" height="550" fill="#fbf7ef" stroke="#6b4f2a"/>
+  <!-- shell: inner 790 x 465 at (110,90) -->
+  <rect x="100" y="80" width="810" height="485" fill="#c8a26b" stroke="#6b4f2a" stroke-width="2"/>
+  <rect x="110" y="90" width="790" height="465" fill="#fbf7ef" stroke="#6b4f2a"/>
 
   <!-- cable clearance -->
   <g fill="url(#cab)" stroke="#9a9a9a" stroke-dasharray="4 3">
-    <rect x="110" y="428" width="30" height="206"/>
-    <rect x="498" y="428" width="30" height="206"/>
-    <rect x="110" y="383" width="418" height="45"/>
-    <rect x="110" y="135" width="30" height="243"/>
-    <rect x="482" y="135" width="30" height="243"/>
-    <rect x="110" y="92" width="402" height="43"/>
-    <rect x="528" y="294" width="242" height="346"/>
+    <rect x="110" y="343" width="30" height="206"/>
+    <rect x="498" y="306" width="30" height="243"/>
+    <rect x="870" y="306" width="30" height="243"/>
+    <rect x="110" y="298" width="388" height="45"/>
+    <rect x="528" y="263" width="372" height="43"/>
+    <rect x="110" y="90" width="470" height="170"/>
   </g>
-
-  <!-- drum tray -->
-  <rect x="112" y="92" width="414" height="289" fill="none" stroke="#1a8f5f" stroke-width="2.5" stroke-dasharray="10 5"/>
-  <rect x="140" y="135" width="342" height="243" rx="6" fill="#e7f4ec" stroke="#1a8f5f" stroke-width="2"/>
-  <text x="311" y="238" text-anchor="middle" font-size="16" font-weight="bold">DrumBrute Impact</text>
-  <text x="311" y="258" text-anchor="middle">342 × 243 × 57</text>
-  <text x="311" y="280" text-anchor="middle" font-size="12">on a removable DRUM TRAY</text>
-  <text x="311" y="296" text-anchor="middle" font-size="12">(any drum box ≤ 345 × 245 → new tray)</text>
 
   <!-- Hapax -->
-  <rect x="140" y="428" width="358" height="206" rx="6" fill="#e8f0fc" stroke="#2f6fd0" stroke-width="2"/>
-  <text x="319" y="522" text-anchor="middle" font-size="16" font-weight="bold">Hapax</text>
-  <text x="319" y="542" text-anchor="middle">358 × 206 × 58</text>
-  <text x="319" y="560" text-anchor="middle" font-size="12">fixed pocket + printed lip clips + Dual Lock</text>
+  <rect x="140" y="343" width="358" height="206" rx="6" fill="#e8f0fc" stroke="#2f6fd0" stroke-width="2"/>
+  <text x="319" y="437" text-anchor="middle" font-size="16" font-weight="bold">Hapax</text>
+  <text x="319" y="457" text-anchor="middle">358 × 206 × 58</text>
+  <text x="319" y="475" text-anchor="middle" font-size="12">fixed pocket + printed lip clips + Dual Lock</text>
+
+  <!-- drum tray -->
+  <rect x="502" y="262" width="396" height="291" fill="none" stroke="#1a8f5f" stroke-width="2.5" stroke-dasharray="10 5"/>
+  <rect x="528" y="306" width="342" height="243" rx="6" fill="#e7f4ec" stroke="#1a8f5f" stroke-width="2"/>
+  <text x="699" y="410" text-anchor="middle" font-size="16" font-weight="bold">DrumBrute Impact</text>
+  <text x="699" y="430" text-anchor="middle">342 × 243 × 57</text>
+  <text x="699" y="452" text-anchor="middle" font-size="12">on a removable DRUM TRAY</text>
+  <text x="699" y="468" text-anchor="middle" font-size="12">(any drum box ≤ 345 × 245 → new tray)</text>
 
   <!-- pedal tray -->
-  <rect x="530" y="296" width="238" height="342" fill="none" stroke="#7c4dbd" stroke-width="2.5" stroke-dasharray="10 5"/>
-  <rect x="558" y="497" width="79" height="133" rx="5" fill="#f4ecfb" stroke="#7c4dbd" stroke-width="2"/>
-  <text x="597.5" y="555" text-anchor="middle" font-weight="bold">MS-70</text>
-  <text x="597.5" y="571" text-anchor="middle">CDR+</text>
+  <rect x="112" y="92" width="466" height="166" fill="none" stroke="#7c4dbd" stroke-width="2.5" stroke-dasharray="10 5"/>
+  <rect x="140" y="122" width="79" height="133" rx="5" fill="#f4ecfb" stroke="#7c4dbd" stroke-width="2"/>
+  <text x="179.5" y="182" text-anchor="middle" font-weight="bold">MS-70</text>
+  <text x="179.5" y="198" text-anchor="middle">CDR+</text>
   <g fill="#ffffff" stroke="#7c4dbd" stroke-dasharray="5 4">
-    <rect x="663" y="497" width="80" height="133" rx="5"/>
-    <rect x="558" y="329" width="80" height="133" rx="5"/>
-    <rect x="663" y="329" width="80" height="133" rx="5"/>
+    <rect x="250" y="122" width="80" height="133" rx="5"/>
+    <rect x="360" y="122" width="80" height="133" rx="5"/>
+    <rect x="470" y="122" width="80" height="133" rx="5"/>
   </g>
   <g font-size="12" text-anchor="middle" fill="#7c4dbd">
-    <text x="703" y="567">pedal 2</text>
-    <text x="598" y="399">pedal 3</text>
-    <text x="703" y="399">pedal 4</text>
+    <text x="290" y="192">pedal 2</text>
+    <text x="400" y="192">pedal 3</text>
+    <text x="510" y="192">pedal 4</text>
   </g>
-  <text x="649" y="314" text-anchor="middle" font-size="12" fill="#7c4dbd">PEDAL TRAY · Dual Lock</text>
+  <text x="345" y="112" text-anchor="middle" font-size="12" fill="#7c4dbd">PEDAL TRAY · Dual Lock · 30 mm side gaps, 32 mm rear (pancake DC plugs)</text>
 
   <!-- FX patch strip -->
-  <rect x="528" y="272" width="242" height="22" fill="#e8f0fc" stroke="#2f6fd0"/>
-  <text x="649" y="287" text-anchor="middle" font-size="11">FX patch strip: AUX 1/2 send · ret A/B L R</text>
+  <rect x="580" y="90" width="20" height="170" fill="#e8f0fc" stroke="#2f6fd0"/>
+  <text transform="translate(594,175) rotate(-90)" text-anchor="middle" font-size="11">FX patch strip</text>
 
   <!-- power bay -->
-  <rect x="528" y="90" width="242" height="178" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
-  <rect x="540" y="96" width="220" height="24" fill="#ffffff" stroke="#c0392b"/>
-  <text x="650" y="113" text-anchor="middle" font-size="12">power strip (keyhole screws)</text>
+  <rect x="600" y="90" width="300" height="170" fill="#fdecec" stroke="#c0392b" stroke-width="2"/>
+  <rect x="610" y="95" width="280" height="25" fill="#ffffff" stroke="#c0392b"/>
+  <text x="750" y="112" text-anchor="middle" font-size="12">power strip (keyhole screws)</text>
   <g fill="#ffffff" stroke="#c0392b">
-    <rect x="540" y="128" width="105" height="60"/>
-    <rect x="655" y="128" width="105" height="60"/>
-    <rect x="540" y="198" width="105" height="60"/>
-    <rect x="655" y="198" width="105" height="60"/>
+    <rect x="610" y="128" width="88" height="65"/>
+    <rect x="706" y="128" width="88" height="65"/>
+    <rect x="802" y="128" width="88" height="65"/>
+    <rect x="610" y="200" width="280" height="50"/>
   </g>
   <g font-size="11" text-anchor="middle">
-    <text x="592" y="153">15 V 90 W brick</text><text x="592" y="168">→ TPS80W</text>
-    <text x="707" y="153">Hapax PSU</text><text x="707" y="168">15 V 1.2 A</text>
-    <text x="592" y="223">DrumBrute PSU</text>
-    <text x="707" y="223">isolated pedal</text><text x="707" y="238">supply, 4 outs</text>
+    <text x="654" y="157">Hapax PSU</text><text x="654" y="172">15 V 1.2 A</text>
+    <text x="750" y="157">DrumBrute</text><text x="750" y="172">PSU</text>
+    <text x="846" y="157">isolated pedal</text><text x="846" y="172">supply</text>
+    <text x="750" y="229" font-size="12">15 V 90 W brick → TPS80W (lid)</text>
   </g>
+  <text x="750" y="246" text-anchor="middle" font-size="11" fill="#c0392b" font-weight="bold">POWER BAY</text>
 
   <!-- mains -->
-  <rect x="770" y="140" width="14" height="40" fill="#c0392b"/>
-  <line x1="860" y1="160" x2="788" y2="160" stroke="#1c1c20" stroke-width="1.5" marker-end="url(#arr)"/>
-  <text x="792" y="200" font-size="12">120 V in</text>
-  <text x="792" y="216" font-size="12">(recessed)</text>
+  <rect x="900" y="140" width="14" height="40" fill="#c0392b"/>
+  <line x1="985" y1="160" x2="918" y2="160" stroke="#1c1c20" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="922" y="200" font-size="12">120 V in</text>
+  <text x="922" y="216" font-size="12">(recessed)</text>
 
   <!-- DC to lid -->
-  <line x1="740" y1="128" x2="740" y2="52" stroke="#c0392b" stroke-width="2.5" marker-end="url(#arr)"/>
-  <text x="748" y="66" font-size="12" fill="#c0392b">15 V DC → lid</text>
+  <line x1="895" y1="200" x2="895" y2="52" stroke="#c0392b" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="903" y="66" font-size="12" fill="#c0392b">15 V DC → lid</text>
 
-  <!-- hinge harness -->
-  <rect x="501" y="90" width="26" height="12" fill="#2f6fd0"/>
-  <line x1="514" y1="56" x2="514" y2="400" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 4" marker-start="url(#arr)" marker-end="url(#arr)"/>
-  <text x="506" y="72" text-anchor="end" font-size="12" fill="#2f6fd0">hinge harness: 2 × DB25 snakes, 4 CV, MIDI</text>
+  <!-- hinge loom -->
+  <rect x="575" y="90" width="30" height="8" fill="#2f6fd0"/>
+  <line x1="590" y1="56" x2="590" y2="310" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 4" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <text x="572" y="72" text-anchor="end" font-size="12" fill="#2f6fd0">hinge loom: ~17 cables in braided sleeve, clamped</text>
+  <text x="300" y="284" text-anchor="middle" font-size="12" fill="#555">cable channel (loom → Hapax, DrumBrute, FX strip, I/O)</text>
 
   <!-- external I/O -->
-  <rect x="96" y="160" width="14" height="190" fill="#2f6fd0"/>
-  <text transform="translate(88,255) rotate(-90)" text-anchor="middle" font-size="12">I/O panel: main L/R out · MIDI out · XD in</text>
+  <rect x="96" y="100" width="14" height="150" fill="#2f6fd0"/>
+  <text transform="translate(88,175) rotate(-90)" text-anchor="middle" font-size="12">I/O: main out · MIDI · XD in</text>
 
-  <text x="440" y="672" text-anchor="middle" font-weight="bold">FRONT · player side · latches</text>
+  <text x="505" y="587" text-anchor="middle" font-weight="bold">FRONT · player side · latches</text>
 
   <!-- dims -->
   <g stroke="#1c1c20" stroke-width="1">
-    <line x1="100" y1="700" x2="780" y2="700" marker-start="url(#arr)" marker-end="url(#arr)"/>
-    <line x1="880" y1="80" x2="880" y2="650" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="100" y1="610" x2="910" y2="610" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="1005" y1="80" x2="1005" y2="565" marker-start="url(#arr)" marker-end="url(#arr)"/>
   </g>
-  <text x="440" y="718" text-anchor="middle">inner 660 (= 126HP rails + cheeks) · outer ≈ 680</text>
-  <text transform="translate(900,365) rotate(90)" text-anchor="middle">inner 550 (4 × 3U rows) · outer ≈ 570</text>
+  <text x="505" y="628" text-anchor="middle">inner 790 (= 150HP rails + cheeks) · outer ≈ 810</text>
+  <text transform="translate(1025,322) rotate(90)" text-anchor="middle">inner 465 (3 × 3U + 1U) · outer ≈ 485</text>
 
-  <rect x="110" y="740" width="26" height="16" fill="url(#cab)" stroke="#9a9a9a" stroke-dasharray="4 3"/>
-  <text x="144" y="753">cable clearance: Hapax 30 sides / 45 rear · DrumBrute 30 sides / 43 rear · pedals 25–30 sides / 35 rear</text>
-  <text x="110" y="778" font-size="12">Dashed outlines = removable trays on cleats + 4 thumbscrews. Swap a device = cut a new 12 mm template, the case stays.</text>
+  <rect x="110" y="650" width="26" height="16" fill="url(#cab)" stroke="#9a9a9a" stroke-dasharray="4 3"/>
+  <text x="144" y="663">cable clearance: Hapax 30 sides / 45 rear · DrumBrute 30 sides / 43 rear · Hapax ↔ DrumBrute share one 30 mm gap</text>
+  <text x="110" y="688" font-size="12">Dashed outlines = removable trays on cleats + 4 thumbscrews. Swap a device = cut a new 12 mm template, the case stays.</text>
 </svg>

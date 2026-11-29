@@ -1,73 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 720" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1c20">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 640" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#1c1c20">
   <defs>
     <pattern id="brush" width="6" height="6" patternUnits="userSpaceOnUse">
       <rect width="6" height="6" fill="#555"/>
       <line x1="0" y1="3" x2="6" y2="3" stroke="#999" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="920" height="720" fill="#ffffff"/>
-  <text x="440" y="30" text-anchor="middle" font-size="18" font-weight="bold">Lid, opened — eurorack face, 1 px = 1 mm</text>
-  <text x="440" y="52" text-anchor="middle" font-size="12">4 rows × 126HP (640 mm rails), everything left-aligned, blanks to the right</text>
+  <rect width="1050" height="640" fill="#ffffff"/>
+  <text x="505" y="28" text-anchor="middle" font-size="18" font-weight="bold">Lid, opened — eurorack face, 1 px = 1 mm</text>
+  <text x="505" y="48" text-anchor="middle" font-size="12">3 × 3U rows + 1 × 1U row, 150HP (762 mm rails, cut from 168HP), left-aligned</text>
 
-  <rect x="100" y="60" width="680" height="570" fill="#c8a26b" stroke="#6b4f2a" stroke-width="2"/>
-  <rect x="110" y="70" width="660" height="550" fill="#3a3a3e"/>
-  <rect x="110" y="70" width="10" height="550" fill="#8a6a3e"/>
-  <rect x="760" y="70" width="10" height="550" fill="#8a6a3e"/>
+  <rect x="100" y="60" width="810" height="485" fill="#c8a26b" stroke="#6b4f2a" stroke-width="2"/>
+  <rect x="110" y="70" width="790" height="465" fill="#3a3a3e"/>
+  <rect x="110" y="70" width="14" height="465" fill="#8a6a3e"/>
+  <rect x="886" y="70" width="14" height="465" fill="#8a6a3e"/>
 
   <g fill="#9a9a9a">
-    <rect x="120" y="76" width="640" height="4"/>
-    <rect x="120" y="209.35" width="640" height="4"/>
-    <rect x="120" y="342.7" width="640" height="4"/>
-    <rect x="120" y="476.05" width="640" height="4"/>
-    <rect x="120" y="609.4" width="640" height="4"/>
+    <rect x="124" y="76" width="762" height="4"/>
+    <rect x="124" y="209.35" width="762" height="4"/>
+    <rect x="124" y="342.7" width="762" height="4"/>
+    <rect x="124" y="476.05" width="762" height="4"/>
+    <rect x="124" y="520.5" width="762" height="4"/>
   </g>
 
   <!-- row 1 -->
-  <rect x="120" y="80" width="406.4" height="128.5" fill="#e7f4ec" stroke="#1a8f5f" stroke-width="2"/>
-  <text x="323" y="140" text-anchor="middle" font-size="16" font-weight="bold">Proton · 80HP</text>
-  <text x="323" y="160" text-anchor="middle" font-size="12">45 mm deep · +12 V ≈ 800 mA</text>
-  <rect x="526.4" y="80" width="233.6" height="128.5" fill="#d9d9dc" stroke="#9a9a9a" stroke-dasharray="5 4"/>
-  <text x="643" y="148" text-anchor="middle" fill="#555">46HP free</text>
+  <rect x="124" y="80" width="406.4" height="128.5" fill="#e7f4ec" stroke="#1a8f5f" stroke-width="2"/>
+  <text x="327" y="140" text-anchor="middle" font-size="16" font-weight="bold">Proton · 80HP</text>
+  <text x="327" y="160" text-anchor="middle" font-size="12">45 mm deep · +12 V ≈ 800 mA</text>
+  <rect x="530.4" y="80" width="355.6" height="128.5" fill="#d9d9dc" stroke="#9a9a9a" stroke-dasharray="5 4"/>
+  <text x="708" y="140" text-anchor="middle" fill="#555">70HP free</text>
+  <text x="708" y="158" text-anchor="middle" font-size="11" fill="#555">e.g. eurorack drums replacing the DrumBrute</text>
 
   <!-- row 2 -->
-  <rect x="120" y="213.35" width="355.6" height="128.5" fill="#e7f4ec" stroke="#1a8f5f" stroke-width="2"/>
-  <text x="205" y="268" text-anchor="middle" font-size="16" font-weight="bold">Model D</text>
-  <text x="205" y="286" text-anchor="middle" font-size="12">70HP · 30 mm</text>
-  <text x="205" y="302" text-anchor="middle" font-size="12">≈ 583 mA</text>
-  <rect x="475.6" y="213.35" width="284.4" height="128.5" fill="#d9d9dc" stroke="#9a9a9a" stroke-dasharray="5 4"/>
-  <text x="708" y="262" text-anchor="middle" fill="#555">56HP free</text>
-  <text x="708" y="280" text-anchor="middle" font-size="11" fill="#555">≤ 45 mm deep</text>
-  <rect x="300" y="238" width="340" height="80" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 4"/>
-  <text x="470" y="312" text-anchor="middle" font-size="12" fill="#c0392b">TPS80W behind panels · +12 V 3 A</text>
+  <rect x="124" y="213.35" width="355.6" height="128.5" fill="#e7f4ec" stroke="#1a8f5f" stroke-width="2"/>
+  <text x="200" y="262" text-anchor="middle" font-size="16" font-weight="bold">Model D</text>
+  <text x="200" y="280" text-anchor="middle" font-size="12">70HP · 30 mm</text>
+  <text x="200" y="296" text-anchor="middle" font-size="12">≈ 583 mA</text>
+  <rect x="479.6" y="213.35" width="304.8" height="128.5" fill="#e7f4ec" stroke="#1a8f5f" stroke-width="2"/>
+  <text x="680" y="262" text-anchor="middle" font-size="16" font-weight="bold">DFAM · 60HP</text>
+  <text x="680" y="280" text-anchor="middle" font-size="12">26 mm · 230 mA</text>
+  <rect x="784.4" y="213.35" width="101.6" height="128.5" fill="#d9d9dc" stroke="#9a9a9a" stroke-dasharray="5 4"/>
+  <text x="835" y="274" text-anchor="middle" fill="#555">20HP</text>
+  <text x="835" y="290" text-anchor="middle" font-size="11" fill="#555">≤ 45 mm</text>
+  <rect x="290" y="300" width="340" height="38" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 4"/>
+  <text x="460" y="324" text-anchor="middle" font-size="12" fill="#c0392b">TPS80W behind row 2 (340 × 80) · +12 V 3 A</text>
 
   <!-- row 3 -->
-  <rect x="120" y="346.7" width="304.8" height="128.5" fill="#e7f4ec" stroke="#1a8f5f" stroke-width="2"/>
-  <text x="272" y="404" text-anchor="middle" font-size="16" font-weight="bold">DFAM · 60HP</text>
-  <text x="272" y="424" text-anchor="middle" font-size="12">26 mm deep · +12 V 230 mA</text>
-  <rect x="424.8" y="346.7" width="335.2" height="128.5" fill="#d9d9dc" stroke="#9a9a9a" stroke-dasharray="5 4"/>
-  <text x="592" y="408" text-anchor="middle" fill="#555">66HP free</text>
-  <text x="592" y="426" text-anchor="middle" font-size="11" fill="#555">e.g. eurorack drums replacing the DrumBrute</text>
+  <rect x="124" y="346.7" width="335.3" height="128.5" fill="#fdf1de" stroke="#c77800" stroke-width="2"/>
+  <text x="292" y="398" text-anchor="middle" font-size="16" font-weight="bold">L6max · 66HP</text>
+  <text x="292" y="418" text-anchor="middle" font-size="12">Zoom ERL-6 · 47 mm deep</text>
+  <text x="292" y="436" text-anchor="middle" font-size="12">lowest 3U row = closest to your hands</text>
+  <rect x="459.3" y="346.7" width="426.7" height="128.5" fill="#d9d9dc" stroke="#9a9a9a" stroke-dasharray="5 4"/>
+  <text x="673" y="408" text-anchor="middle" fill="#555">84HP free</text>
+  <text x="673" y="426" text-anchor="middle" font-size="11" fill="#555">e.g. small mixer to share a strip</text>
 
-  <!-- row 4 -->
-  <rect x="120" y="480.05" width="335.3" height="128.5" fill="#fdf1de" stroke="#c77800" stroke-width="2"/>
-  <text x="288" y="532" text-anchor="middle" font-size="16" font-weight="bold">L6max · 66HP</text>
-  <text x="288" y="552" text-anchor="middle" font-size="12">Zoom ERL-6 adapter · 47 mm deep</text>
-  <text x="288" y="570" text-anchor="middle" font-size="12">power from +12 V (≈ 0.5 A) or USB-C</text>
-  <rect x="455.3" y="480.05" width="30.5" height="128.5" fill="url(#brush)" stroke="#2f6fd0" stroke-width="2"/>
-  <rect x="485.8" y="480.05" width="274.2" height="128.5" fill="#d9d9dc" stroke="#9a9a9a" stroke-dasharray="5 4"/>
-  <text x="623" y="536" text-anchor="middle" fill="#555">54HP free</text>
-  <text x="623" y="554" text-anchor="middle" font-size="11" fill="#555">e.g. small mixer to share a strip</text>
+  <!-- 1U row -->
+  <rect x="124" y="480.05" width="152.4" height="39.65" fill="url(#brush)" stroke="#2f6fd0" stroke-width="2"/>
+  <rect x="276.4" y="480.05" width="609.6" height="39.65" fill="#d9d9dc" stroke="#9a9a9a" stroke-dasharray="5 4"/>
+  <text x="581" y="505" text-anchor="middle" font-size="12" fill="#555">1U row (Intellijel format): mults, attenuators, headphone out … or blank</text>
 
-  <!-- labels -->
   <g font-size="12" fill="#333">
-    <text x="790" y="148">row 1</text>
-    <text x="790" y="281">row 2</text>
-    <text x="790" y="414">row 3</text>
-    <text x="790" y="548">row 4</text>
+    <text x="920" y="148">row 1</text>
+    <text x="920" y="281">row 2</text>
+    <text x="920" y="414">row 3</text>
+    <text x="920" y="504">1U</text>
   </g>
-  <line x1="470" y1="612" x2="470" y2="648" stroke="#2f6fd0" stroke-width="1.5"/>
-  <text x="478" y="660" font-size="12" fill="#2f6fd0">6HP brush pass-through: harness pigtails come out here</text>
+  <line x1="200" y1="522" x2="200" y2="562" stroke="#2f6fd0" stroke-width="1.5"/>
+  <text x="208" y="572" font-size="12" fill="#2f6fd0">30HP brush pass-through: hinge loom comes out here to the L6max and modules</text>
 
-  <text x="440" y="684" text-anchor="middle" font-weight="bold">HINGE edge</text>
-  <text x="440" y="706" text-anchor="middle" font-size="12">+12 V ≈ 2.1 A of 3 A (incl. L6max) · −12 V unused · 222HP free</text>
+  <text x="505" y="600" text-anchor="middle" font-weight="bold">HINGE edge</text>
+  <text x="505" y="622" text-anchor="middle" font-size="12">+12 V ≈ 2.1 A of 3 A · −12 V unused · 174HP (3U) + 120HP (1U) free</text>
 </svg>
