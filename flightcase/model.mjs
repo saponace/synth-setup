@@ -150,11 +150,8 @@ const jack = (p, fx, fz) => {
   box("jack", cx - 3.5, cx + 3.5, PY - 3.5, PY - 0.5, cz - 3.5, cz + 3.5, "#3b3d42");
 };
 const BLANK = "#1e1e20";
-// 1U pass-through: black plate with a grey slot (the hole the loom comes out of)
-const brush = (hpFrom, hp) => {
-  const p = panel("1U brush", "u1", hpFrom, hp, BLANK);
-  box("slot", p.x0 + 5, p.x0 + p.w - 5, PY - 0.6, PY, p.z0 + p.h / 2 - 8, p.z0 + p.h / 2 + 8, "#8d9096");
-};
+// 1U pass-through panels (where the loom comes out): whole panel grey
+const brush = (hpFrom, hp) => panel("1U pass-through", "u1", hpFrom, hp, "#8d9096");
 
 panel("row 1 free", "r1", 0, 150, BLANK, "row 1 free");
 
