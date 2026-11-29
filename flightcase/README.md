@@ -14,7 +14,7 @@ Clamshell case. When open, the lid stands up behind the desktop gear. The lid is
 
 - **Width 790**: 30 + Hapax 358 + 30 (one gap shared by both machines) + DrumBrute 342 + 30. That fits 150HP rails (762 mm, cut from 168HP) plus two 14 mm cheeks, which is enough for **DFAM + Model D on one row** (130HP).
 - **Depth 465**: the front row is 295 (DrumBrute 243 + 43 for rear plugs). Behind it is a 165 mm row for the L6max (114 + cables off its top jacks), 2 pedals, the FX patch strip and the power bay. That depth gives 3 × 3U rows plus a 1U row in the lid.
-- **Height**: 85 inside the bottom (the Hapax is the tallest at 58 mm; the L6max at 46.5 + right-angle plugs fits), 120 inside the lid: 45 in front of the panels for knobs and patch cables, 70 behind for modules and the TPS80W.
+- **Height**: 85 inside the bottom (the Hapax is the tallest at 58 mm; the L6max at 46.5 + right-angle plugs fits), 120 inside the lid: 45 in front of the panels for knobs and patch cables, 70 behind for modules and the TPS80W. If you expect a taller drum machine later, build the bottom at 100 inside now: +15 mm on the whole case (≈ 250 closed), and it allows gear up to ≈ 85 mm.
 - Carrying: an 81 cm long box. Put the handles on the short ends.
 
 ## L6max: top or bottom
@@ -165,6 +165,22 @@ Patch cables can't cross the seam when the lid shuts. With the L6max in the bott
 | re-routing in the lid | move snake ends | move cable ends | **move a patch cable** |
 | removing the lid | 2 DB25 + CV / MIDI / DC | ~14 plugs | unplug ~10 ends at the bottom + DC, unscrew the 1U panel, pull it through |
 
+### How the DB25 option fans out
+
+There's no patchbay. A DB25 "snake" is a fan-out cable: one DB25 connector at one end, 8 separate tails at the other (TASCAM analog pinout: each channel gets its own hot / cold / ground pins). The build would be:
+
+- **Each half** gets one fan-out snake. Its DB25 end sits on a small plate at the hinge edge, and its 8 tails plug straight into the devices on that side.
+- **Across the hinge**, a short DB25 male–male jumper, or a female–female coupler if the two snake ends meet directly. That's the only part that crosses, and it unplugs.
+- **Mapping**: channel *n* on one side's tails is channel *n* on the other side's. Labelling the tails is all the "dispatching" there is.
+
+Where it gets awkward for this setup:
+
+- **Plug types.** Off-the-shelf tails are ¼" TRS (or XLR), and their lengths are fixed. That's fine at the L6max. In the lid, every eurorack jack is 3.5 mm, so you'd need ¼" → 3.5 mm adapter cables, or a homemade jack panel, which is the soldering the loom already needs.
+- **MIDI.** I'm not aware of ready-made DB25 snakes with DIN tails. DIN MIDI uses 2 wires + shield (pins 4 and 5, shield on pin 2), so one DB25 channel can carry one MIDI link, but you'd solder that breakout yourself.
+- **Fully custom** DB25 breakouts (solder-cup DB25 + whatever plugs you want) work, but that's ~50 solder joints in tiny cups per side, which is more work than the loom.
+
+So DB25 only pays off if the lid comes off often. Otherwise the loom does the same job with fewer parts.
+
 ### Loom cable list
 
 The lengths assume the L6max is back-left, right next to where the loom crosses. Measure each run with string on the built case and add 10 cm.
@@ -188,7 +204,7 @@ The lengths assume the L6max is back-left, right next to where the loom crosses.
 
 | change | what to do |
 | --- | --- |
-| DrumBrute → another hardware drum box | cut a new 12 mm template for the drum tray. As drawn it fits ≤ 345 × 245 mm; up to ≈ 370 wide if it has no side jacks. Height ≤ ≈ 70 mm including knobs (85 inside, minus deck and Dual Lock). Deeper than ~250 doesn't fit: the power bay is behind the drum tray. It stays local to the L6max, so no loom change |
+| DrumBrute → another hardware drum box | cut a new 12 mm template for the drum tray. As drawn it fits ≤ 345 × 245 mm; up to ≈ 370 wide if it has no side jacks. Height ≤ ≈ 70 mm including knobs (≈ 85 if the bottom is built at 100 inside). Deeper than ~250 doesn't fit: the power bay is behind the drum tray. Swapping it with the Hapax doesn't help: the bottom is the same height everywhere, and on the left side the L6max is directly behind. It stays local to the L6max, so no loom change |
 | DrumBrute → eurorack drums | modules go in row 3 and reach strips 1–2 over the loom (add 2 lines, or sum through a mixer onto strip 7). The drum tray becomes a **4-pedal tray** |
 | MS-70CDR+ leaves | replaced by eurorack FX in row 3 on AUX 2 (loom line 7 up, strip 7 back down); the pedal tray stays as an empty ≈ 250 × 165 spot. A new pedal goes there on AUX 1 → strip 8 |
 | more pedals | 2 slots now. More: eurorack FX in row 3 on AUX 2, or the drum tray once the DrumBrute leaves |
