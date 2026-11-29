@@ -1,5 +1,6 @@
 // Generates the flight case block model, open, in mm.
-//   case.stl     — 3D model (GitHub shows it in an interactive viewer)
+//   case.stl     — 3D model, no colours (GitHub shows it in an interactive viewer)
+//   case.glb     — same model with colours (glTF binary; open it in any glTF viewer, e.g. 3dviewer.net)
 //   render.svg   — isometric colour render for the README
 // Run: node flightcase/model.mjs
 // Colours and control layouts are approximated from the manufacturers' product photos.
@@ -210,6 +211,54 @@ tri.forEach(([nrm, ...verts], i) => {
   for (const v of [nrm, ...verts]) for (const c of v) { stl.writeFloatLE(c, o); o += 4; }
 });
 writeFileSync(join(here, "case.stl"), stl);
+
+// ---------- glTF binary (GLB) with per-box vertex colours ----------
+// glTF is Y-up, metres: (x, y, z) mm → (x, z, −y) / 1000. Colours are converted sRGB → linear.
+const toGl = ([x, y, z]) => [x / 1000, z / 1000, -y / 1000];
+const lin = (c) => { const s = c / 255; return s <= 0.04045 ? s / 12.92 : ((s + 0.055) / 1.055) ** 2.4; };
+const rgb = (hex) => [1, 3, 5].map((i) => lin(parseInt(hex.slice(i, i + 2), 16)));
+const pos = [], nor = [], col = [], idx = [];
+for (const b of boxes) {
+  const v = (i) => [i & 1 ? b.x1 : b.x0, i & 2 ? b.y1 : b.y0, i & 4 ? b.z1 : b.z0];
+  const quads = [[0, 2, 3, 1], [4, 5, 7, 6], [0, 1, 5, 4], [2, 6, 7, 3], [0, 4, 6, 2], [1, 3, 7, 5]];
+  const normals = [[0, 0, -1], [0, 0, 1], [0, -1, 0], [0, 1, 0], [-1, 0, 0], [1, 0, 0]];
+  const c = rgb(b.color);
+  quads.forEach((q, k) => {
+    const base = pos.length / 3;
+    for (const i of q) { pos.push(...toGl(v(i))); nor.push(...toGl(normals[k]).map((n) => n * 1000)); col.push(...c); }
+    idx.push(base, base + 1, base + 2, base, base + 2, base + 3);
+  });
+}
+const f32 = (a) => Buffer.from(new Float32Array(a).buffer);
+const posBuf = f32(pos), norBuf = f32(nor), colBuf = f32(col);
+const idxBuf = Buffer.from(new Uint32Array(idx).buffer);
+const bin = Buffer.concat([posBuf, norBuf, colBuf, idxBuf]);
+const mins = [0, 1, 2].map((k) => Math.min(...pos.filter((_, i) => i % 3 === k)));
+const maxs = [0, 1, 2].map((k) => Math.max(...pos.filter((_, i) => i % 3 === k)));
+const nv = pos.length / 3;
+let off = 0;
+const view = (buf, target) => { const v = { buffer: 0, byteOffset: off, byteLength: buf.length, target }; off += buf.length; return v; };
+const gltf = {
+  asset: { version: "2.0", generator: "flightcase/model.mjs" },
+  scene: 0, scenes: [{ nodes: [0] }], nodes: [{ mesh: 0, name: "flight case" }],
+  meshes: [{ primitives: [{ attributes: { POSITION: 0, NORMAL: 1, COLOR_0: 2 }, indices: 3, material: 0 }] }],
+  materials: [{ pbrMetallicRoughness: { baseColorFactor: [1, 1, 1, 1], metallicFactor: 0, roughnessFactor: 0.8 }, doubleSided: true }],
+  bufferViews: [view(posBuf, 34962), view(norBuf, 34962), view(colBuf, 34962), view(idxBuf, 34963)],
+  accessors: [
+    { bufferView: 0, componentType: 5126, count: nv, type: "VEC3", min: mins, max: maxs },
+    { bufferView: 1, componentType: 5126, count: nv, type: "VEC3" },
+    { bufferView: 2, componentType: 5126, count: nv, type: "VEC3" },
+    { bufferView: 3, componentType: 5125, count: idx.length, type: "SCALAR" },
+  ],
+  buffers: [{ byteLength: bin.length }],
+};
+const pad4 = (buf, fill) => Buffer.concat([buf, Buffer.alloc((4 - (buf.length % 4)) % 4, fill)]);
+const json = pad4(Buffer.from(JSON.stringify(gltf)), 0x20), body = pad4(bin, 0);
+const chunk = (type, data) => { const h = Buffer.alloc(8); h.writeUInt32LE(data.length, 0); h.writeUInt32LE(type, 4); return Buffer.concat([h, data]); };
+const glbBody = Buffer.concat([chunk(0x4e4f534a, json), chunk(0x004e4942, body)]);
+const glbHead = Buffer.alloc(12);
+glbHead.writeUInt32LE(0x46546c67, 0); glbHead.writeUInt32LE(2, 4); glbHead.writeUInt32LE(12 + glbBody.length, 8);
+writeFileSync(join(here, "case.glb"), Buffer.concat([glbHead, glbBody]));
 
 // ---------- isometric SVG: camera front-left, 30° azimuth, 30° elevation ----------
 const A = Math.PI / 6, E = Math.PI / 6;

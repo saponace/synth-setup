@@ -4,7 +4,12 @@ Clamshell case. When open, the lid stands up behind the desktop gear. The lid is
 
 ![3D block model of the open case](render.svg)
 
-Block model to scale (mm). **[case.stl](case.stl)** opens in GitHub's 3D viewer, so you can rotate it. Both files come from `model.mjs`: change a dimension there and run `node flightcase/model.mjs` to regenerate them.
+Block model to scale (mm), colours from the makers' product photos. Rotate it in 3D:
+
+- **In colour**: [open case.glb in 3dviewer.net](https://3dviewer.net/#model=https://raw.githubusercontent.com/saponace/synth-setup/flightcase/flightcase/case.glb) (free, in the browser), or download [case.glb](case.glb) into any glTF viewer (Windows 3D Viewer, Blender, macOS Preview / Quick Look).
+- **Without colour, inside GitHub**: [case.stl](case.stl). GitHub's 3D viewer only reads STL, and STL has no colours.
+
+All three files come from `model.mjs`: change a dimension there and run `node flightcase/model.mjs` to regenerate them.
 
 ## Size
 
