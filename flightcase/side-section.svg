@@ -84,7 +84,7 @@
     <text x="545" y="500">Proton (row 1)</text>
     <text x="545" y="634">DFAM + Model D (row 2)</text>
     <text x="545" y="767" fill="#555">row 3 free (future)</text>
-    <text x="545" y="857">1U loom panel</text>
+    <text x="545" y="857">1U (free)</text>
   </g>
 
   <line x1="480" y1="896" x2="565" y2="872" stroke="#555" stroke-width="2.5" stroke-dasharray="6 4"/>

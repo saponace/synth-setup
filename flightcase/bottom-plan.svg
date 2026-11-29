@@ -94,7 +94,7 @@
   <!-- hinge loom -->
   <rect x="425" y="90" width="30" height="8" fill="#2f6fd0"/>
   <line x1="440" y1="56" x2="440" y2="310" stroke="#2f6fd0" stroke-width="3" stroke-dasharray="8 4" marker-start="url(#arr)" marker-end="url(#arr)"/>
-  <text x="458" y="72" font-size="12" fill="#2f6fd0">hinge loom: ~14 cables, clamped</text>
+  <text x="458" y="72" font-size="12" fill="#2f6fd0">hinge loom: 8 cables + DC, zip-tied</text>
   <text x="300" y="282" text-anchor="middle" font-size="12" fill="#555">cable channel (Hapax rear ↔ L6max ↔ loom)</text>
 
   <!-- external I/O -->
