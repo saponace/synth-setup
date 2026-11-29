@@ -272,7 +272,16 @@ Cheaper ways to do it: cut the blanks from aluminium sheet yourself (−$100–2
 
 The shell is the biggest single job, and the only part a shop can take over without compromise.
 
-- **Shop-built to your dimensions**: custom ATA road-case makers take exact inner dimensions (790 × 465, split 85 bottom / 120 lid), a hinged clamshell lid, lid stays, and handle and latch positions. Some price it online: [Road Case Designer](https://build.roadcasedesigner.com/) gives an instant price (its default example showed ≈ $920), and [roadcases.com](https://www.roadcases.com/3dcase) quotes within a business day. Expect ≈ $700–1,200 instead of $370–700, and you save ~15–25 h. Ask for no foam and a plain lined interior: you still build the eurorack pod, deck and trays and screw them in.
+- **Shop-built to your dimensions**: custom ATA road-case makers take exact inner dimensions, a hinged clamshell lid, and handle and latch positions. You still build the eurorack pod, deck and trays and screw them in. Price from [Road Case Designer](https://build.roadcasedesigner.com/)'s own price calculator (queried Nov 2026, excluding shipping and tax):
+
+  | build | painted inside, ¼" ply | carpet lined, ¼" ply | painted inside, ½" ply |
+  | --- | --- | --- | --- |
+  | **Ready-Made** (they build it) | **$631** | $658 | $652 |
+  | **DIY** (kit you assemble) | $453 | $472 | $468 |
+
+  Values to enter (Imperial, interior dimensions): **Length 31.25", Width 18.5", Height 8.25", Lid height 4.75"** (= 794 × 470 × 210 mm, lid 121 mm, base ≈ 89 mm), Lid type **Hinge Lid**, Wheels **No Wheels** (casters add ≈ $229), Interior **Black Paint**. The lid range is 3–7", so 4.75" is fine. Lid stays (≈ $30–50) aren't in the configurator; add them yourself. ¼" ply is the standard; screw the eurorack pod through the lid back with T-nuts rather than into the ¼" walls.
+
+  At ≈ $631 ready-made, against $370–700 + 15–25 h for full DIY, the shop-built shell is the obvious choice. [roadcases.com](https://www.roadcases.com/3dcase) is a second place to get a quote (within a business day).
 - **Stock (off-the-shelf) flight cases**: fixed sizes, and lids are usually shallow (≈ 50–100 mm). The eurorack needs ≈ 115 mm in the lid (45 for knobs + 70 for module depth), so a stock case means a bigger box than needed, or dropping the clamshell idea. Not recommended.
 - **Ready-made eurorack performance cases** (e.g. Intellijel 7U Performance, 2 × 3U + 1U at 104HP, $749): eurorack only, and DFAM can't share a 104HP row with the Model D (130HP) or the Proton (140HP). It would also be a second box for the desktop gear. No.
 
