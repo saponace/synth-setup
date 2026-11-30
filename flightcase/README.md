@@ -4,7 +4,7 @@ Clamshell case. When open, the lid stands up behind the desktop gear. The lid is
 
 ![3D block model of the open case](render.svg)
 
-Block model to scale (mm), colours from the makers' product photos. Rotate it in 3D: [open case.glb in 3dviewer.net](https://3dviewer.net/#model=https://raw.githubusercontent.com/saponace/synth-setup/flightcase/flightcase/case.glb) (free, in the browser), or download [case.glb](case.glb) into any glTF viewer (Windows 3D Viewer, Blender, macOS Preview / Quick Look).
+Block model to scale (mm), colours from the makers' product photos. Hatched surfaces are the grey carpet lining and the eurorack blank panels, so they read apart from the gear. Rotate it in 3D: [open case.glb in 3dviewer.net](https://3dviewer.net/#model=https://raw.githubusercontent.com/saponace/synth-setup/flightcase/flightcase/case.glb) (free, in the browser), or download [case.glb](case.glb) into any glTF viewer (Windows 3D Viewer, Blender, macOS Preview / Quick Look).
 
 Both files come from `model.mjs`: change a dimension there and run `node flightcase/model.mjs` to regenerate them.
 
@@ -49,6 +49,8 @@ Every edge with jacks gets a hatched clearance strip. Assumed jack positions: Ha
 ### Fixing the machines
 
 The stack, from the bottom up: case floor → **6 mm ply deck** on threaded inserts → **12 mm ply template** with one pocket per device (pocket = device + 2 mm, lined with 2 mm EVA foam or felt). The pockets stop sliding. The fixings below stop lifting, because the lid is full of eurorack and can't press the gear down with foam.
+
+**Make the inside a different colour from the gear.** Almost everything here is black, so a black interior makes the edges of the machines hard to see on a dark stage. Cover the deck, the trays and the 12 mm templates (your own plywood) in **mid-grey** carpet / felt / EVA foam, or paint them mid-grey. The shell's walls can stay black. For the eurorack, matte or textured blanks read differently from the modules' printed panels; brushed-aluminium blanks would stand out even more, if you're willing to drop the all-black look.
 
 | part | where, fixed how | hold-down |
 | --- | --- | --- |

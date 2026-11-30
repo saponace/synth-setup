@@ -35,7 +35,9 @@ const capKnob = (cx, cy, z, size, cap) => {
   onTop("cap", cx, cy, z + 10, size * 0.7, size * 0.7, 3, cap);
 };
 
-const LAMINATE = "#232325", ALU = "#b9bdc3", CHROME = "#dfe2e6", INSIDE = "#2e2e30", PLY = "#a5835a";
+// interior: grey carpet lining (hatched in the render) so the black gear stands out against it
+const LAMINATE = "#232325", ALU = "#b9bdc3", CHROME = "#dfe2e6", LINING = "#64636a", PLY = "#a5835a";
+// eurorack blanks: black, hatched in the render so they read differently from module panels
 const BLANK = "#1e1e20";
 
 // eurorack face at y = 530 (45 mm behind the lid rim), rails 150HP from x = 24
@@ -51,7 +53,10 @@ function buildBase() {
   box("right wall", 800, 810, 10, 475, 19, 104, LAMINATE);
   box("left wall", 0, 10, 10, 475, 19, 104, LAMINATE);
   box("front wall", 0, 810, 0, 10, 19, 98, LAMINATE);
-  box("deck", 10, 800, 10, 475, 19, 25, INSIDE);
+  box("deck", 10, 800, 10, 475, 19, 25, LINING).hatch = "hatch-carpet";
+  // lining on the two inner wall faces the camera sees (back wall front face, right wall left face)
+  box("lining wall back", 10, 800, 474, 475, 25, 104, LINING).hatch = "hatch-carpet";
+  box("lining wall right", 799, 800, 10, 474, 25, 104, LINING).hatch = "hatch-carpet";
   // aluminium rim on the seam + vertical corner extrusions + ball corners
   box("rim front", 0, 810, -2, 10, 98, 104, ALU);
   box("rim left", -2, 10, 10, 485, 98, 104, ALU);
@@ -154,7 +159,8 @@ function buildBase() {
   for (const z of [570, 437, 303, 258.5, 125]) box("rail", X0, X0 + 150 * HP, PY + 1, PY1 + 6, z - 2, z + 2, "#a9adb3");
   const panel = (name, row, hpFrom, hp, color, label) => {
     const [z0, z1] = rows[row];
-    box(name, X0 + hpFrom * HP, X0 + (hpFrom + hp) * HP, PY, PY1, z0 + 2, z1 - 2, color, label);
+    const b = box(name, X0 + hpFrom * HP, X0 + (hpFrom + hp) * HP, PY, PY1, z0 + 2, z1 - 2, color, label);
+    if (color === BLANK) b.hatch = "hatch-dark";
     return { x0: X0 + hpFrom * HP, w: hp * HP, z0: z0 + 2, h: z1 - z0 - 4 };
   };
   // controls on a panel: fx / fz are fractions of panel width / height from its bottom-left corner
@@ -236,7 +242,7 @@ function resize({ EX, EY, EZ }) {
     if (b.name === "latch" || b.z0 >= 96) { b.z0 += EZ; b.z1 += EZ; } else if (b.z1 >= 96) b.z1 += EZ;
   }
   // wider case: fill the lid between the 150HP rails and the moved right cheek
-  if (EX > 0) box("lid filler", X0 + 150 * HP, 786 + EX, PY + EY, PY1 + EY, 125 + EZ, 570 + EZ, BLANK).lid = true;
+  if (EX > 0) Object.assign(box("lid filler", X0 + 150 * HP, 786 + EX, PY + EY, PY1 + EY, 125 + EZ, 570 + EZ, BLANK), { lid: true, hatch: "hatch-dark" });
 }
 
 // ---------- drum machines, placed front-right with their back-left corner at (x0, y0) ----------
@@ -389,7 +395,9 @@ function writeRender(file, title) {
     for (const fc of faces) {
       const p = fc.slice(0, 4).map((q) => proj(world(b, q)));
       pts.push(...p);
-      polys += `<polygon points="${p.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ")}" fill="${shade(b.color, fc[4])}" stroke="${edge}" stroke-width="0.5"/>\n`;
+      const pts2 = p.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
+      polys += `<polygon points="${pts2}" fill="${shade(b.color, fc[4])}" stroke="${edge}" stroke-width="0.5"/>\n`;
+      if (b.hatch) polys += `<polygon points="${pts2}" fill="url(#${b.hatch})"/>\n`;
     }
     if (b.label) {
       const onPanel = b.y1 - b.y0 < 10;
@@ -404,6 +412,10 @@ function writeRender(file, title) {
   writeFileSync(join(here, file),
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${minX.toFixed(0)} ${minY.toFixed(0)} ${w.toFixed(0)} ${h.toFixed(0)}" font-family="Helvetica, Arial, sans-serif">\n` +
     `<rect x="${minX.toFixed(0)}" y="${minY.toFixed(0)}" width="${w.toFixed(0)}" height="${h.toFixed(0)}" fill="#ffffff"/>\n` +
+    `<defs>\n` +
+    `<pattern id="hatch-carpet" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="#000000" stroke-opacity="0.22" stroke-width="1.6"/></pattern>\n` +
+    `<pattern id="hatch-dark" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.6"/></pattern>\n` +
+    `</defs>\n` +
     `<text x="${(minX + 20).toFixed(0)}" y="${(minY + 30).toFixed(0)}" font-size="18" font-weight="bold" fill="#1c1c20">${title}</text>\n` +
     polys + labels + "</svg>\n");
   return cycles;
