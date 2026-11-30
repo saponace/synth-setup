@@ -63,6 +63,20 @@ The stack, from the bottom up: case floor → **6 mm ply deck** on threaded inse
 - Hard touring: add a keeper bar, a foam-lined batten across the Hapax and drum tray on thumbscrews.
 - The strip between the front row and the back row is the cable channel: Hapax rear ↔ L6max ↔ loom.
 
+### Minilogue XD (on the table, left of the case)
+
+Bought separately and not in the case (500 × 300 × 85 mm, its own 9 V adapter). Its jacks are on its back edge, and the case's I/O panel is on the left wall right next to it:
+
+| what | cable | panel jack | inside the case |
+| --- | --- | --- | --- |
+| XD MIDI OUT → Hapax (XD as a keyboard / controller) | DIN | MIDI feed-through | → Hapax MIDI IN |
+| thru box → XD MIDI IN (Hapax sequences the XD engine) | DIN | MIDI feed-through | ← thru box out |
+| XD L / MONO + R audio | **one TRS cable**: a Y (2 × ¼" TS → ¼" TRS) at the XD | ¼" TRS feed-through | Y (¼" TRS → 2 × ¼" TS) into L6max ch 5 L and R |
+
+- **The TRS idea works.** One TRS cable carries both channels unbalanced (left on the tip, right on the ring), which is fine over a couple of metres. It needs a Y at both ends, because the XD has two separate output jacks and the L6max's stereo channel 5 also takes two separate jacks (a single TRS plug in either would only carry one side). The Y cables are cheap, and the one at the L6max end lives inside the case permanently.
+- Simpler alternative without any Y: a "dual" cable (two TS leads moulded together, plug pairs at both ends). It's one bundle to plug but two plugs at each end, and the panel needs two jacks instead of one.
+- Panel total: main L/R out, 2 × MIDI, 1 × TRS for the XD.
+
 ## Lid
 
 ![lid front](lid-front.svg)
@@ -104,7 +118,7 @@ With Donner and Shruthi gone, the Proton takes Shruthi's strip and Donner's stri
 | 2 | mono | DrumBrute kick | local cable (3.5 mm → ¼") |
 | 3 | mono | DFAM | loom |
 | 4 | mono | Model D | loom |
-| 5 | stereo, pad | Minilogue XD (external) | I/O panel, local |
+| 5 | stereo, pad | Minilogue XD (outside, left) | one TRS cable through the I/O panel, Y to L / R inside |
 | 6 | stereo, pad | **Proton** (was Shruthi), VCA 1 out = full chain | loom |
 | 7 | stereo, pad | **flex** (was Donner): next eurorack instrument, or the return of eurorack FX on AUX 2 | loom, cable added when used |
 | 8 | stereo | FX return A: pedals on AUX 1 | local |
@@ -209,29 +223,27 @@ The jack panel was only about turning the loom ends into sockets so the lid coul
 | next eurorack instrument | row 1 (150HP), one more cable to L6max ch 7; +12 V has 1.4 A left |
 | 9th sound source | sum two lid sources in a small eurorack mixer in row 1 → one cable → one strip |
 
-### Drum machine candidates vs the drum slot
+### Margin for the next drum machine
 
-The slot (front-right): ≤ 345 × 245 mm with plug gaps on all sides, ≈ 370 wide if the box has no side jacks, ≤ ≈ 70 mm tall (≈ 85 with the bottom built at 100 inside).
+You'll change the drums at some point; desktop box or eurorack is open. Eurorack needs no case change: row 1 in the lid is empty (150HP). For a desktop box, the question is how much room to leave in the drum slot (front-right). Two sizes, everything else unchanged (prices from the Road Case Designer calculator, Ready-Made / DIY kit, no wheels, before shipping and tax):
 
-| machine | W × D × H (mm) | fits? | what it would take |
+| case | inner W × D (mm) | bottom / lid inside | outer closed (mm) | enter (cm) | drum slot fits up to | price |
+| --- | --- | --- | --- | --- | --- | --- |
+| **current** | 790 × 465 | 85 / 120 | ≈ 810 × 485 × 235 | 80 × 47 × 21, lid 12 | ≈ 345 × 245 × 70 (≈ 370 wide without side jacks) | $633 / $454 |
+| **margin** | 840 × 500 | 100 / 120 | ≈ 860 × 520 × 250 | 84 × 50 × 22, lid 12 | ≈ 380 × 285 × 85 (≈ 410 wide without side jacks) | $653 / $469 |
+
+The margin case is +5 cm wide, +3.5 cm deep, +1.5 cm tall and ≈ $20 more. What fits (makers' published sizes):
+
+| drum machine | W × D × H (mm) | current | margin |
 | --- | --- | --- | --- |
-| DrumBrute Impact (today) | 342 × 243 × 57 | yes | — |
-| [SOMA Pulsar-23](https://somasynths.com/pulsar23_specs) | 380 × 280 × 80 | **no**: 10 mm too wide, 35 mm too deep, 10 mm too tall | a slightly bigger case, see below. Its patching is on the top face (alligator-clip pins), so plug clearance is mostly above it, not around it |
-| [Vermona DRM1 MKIV](https://www.vermona.com/en/products/drums-percussion/drm1-mkiv) desktop | 483 × 225 × 125 | **no** | a much wider and taller case, see below. Its 19" 5U rack version doesn't fit eurorack rails either |
+| Arturia DrumBrute Impact | 342 × 243 × 57 | yes | yes, 2–4 cm spare around it |
+| Elektron Digitakt II | 215 × 176 × 63 | yes | yes |
+| Roland TR-8S | 409 × 263 × 58 | no, 4 cm too wide | yes, tight: only if it has no side jacks (check) |
+| SOMA Pulsar-23 | 380 × 280 × 80 | no | yes |
+| Behringer RD-8 MKII | 498 × 265 × 77 | no | no |
+| Vermona DRM1 MKIV desktop | 483 × 225 × 125 | no | no |
 
-Case sized for each (everything else unchanged; prices from the Road Case Designer calculator, Ready-Made / DIY kit, no wheels, before shipping and tax):
-
-| case for | inner W × D (mm) | bottom / lid inside (mm) | outer closed (mm) | enter in the configurator (cm) | price |
-| --- | --- | --- | --- | --- | --- |
-| DrumBrute Impact (current) | 790 × 465 | 85 / 120 | ≈ 810 × 485 × 235 | 80 × 47 × 21, lid 12 | $633 / $454 |
-| Pulsar-23 | 830 × 500 | 100 / 120 | ≈ 850 × 520 × 250 | 83 × 50 × 22, lid 12 | $651 / $467 |
-| DRM1 MKIV | 931 × 465 | 140 / 120 | ≈ 951 × 485 × 290 | 94 × 47 × 26, lid 12 | $680 / $488 |
-
-The Pulsar case also fits the DrumBrute (2 cm spare around it), so ordering at that size keeps both options open for about $18 more. The DRM1 case is 14 cm wider and 5.5 cm taller, and the lid gets 140 mm of unused width next to the rails (wider rails would fill it).
-
-![case sized for a Pulsar-23](render-pulsar23.svg)
-
-![case sized for a DRM1 MKIV](render-drm1.svg)
+![margin case: the light floor marking is the largest drum box footprint](render-margin.svg)
 
 ## Later, maybe
 

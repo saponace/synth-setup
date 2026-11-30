@@ -1,7 +1,6 @@
-// Generates the flight case block model, open, in mm, once per drum machine option:
-//   render.svg / case.glb      — DrumBrute Impact (the current design)
-//   render-pulsar23.svg        — case grown to fit a SOMA Pulsar-23
-//   render-drm1.svg            — case grown to fit a Vermona DRM1 MKIV (desktop)
+// Generates the flight case block model, open, in mm:
+//   render.svg / case.glb      — the current design (DrumBrute Impact, tight case)
+//   render-margin.svg          — the same with a "margin" case for an unknown future drum machine
 // case.glb is a glTF binary with colours (open it in any glTF viewer, e.g. 3dviewer.net).
 // Run: node flightcase/model.mjs
 // Colours and control layouts are approximated from the manufacturers' product photos.
@@ -14,9 +13,9 @@ const here = dirname(fileURLToPath(import.meta.url));
 // EX / EY / EZ: extra inner width / depth / bottom height (mm) over the DrumBrute case (inner 790 × 465, bottom 85).
 // The drum machine always sits front-right at x 428, y 16; the extra width and depth open up around it.
 const VARIANTS = [
-  { file: "render.svg", glb: "case.glb", drum: "DrumBrute Impact", EX: 0, EY: 0, EZ: 0 },
-  { file: "render-pulsar23.svg", drum: "SOMA Pulsar-23", EX: 40, EY: 35, EZ: 15 },
-  { file: "render-drm1.svg", drum: "Vermona DRM1 MKIV", EX: 141, EY: 0, EZ: 55 },
+  { file: "render.svg", glb: "case.glb", title: "current case", EX: 0, EY: 0, EZ: 0 },
+  // room for a drum box up to ≈ 410 × 285 × 85 mm (the floor marking shows the footprint)
+  { file: "render-margin.svg", title: "margin case", EX: 50, EY: 35, EZ: 15, slot: [410, 285] },
 ];
 const LID_ANGLE = 110;
 
@@ -117,6 +116,26 @@ function buildBase() {
   box("USB-C charger", 770, 797, 395, 440, 25, 55, "#eeeeee");
   box("power strip", 630, 797, 448, 472, 25, 50, "#e8e8e8");
 
+  // ---------- Minilogue XD: on the table left of the case (bought separately, not in the case) ----------
+  const KX = -560, KY = 0, KT = 85, xdStart = boxes.length;
+  box("Minilogue XD", KX, KX + 500, KY, KY + 300, 0, KT, "#1c1c1e", "Minilogue XD");
+  const kx0 = KX + 105, kw = 17.5;                          // 37 slim keys: 22 white, 15 black
+  for (let i = 0; i < 22; i++) {
+    box("white key", kx0 + i * kw + 0.5, kx0 + (i + 1) * kw - 0.5, KY + 8, KY + 128, KT, KT + 4, "#f2f2f2");
+    if (i < 21 && [0, 1, 3, 4, 5].includes(i % 7))
+      box("black key", kx0 + (i + 1) * kw - 5.5, kx0 + (i + 1) * kw + 5.5, KY + 60, KY + 128, KT + 4, KT + 11, "#111111");
+  }
+  onTop("joystick", KX + 50, KY + 60, KT, 22, 22, 4, "#2c2c2e");
+  onTop("joystick", KX + 50, KY + 60, KT + 4, 8, 8, 14, "#9a9da2");
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 13; c++) {
+    if ((r + c) % 5 === 4) continue;
+    onTop("knob", KX + 30 + c * 27, KY + 172 + r * 32, KT, 12, 12, 13, "#151515");
+    onTop("indicator", KX + 30 + c * 27, KY + 175 + r * 32, KT + 13, 2, 5, 0.6, "#f2f2f2");
+  }
+  for (let i = 0; i < 16; i++) onTop("step", KX + 185 + i * 18, KY + 142, KT, 11, 7, 2, "#9a9cf0");
+  box("scope", KX + 400, KX + 470, KY + 225, KY + 270, KT, KT + 1, "#2a2f45");
+  for (const b of boxes.slice(xdStart)) b.outside = true;
+
   // ---------- lid: built standing at 90° (hinge at back top edge, y 485, z 104); tilted when projected ----------
   const lidStart = boxes.length;
   box("lid back", 0, 810, 605, 614, 104, 589, LAMINATE);
@@ -203,6 +222,7 @@ function buildBase() {
 // the shell walls get EZ taller, and the lid follows (it is as tall as the case is deep)
 function resize({ EX, EY, EZ }) {
   for (const b of boxes) {
+    if (b.outside) continue;
     if (b.lid) {
       if (b.x0 >= 786) { b.x0 += EX; b.x1 += EX; } else if (b.x1 >= 800) b.x1 += EX;
       if (b.z0 >= 579) { b.z0 += EY; b.z1 += EY; } else if (b.z1 >= 579) b.z1 += EY;
@@ -245,35 +265,6 @@ const DRUMS = {
     for (const [x, y] of [[22, 170], [48, 170], [35, 205]]) onTop("knob", DX + x, DY + y, DT, 13, 13, 13, "#252527");
     ["#b9bcc0", "#b9bcc0", "#b9bcc0", "#f0857a", "#b9bcc0"].forEach((col, i) => onTop("mode", DX + 92 + i * 34, DY + 222, DT, 24, 11, 4, col));
     for (let i = 0; i < 16; i++) onTop("step", DX + 82 + i * 16, DY + 197, DT, 11, 9, 3, i === 0 ? "#f0857a" : "#b9bcc0");
-  },
-  // SOMA Pulsar-23 (black): white-capped knobs in 4 voice columns, FX / LFO on the right, silver buttons (380 × 280 × 80)
-  "SOMA Pulsar-23": (DX, DY) => {
-    const W = 380, D = 280, T = 25 + 80;
-    box("Pulsar-23", DX, DX + W, DY, DY + D, 25, T, "#1f1f21", "Pulsar-23");
-    // fx from the left, fy from the back edge (as in the product photo)
-    const at = (fx, fy) => [DX + fx * W, DY + (1 - fy) * D];
-    for (const pair of [[0.31, 0.39], [0.43, 0.51], [0.56, 0.64], [0.68, 0.76]])
-      for (const fy of [0.23, 0.37, 0.49, 0.61, 0.73]) for (const fx of pair) capKnob(...at(fx, fy), T, 13, "#f2f2f2");
-    for (const [fx, fy] of [[0.83, 0.25], [0.92, 0.25], [0.83, 0.36], [0.92, 0.36], [0.83, 0.47], [0.92, 0.47], [0.08, 0.62], [0.17, 0.62], [0.08, 0.75], [0.17, 0.75]])
-      capKnob(...at(fx, fy), T, 14, "#2c2c2e");
-    for (const [fx, fy] of [[0.83, 0.63], [0.92, 0.63], [0.83, 0.76]]) capKnob(...at(fx, fy), T, 13, "#f2f2f2");
-    for (const fx of [0.31, 0.39, 0.43, 0.51, 0.56, 0.64, 0.68, 0.76, 0.82, 0.87, 0.92, 0.97, 0.15, 0.2])
-      onTop("button", ...at(fx, 0.9), T, 10, 10, 6, "#c9cbcf");
-    for (let i = 0; i < 8; i++) onTop("jack", ...at(0.045, 0.08 + i * 0.035), T, 6, 6, 2, "#9a9da2");
-  },
-  // Vermona DRM1 MKIV desktop: black chassis, light-grey top panel, 8 channel rows of black knobs, orange-capped level knobs (483 × 225 × 125)
-  "Vermona DRM1 MKIV": (DX, DY) => {
-    const W = 483, D = 225, T = 25 + 125;
-    box("DRM1 chassis", DX, DX + W, DY + 6, DY + D, 25, T - 5, "#262628");
-    box("DRM1", DX, DX + W, DY, DY + D, T - 5, T, "#cfd0d2", "DRM1 MKIV");
-    for (let r = 0; r < 8; r++) {
-      const y = DY + D - 22 - r * 25;
-      onTop("button", DX + 0.06 * W, y, T, 9, 7, 3, "#e6e6e6");
-      for (let c = 0; c < 9; c++) capKnob(DX + (0.14 + c * 0.062) * W, y, T, 11, "#1a1a1a");
-      for (const fx of [0.72, 0.785]) capKnob(DX + fx * W, y, T, 11, "#e0602a");
-      onTop("round button", DX + 0.87 * W, y, T, 12, 12, 3, "#9a9da2");
-      onTop("round button", DX + 0.87 * W, y, T + 3, 7, 7, 2, "#1a1a1a");
-    }
   },
 };
 
@@ -383,7 +374,8 @@ function writeRender(file, title) {
     }
     return out;
   };
-  const order = [...topo(boxes.filter((b) => b.lid)), ...topo(boxes.filter((b) => !b.lid))];
+  const order = [...topo(boxes.filter((b) => b.lid)), ...topo(boxes.filter((b) => !b.lid && !b.outside)),
+    ...topo(boxes.filter((b) => b.outside))];
 
   let polys = "", labels = "";
   const pts = [];
@@ -420,10 +412,15 @@ function writeRender(file, title) {
 for (const v of VARIANTS) {
   buildBase();
   resize(v);
-  DRUMS[v.drum](428, 16);
+  DRUMS["DrumBrute Impact"](428, 16);
+  if (v.slot) {                                              // floor marking: largest drum box footprint
+    const [w, d] = v.slot, x0 = 428, y0 = 16, c = "#e8e8e8";
+    box("slot", x0, x0 + w, y0 - 4, y0, 25, 27, c); box("slot", x0, x0 + w, y0 + d, y0 + d + 4, 25, 27, c);
+    box("slot", x0 - 4, x0, y0, y0 + d, 25, 27, c); box("slot", x0 + w, x0 + w + 4, y0, y0 + d, 25, 27, c);
+  }
   hingeY = 485 + v.EY; hingeZ = 104 + v.EZ;
   const outer = `${810 + v.EX} × ${485 + v.EY} × ${235 + v.EZ}`;
   if (v.glb) writeGlb(v.glb);
-  const cycles = writeRender(v.file, `Flight case with ${v.drum} — outer ≈ ${outer} mm closed, lid at ${LID_ANGLE}°`);
+  const cycles = writeRender(v.file, `Flight case, ${v.title} — outer ≈ ${outer} mm closed, lid at ${LID_ANGLE}° · Minilogue XD on the table, left`);
   console.log(`${v.file}: ${boxes.length} boxes, ${cycles} sort cycles, outer ${outer}`);
 }
