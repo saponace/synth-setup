@@ -209,6 +209,16 @@ The jack panel was only about turning the loom ends into sockets so the lid coul
 | next eurorack instrument | row 1 (150HP), one more cable to L6max ch 7; +12 V has 1.4 A left |
 | 9th sound source | sum two lid sources in a small eurorack mixer in row 1 → one cable → one strip |
 
+### Drum machine candidates vs the drum slot
+
+The slot (front-right): ≤ 345 × 245 mm with plug gaps on all sides, ≈ 370 wide if the box has no side jacks, ≤ ≈ 70 mm tall (≈ 85 with the bottom built at 100 inside).
+
+| machine | W × D × H (mm) | fits? | what it would take |
+| --- | --- | --- | --- |
+| DrumBrute Impact (today) | 342 × 243 × 57 | yes | — |
+| [SOMA Pulsar-23](https://somasynths.com/pulsar23_specs) | 380 × 280 × 80 | **no**: 10 mm too wide, 35 mm too deep, 10 mm too tall | inner 830 × 490, bottom 100 inside → outer ≈ 850 × 510 × 250 (+40 / +25 / +15 mm). Decide before ordering the shell. Its patching is on the top face (alligator-clip pins), so plug clearance is mostly above it, not around it |
+| [Vermona DRM1 MKIV](https://www.vermona.com/en/products/drums-percussion/drm1-mkiv) desktop | 483 × 225 × 125 | **no** | ≈ +140 mm wide and a ≈ 140 mm tall bottom: a different, much bigger case. Its 19" 5U rack version doesn't fit eurorack rails either |
+
 ## Later, maybe
 
 Not part of the build now. Worth revisiting if the need shows up.
