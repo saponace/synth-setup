@@ -216,8 +216,22 @@ The slot (front-right): ≤ 345 × 245 mm with plug gaps on all sides, ≈ 370 w
 | machine | W × D × H (mm) | fits? | what it would take |
 | --- | --- | --- | --- |
 | DrumBrute Impact (today) | 342 × 243 × 57 | yes | — |
-| [SOMA Pulsar-23](https://somasynths.com/pulsar23_specs) | 380 × 280 × 80 | **no**: 10 mm too wide, 35 mm too deep, 10 mm too tall | inner 830 × 490, bottom 100 inside → outer ≈ 850 × 510 × 250 (+40 / +25 / +15 mm). Decide before ordering the shell. Its patching is on the top face (alligator-clip pins), so plug clearance is mostly above it, not around it |
-| [Vermona DRM1 MKIV](https://www.vermona.com/en/products/drums-percussion/drm1-mkiv) desktop | 483 × 225 × 125 | **no** | ≈ +140 mm wide and a ≈ 140 mm tall bottom: a different, much bigger case. Its 19" 5U rack version doesn't fit eurorack rails either |
+| [SOMA Pulsar-23](https://somasynths.com/pulsar23_specs) | 380 × 280 × 80 | **no**: 10 mm too wide, 35 mm too deep, 10 mm too tall | a slightly bigger case, see below. Its patching is on the top face (alligator-clip pins), so plug clearance is mostly above it, not around it |
+| [Vermona DRM1 MKIV](https://www.vermona.com/en/products/drums-percussion/drm1-mkiv) desktop | 483 × 225 × 125 | **no** | a much wider and taller case, see below. Its 19" 5U rack version doesn't fit eurorack rails either |
+
+Case sized for each (everything else unchanged; prices from the Road Case Designer calculator, Ready-Made / DIY kit, no wheels, before shipping and tax):
+
+| case for | inner W × D (mm) | bottom / lid inside (mm) | outer closed (mm) | enter in the configurator (cm) | price |
+| --- | --- | --- | --- | --- | --- |
+| DrumBrute Impact (current) | 790 × 465 | 85 / 120 | ≈ 810 × 485 × 235 | 80 × 47 × 21, lid 12 | $633 / $454 |
+| Pulsar-23 | 830 × 500 | 100 / 120 | ≈ 850 × 520 × 250 | 83 × 50 × 22, lid 12 | $651 / $467 |
+| DRM1 MKIV | 931 × 465 | 140 / 120 | ≈ 951 × 485 × 290 | 94 × 47 × 26, lid 12 | $680 / $488 |
+
+The Pulsar case also fits the DrumBrute (2 cm spare around it), so ordering at that size keeps both options open for about $18 more. The DRM1 case is 14 cm wider and 5.5 cm taller, and the lid gets 140 mm of unused width next to the rails (wider rails would fill it).
+
+![case sized for a Pulsar-23](render-pulsar23.svg)
+
+![case sized for a DRM1 MKIV](render-drm1.svg)
 
 ## Later, maybe
 
