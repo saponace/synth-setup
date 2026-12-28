@@ -76,10 +76,10 @@ flowchart LR
     class c1,c2,k1 cv
 ```
 
-|             | DrumBrute Impact | DrumBrute kick | DFAM               | Model D    | Proton | Donner B1 | Minilogue XD | MS-70CDR+ |
-| ----------- | ---------------- | -------------- | ------------------ | ---------- | ------ | --------- | ------------ | --------- |
-| Hapax track | 1                | 1              | 3                  | 4          | 5      | 6         | 7            |           |
-| L6max strip | 1                | 2              | 3                  | 4          | 5      | 6         | 7            | 8 ← aux 1 |
-| MIDI ch     | 1                | 1              |                    | 4          | 5      | 6         | 7            |           |
-| CV          |                  |                |                    | 1 → cutoff |        |           |              |           |
-| Gate        |                  |                | 1 → ADV/CLOCK      |            |        |           |              |           |
+|             | DrumBrute Impact | DrumBrute kick | DFAM               | Model D    | Proton     | Donner B1 | Minilogue XD | MS-70CDR+ |
+| ----------- | ---------------- | -------------- | ------------------ | ---------- | ---------- | --------- | ------------ | --------- |
+| Hapax track | 1                | 1              | 3                  | 4          | 5          | 6         | 7            |           |
+| L6max strip | 1                | 2              | 3                  | 4          | 5          | 6         | 7            | 8 ← aux 1 |
+| MIDI ch     | 1                | 1              |                    | 4          | 5          | 6         | 7            |           |
+| CV          |                  |                |                    | 1 → cutoff |            |           |              |           |
+| Gate        |                  |                | 1 → ADV/CLOCK      |            |            |           |              |           |

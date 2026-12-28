@@ -21,6 +21,8 @@ MAXRATE NULL
 [/PC]
 
 [CC]
+1 Mod Wheel
+64 Sustain
 [/CC]
 
 [NRPN]
@@ -30,7 +32,12 @@ MAXRATE NULL
 [/ASSIGN]
 
 [AUTOMATION]
+PB
 [/AUTOMATION]
 
 [COMMENT]
+The Proton answers only CC 1 (mod wheel, CC 33 = LSB) and CC 64
+(sustain). Mod wheel can drive VCF 1 / VCF 2 cutoff (panel: VCF n Mode +
+LFO encoder picks the source, VCF n Mode + LFO Shift + LFO encoder the
+depth) or the Assign Out jack (SynthTribe).
 [/COMMENT]
