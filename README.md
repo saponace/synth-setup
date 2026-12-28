@@ -28,9 +28,9 @@ flowchart LR
     DBI["DrumBrute Impact"]
     DFAM["DFAM"]
     MODELD["Model D"]
-    XD["Minilogue XD"]
-    SHRUTHI["Shruthi-1"]
+    PROTON["Proton"]
     DONNER["Donner B1"]
+    XD["Minilogue XD"]
     L6["L6max"]
     FX["MS-70CDR+"]
     MON["Monitors"]
@@ -45,9 +45,9 @@ flowchart LR
     %% no signal, keeps DFAM among the voices, between DrumBrute and Model D
     THRU ~~~ DFAM
     THRU -.-> MODELD
-    THRU -.-> XD
-    THRU -.-> SHRUTHI
+    THRU -.-> PROTON
     THRU -.-> DONNER
+    THRU -.-> XD
     XD -.-> HAPAX
     HAPAX -.-> L6
 
@@ -56,9 +56,9 @@ flowchart LR
     DBI -- "kick" --> L6
     DFAM --> L6
     MODELD --> L6
-    XD --> L6
-    SHRUTHI --> L6
+    PROTON --> L6
     DONNER --> L6
+    XD --> L6
     L6 -- "send" --> FX
     FX -- "return" --> L6
     L6 --> MON
@@ -68,7 +68,7 @@ flowchart LR
     FX ~~~ MON
 
     class HAPAX,THRU seq
-    class DBI,DFAM,MODELD,SHRUTHI,DONNER,XD voice
+    class DBI,DFAM,MODELD,PROTON,DONNER,XD voice
     class L6 mix
     class FX fx
     class MON mon
@@ -76,10 +76,10 @@ flowchart LR
     class c1,c2,k1 cv
 ```
 
-|             | DrumBrute Impact | DrumBrute kick | DFAM               | Model D    | Minilogue XD | Shruthi-1 | Donner B1 | MS-70CDR+ |
-| ----------- | ---------------- | -------------- | ------------------ | ---------- | ------------ | --------- | --------- | --------- |
-| Hapax track | 1                | 1              | 3                  | 4          | 5            | 6         | 7         |           |
-| L6max strip | 1                | 2              | 3                  | 4          | 5            | 6         | 7         | 8 ← aux 1 |
-| MIDI ch     | 1                | 1              |                    | 4          | 5            | 6         | 7         |           |
-| CV          |                  |                |                    | 1 → cutoff |              |           |           |           |
-| Gate        |                  |                | 1 → ADV/CLOCK      |            |              |           |           |           |
+|             | DrumBrute Impact | DrumBrute kick | DFAM               | Model D    | Proton | Donner B1 | Minilogue XD | MS-70CDR+ |
+| ----------- | ---------------- | -------------- | ------------------ | ---------- | ------ | --------- | ------------ | --------- |
+| Hapax track | 1                | 1              | 3                  | 4          | 5      | 6         | 7            |           |
+| L6max strip | 1                | 2              | 3                  | 4          | 5      | 6         | 7            | 8 ← aux 1 |
+| MIDI ch     | 1                | 1              |                    | 4          | 5      | 6         | 7            |           |
+| CV          |                  |                |                    | 1 → cutoff |        |           |              |           |
+| Gate        |                  |                | 1 → ADV/CLOCK      |            |        |           |              |           |
